@@ -1,15 +1,235 @@
 {
-  "updated": "2026-11-29T20:37:13.253540+00:00",
+  "updated": "2026-11-30T02:11:53.714251+00:00",
   "items": [
     {
-      "title": "Arsenal not at their best - but do they have realistic title rivals?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f5/live/7a26feb0-ec2f-11f1-8af5-9744093ca9e9.jpg",
-      "published": "2026-11-29T20:30:23+00:00",
+      "title": "The Papers: 'Disgraced and Deluded' and 'Five-year-olds will learn to spot AI bias'",
+      "link": "https://www.bbc.co.uk/news/articles/ck0531z2e781o?at_medium=RSS&at_campaign=rss",
+      "summary": "A Channel 4 documentary about disgraced ex-BBC presenter Huw Edwards and a curriculum overhaul lead Monday's front pages.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd2f/live/c31cc390-ec5a-11f1-a5ce-11665392a19d.png",
+      "published": "2026-11-30T01:55:18+00:00",
       "source": "BBC News",
       "category": "World",
       "language": "en"
+    },
+    {
+      "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+      "link": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
+      "summary": "The party argues smart glasses should only be sold to blind or partially sighted people.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/05815dc0-ea55-11f1-b220-b9f21129b546.jpg",
+      "published": "2026-11-30T00:11:14+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Samaritans boss rejects calls to halt closures despite row with volunteers",
+      "link": "https://www.bbc.co.uk/news/articles/cm93rdv2237vo?at_medium=RSS&at_campaign=rss",
+      "summary": "The suicide prevention charity is set to close more than half of its 200 branches in the UK and Ireland.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4349/live/9f90c710-6924-11f0-af20-030418be2ca5.jpg",
+      "published": "2026-11-30T00:10:58+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "NHS blood test could help solve thousands of mystery cancer cases",
+      "link": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01f4/live/5770a220-ea3d-11f1-9fc4-ef897a334b75.jpg",
+      "published": "2026-11-30T00:10:40+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Government to unveil 'once-in-a-generation' curriculum overhaul in England",
+      "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b4e/live/76ec7f10-ec2d-11f1-a116-1d5ead48141a.jpg",
+      "published": "2026-11-30T00:09:35+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fb1/live/85706b60-ec1d-11f1-b11d-3991e70125bb.jpg",
+      "published": "2026-11-30T00:02:13+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/544d/live/68897d80-e9a6-11f1-b880-15b494ba858d.jpg",
+      "published": "2026-11-30T00:01:40+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "What's a tax code? And why you should check yours",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a274/live/2ad6c660-ea5e-11f1-89b9-f318b11567ea.jpg",
+      "published": "2026-11-30T00:01:31+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg",
+      "published": "2026-11-29T23:19:35+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "New deadlines for landlords on serious social housing risks",
+      "link": "https://www.bbc.co.uk/news/articles/cw33gr3ln1r1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Awaab's Law came into effect in England on 27 October 2025, following the toddler's death in 2020.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/255f/live/8cca4d60-ec16-11f1-b11d-3991e70125bb.jpg",
+      "published": "2026-11-29T22:31:48+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "DWP deploys extra staff with services still offline after cyber attack",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg",
+      "published": "2026-11-29T22:13:56+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg",
+      "published": "2026-11-29T22:13:29+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
+      "published": "2026-11-29T21:25:49+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "سپریم کورٹ میں مسیحی شہری کی سزائے موت برقرار",
+      "link": "https://jang.com.pk/news/1637795",
+      "summary": "فرانسیسی اخبار کا کہنا ہے کہ پاکستانی سپریم کورٹ نے مسیحی شہری قیصر ایوب کی سزائے موت کو برقرار رکھا ہے۔ اخبار کی رپورٹ کے مطابق 7...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-30/b_1637795_025632_updates.jpg\"/",
+      "published": "2026-11-29T21:11:59+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "وزیراعظم آج تین روزہ سرکاری دورے پر روس روانہ ہوں گے",
+      "link": "https://jang.com.pk/news/1637796",
+      "summary": "فائل فوٹووزیراعظم شہباز شریف آج تین روزہ سرکاری دورے پر روس روانہ ہوں گے، دورے کے دوران وزیراعظم کی روسی صدر ولادیمیر پیوٹن سے...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-30/b_1637796_030213_updates.jpg\"/",
+      "published": "2026-11-29T21:11:52+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "نئے انتظامی یونٹس کی افادیت پر بات کرنا ہوگی، وفاقی وزیر خزانہ",
+      "link": "https://jang.com.pk/news/1637794",
+      "summary": "وفاقی وزیر خزانہ محمد اورنگزیب کا کہنا ہے کہ نئے انتظامی یونٹس کی افادیت پر بات کرنا ہوگی، عام آدمی کو فائدہ نئے انتظامی یونٹس سے...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-30/b_1637794_024924_updates.jpg\"/",
+      "published": "2026-11-29T21:11:45+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "پاکستانی خلاباز ذیشان علی سمیت 3 خلابازوں کی زمین پر کامیاب واپسی",
+      "link": "https://jang.com.pk/news/1637784",
+      "summary": "فوٹو: اسکرین گریبپاکستانی خلاباز محمد ذیشان علی سمیت تین خلابازوں کی زمین پر کامیاب واپسی ہوگئی۔خلائی جہاز شین زون 23 ڈونگ فنگ لینڈنگ...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-30/b_1637784_023755_updates.jpg\"/",
+      "published": "2026-11-29T21:11:44+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg",
+      "published": "2026-11-29T21:00:57+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+      "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce06/live/2b0688f0-e7ed-11f1-8b26-c1adae33e7f2.jpg",
+      "published": "2026-11-29T20:59:29+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 2 ملزمان زخمی حالت میں گرفتار",
+      "link": "https://www.express.pk/story/2846896/karachi-police-encounters-in-various-parts-of-the-city-2-suspects-arrested-in-injured-condition-2846896",
+      "summary": "ملزمان کے قبضے سے اسلحہ، نقد رقم اور موٹرسائیکلیں برآمد کرلی گئیں، پولیس",
+      "image_url": "",
+      "published": "2026-11-29T20:52:57+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+      "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg",
+      "published": "2026-11-29T20:44:18+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "شمالی کوریا کے ہیکرز سائبر حملوں کے ذریعے اربوں ڈالر کمانے لگ گئے",
+      "link": "https://www.express.pk/story/2846895/north-korean-hackers-have-begun-earning-billions-of-dollars-through-cyberattacks-2846895",
+      "summary": "حکومتی سرپرستی میں منتخب افراد کو سائبر آپریشنز سے وابستہ اداروں میں شامل کیا جاتا ہے، امریکی میڈیا",
+      "image_url": "",
+      "published": "2026-11-29T20:37:41+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "ٹرمپ مخالف ہسپانوی وزیر اعظم پیڈرو سانچیز انتخابات میں سادہ اکثریت حاصل کرنے میں ناکام",
+      "link": "https://www.express.pk/story/2846894/anti-trump-spanish-prime-minister-pedro-sanchez-fails-to-secure-a-simple-majority-in-elections-2846894",
+      "summary": "سانچیز نے انتخابی نتائج تسلیم کرتے ہوئے مخالف جماعت کے رہنما کو مبارک باد دے دی",
+      "image_url": "",
+      "published": "2026-11-29T20:16:29+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
@@ -17,16 +237,6 @@
       "summary": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ee4/live/23062040-ec32-11f1-8af5-9744093ca9e9.jpg",
       "published": "2026-11-29T20:01:22+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Arsenal and Man City play out controversy-filled draw",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b9/live/0fd39010-ec2e-11f1-a094-5fdc692f3e33.jpg",
-      "published": "2026-11-29T20:00:10+00:00",
       "source": "BBC News",
       "category": "World",
       "language": "en"
@@ -42,14 +252,14 @@
       "language": "en"
     },
     {
-      "title": "France score sensational last-gasp try to win Nations Championship",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=RSS&at_campaign=rss",
-      "summary": "A South Africa victory in the final of the Nations Championship looks imminent until Theo Attissogbe scores one of the most dramatic tries of all time, earning France the title in the dying embers of an incredible game.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eff5/live/a5ec6d40-ec2b-11f1-a094-5fdc692f3e33.jpg",
-      "published": "2026-11-29T19:43:40+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
+      "title": "میرا دل ابھی بھی اسپیس اسٹیشن میں ہے، پاکستانی خلاباز ذیشان علی",
+      "link": "https://www.express.pk/story/2846893/my-heart-is-still-in-the-space-station-says-pakistani-astronaut-zeeshan-ali-2846893",
+      "summary": "محمد ذیشان علی 25 نومبر کو چینی خلا بازوں کے ہمراہ خلائی مشن پر روانہ ہوئے تھے",
+      "image_url": "",
+      "published": "2026-11-29T19:41:14+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "France beat Springboks to win Nations Championship in all-time classic",
@@ -62,14 +272,14 @@
       "language": "en"
     },
     {
-      "title": "DWP deploys extra staff with services still offline after cyber attack",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg",
-      "published": "2026-11-29T19:20:36+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
+      "title": "بنیادی اصولوں پر کوئی سمجھوتہ نہیں کیا جا سکتا، زرداری",
+      "link": "https://jang.com.pk/news/1637765",
+      "summary": "صدر مملکت آصف علی زرداری کا کہنا ہے کہ وفاقی نظام، پارلیمانی جمہوریت اور عام آدمی کی فلاح و بہبود کا عزم پیپلز پارٹی کی سیاسی شناخت...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-30/b_1637765_020608_updates.jpg\"/",
+      "published": "2026-11-29T19:11:47+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "Few roads reopen, multiple remain closed in Karachi as nationalist party concludes rally",
@@ -102,16 +312,6 @@
       "language": "ur"
     },
     {
-      "title": "Antonelli wins in Qatar despite offering victory to Russell",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Kimi Antonelli beats George Russell in a private Mercedes battle for victory in the Qatar after the Briton was delayed by car damage.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f370/live/9b13c9f0-ec20-11f1-b11d-3991e70125bb.jpg",
-      "published": "2026-11-29T18:40:36+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
       "title": "Two killed in Bangladesh clashes ahead of ex-PM Hasina's avowed return",
       "link": "https://www.dawn.com/news/2047883/two-killed-in-bangladesh-clashes-ahead-of-ex-pm-hasinas-avowed-return",
       "summary": "Machete-wielding supporters of ousted Bangladeshi leader Sheikh Hasina rallied in her hometown on Sunday ahead of her planned return from exile, while two people were killed in clashes between rival political groups elsewhere in the country. Hasina, 79, has vowed to return from exile in India in December, despite facing a death sentence for crimes against hu",
@@ -120,6 +320,16 @@
       "source": "Dawn",
       "category": "Pakistan",
       "language": "en"
+    },
+    {
+      "title": "شدید دُھند کے باعث موٹر وے کے مختلف سیکشنز ٹریفک کے لیے بند",
+      "link": "https://www.express.pk/story/2846892/various-sections-of-the-motorway-closed-to-traffic-due-to-heavy-fog-2846892",
+      "summary": "صبح 10 بجے سے شام 6 بجے تک سفر نسبتاً محفوظ رہتا ہے، ترجمان موٹر وے",
+      "image_url": "",
+      "published": "2026-11-29T18:35:55+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "وفاقی وزیر اطلاعات عطاء اللہ تارڑ کا بنگلہ دیش سے آئے صحافیوں کے وفد کا خیرمقدم، ہم کئی سال سے آپ کے منتظر تھے، آپ اپنے گھر آئے ہیں، لاہور شہر کھلے دل سے آپ کو خوش آمدید ... مزید",
@@ -138,6 +348,16 @@
       "image_url": "",
       "published": "2026-11-29T18:23:01+00:00",
       "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "کراچی، ایم کیو ایم کے رکن قومی اسمبلی ارشد وہرا کا نئے صوبے کے حوالے سے اہم انکشاف سامنے آ گیا",
+      "link": "https://www.express.pk/story/2846890/karachi-mqm-member-of-national-assembly-arshad-vohra-made-an-important-revelation-regarding-the-new-province-2846890",
+      "summary": "پیپلز پارٹی کو موت دکھا کر بخار دیا جائے گا",
+      "image_url": "",
+      "published": "2026-11-29T18:20:27+00:00",
+      "source": "Express Urdu",
       "category": "اردو",
       "language": "ur"
     },
@@ -452,6 +672,26 @@
       "language": "en"
     },
     {
+      "title": "کورنگی کراسنگ پر تجاوزات، مرکزی شاہراہ اور سروس روڈ پر قبضے",
+      "link": "https://www.express.pk/story/2846889/encroachments-at-korangi-crossing-occupation-of-the-main-highway-and-service-road-2846889",
+      "summary": "تجاوزات انڈس اسپتال آنیوالے مریضوں کی بروقت منتقلی میں رکاوٹ،کورنگی کراسنگ سے تجاوزات کاخاتمہ کیاجائے،علاقہ مکین",
+      "image_url": "",
+      "published": "2026-11-29T17:29:45+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "جون 2015 سے بند اسٹیل ملز قومی خزانے پر بوجھ، 5 سال میں 88 ارب سے زائد نقصان",
+      "link": "https://www.express.pk/story/2846888/steel-mills-closed-since-june-2015-are-a-burden-on-the-national-exchequer-losses-exceed-88-billion-over-5-years-2846888",
+      "summary": "ملازمین فارغ یا یومیہ اجرت پر منتقل ہوچکے ہیں، ترجمان اسٹیل ملز",
+      "image_url": "",
+      "published": "2026-11-29T17:24:31+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
       "title": "فسادی جتھے کے عوام کو یرغمال بنانے کو مسترد کرتے ہیں: وزیراعظم آزاد کشمیر افتخار گیلانی",
       "link": "https://jang.com.pk/news/1637756",
       "summary": "وزیراعظم آزاد کشمیر افتخار گیلانی نے کہا ہے کہ فسادی جتھے کے عوام کو یرغمال بنانے کے عمل کو مسترد کرتے ہیں۔وزیراعظم افتخار گیلانی...",
@@ -502,6 +742,56 @@
       "language": "ur"
     },
     {
+      "title": "Rs57b oil profits mask $6b upgrade",
+      "link": "https://tribune.com.pk/story/2643039/rs57b-oil-profits-mask-6b-upgrade",
+      "summary": "Rising global financing costs, ageing plants threaten modernisation plans",
+      "image_url": "",
+      "published": "2026-11-29T16:21:51+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "China's opening-up offers antidote to protectionism",
+      "link": "https://tribune.com.pk/story/2643040/chinas-opening-up-offers-antidote-to-protectionism",
+      "summary": "CIIE shows how shared prosperity can replace trade wars",
+      "image_url": "",
+      "published": "2026-11-29T16:21:51+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "US tariffs: road ahead for Pakistan",
+      "link": "https://tribune.com.pk/story/2643036/us-tariffs-road-ahead-for-pakistan",
+      "summary": "Exporters can raise market share due to tariff advantage over competitors",
+      "image_url": "",
+      "published": "2026-11-29T16:21:51+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Pakistan needs a gold treasury",
+      "link": "https://tribune.com.pk/story/2643038/pakistan-needs-a-gold-treasury",
+      "summary": "This regulated bank will accept gold as deposit, owe it back and pay return on it",
+      "image_url": "",
+      "published": "2026-11-29T16:21:51+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Five-point agenda to reset economic governance",
+      "link": "https://tribune.com.pk/story/2643037/five-point-agenda-to-reset-economic-governance",
+      "summary": "Without these steps, outlook will look messy, fragile & frightening at the end of a govt's tenure",
+      "image_url": "",
+      "published": "2026-11-29T16:21:51+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
       "title": "Man charged with 16-year-old girl's murder",
       "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
       "summary": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
@@ -510,6 +800,16 @@
       "source": "BBC News",
       "category": "World",
       "language": "en"
+    },
+    {
+      "title": "پاکستانی خلا باز ذیشان علی 2 چینی خلابازوں کے ہمراہ زمین پر واپس پہنچ گئے",
+      "link": "https://www.express.pk/story/2846887/shenzhou-23-departs-from-the-space-station-for-the-return-of-the-pakistani-astronaut-2846887",
+      "summary": "تینوں خلابازشمالی چین میں واقع ڈونگ فینگ لینڈنگ سائٹ پراترے",
+      "image_url": "",
+      "published": "2026-11-29T16:18:21+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "Israel’s Eisenkot downplays unity government option after meeting Netanyahu",
@@ -542,6 +842,46 @@
       "language": "ur"
     },
     {
+      "title": "جعلی اپوزیشن",
+      "link": "https://www.express.pk/story/2846886/jaali-opposition-2846886",
+      "summary": "کسی بھی حکومت کی ’’ہمارے جیسے ملک ‘‘ میں صرف ایک شدید خواہش ہوتی ہے کہ کسی بھی قیمت پر اقتدار پر کنٹرول رکھا جائے",
+      "image_url": "",
+      "published": "2026-11-29T16:01:14+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "بے خبر عوام",
+      "link": "https://www.express.pk/story/2846885/be-khabar-awam-2846885",
+      "summary": "شہریوں کو بھی اپنے فرائض ادا کرنے، قانون کی پابندی کرنے اور دوسروں کے حقوق کا احترام کرنے کے ساتھ اپنے جائز حقوق کا شعور رکھنا چاہیے",
+      "image_url": "",
+      "published": "2026-11-29T16:01:13+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "بنگلہ دیشی پارلیمانی وفد کا دَورئہ پاکستان",
+      "link": "https://www.express.pk/story/2846884/bangladeshi-parliamentary-wafad-ka-dora-e-pakistan-2846884",
+      "summary": "پاکستان کا دَورہ کرنے والے معزز بنگلہ دیشی پارلیمانی وفد میں شامل ایک رکن جناب ہمام قادرچوہدری بھی تھے",
+      "image_url": "",
+      "published": "2026-11-29T16:01:13+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "پنجاب کا رزمیہ",
+      "link": "https://www.express.pk/story/2846883/punjab-ka-razmiya-2846883",
+      "summary": "اہل پنجاب کے یہی اوصاف ہیں جن کی وجہ سے انھوں نے تین سو برس تک اس خطے پر حکومت کی اور اس وقت بھی حکومت کر رہے ہیں۔",
+      "image_url": "",
+      "published": "2026-11-29T15:56:38+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
       "title": "Rana Sana urges consensus on new provinces referendum, says 'disputed' exercise will not benefit country",
       "link": "https://www.dawn.com/news/2047903/rana-sana-urges-consensus-on-new-provinces-referendum-says-disputed-exercise-will-not-benefit-country",
       "summary": "Adviser to the Prime Minister on Political Affairs Rana Sanaullah on Sunday said that the decision to hold a referendum on new provinces should be based on consensus, warning that a “disputed” exercise would not be beneficial. The remarks come amid a debate over the proposed creation of new provinces, with Parliamentary Affairs Minister Tariq Fazal Chaudhry ",
@@ -552,6 +892,16 @@
       "language": "en"
     },
     {
+      "title": "مکہ معاہدہ اجلاس",
+      "link": "https://www.express.pk/story/2846882/makkah-muahida-ijlas-2846882",
+      "summary": "نئے صوبوں پر پیپلز پارٹی کے واضح موقف کے مقابلے میں حکمران جماعت (ن) لیگ کا پالیسی بیان تادم تحریر سامنے نہیں آیا۔",
+      "image_url": "",
+      "published": "2026-11-29T15:52:59+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
       "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
       "link": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
       "summary": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
@@ -560,6 +910,36 @@
       "source": "BBC News",
       "category": "World",
       "language": "en"
+    },
+    {
+      "title": "درآمدی نظریات کا دھوکہ",
+      "link": "https://www.express.pk/story/2846881/daraamdi-nazriyaat-ka-dhoka-2846881",
+      "summary": "فرانسیسی انقلاب کی کامیابی میں سرمایہ دار طبقے نے مقامی پیداوار بڑھائی تھی۔",
+      "image_url": "",
+      "published": "2026-11-29T15:44:07+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "ستاروں سے آگے سائنسی خودمختاری",
+      "link": "https://www.express.pk/story/2846880/sitaron-se-aagay-scientific-khud-mukhtari-2846880",
+      "summary": "محمد ذیشان علی کی کامیابی کو پاکستان اور چین کے دیرینہ تعلقات کے تناظر میں بھی غیر معمولی اہمیت حاصل ہے",
+      "image_url": "",
+      "published": "2026-11-29T15:43:45+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "اسرائیل نے غزہ کے حق میں بنایا گیا اشتہار امریکی ٹی وی چینل سے ہٹوادیا؛ ویڈیو وائرل",
+      "link": "https://www.express.pk/story/2846879/israel-us-thanks-giving-add-in-channel-remove-to-support-gaza-2846879",
+      "summary": "اس اشتہار میں ایک امریکی بچی اور ایک فلسطینی بچی کی زندگیوں کے درمیان فرق کو دکھایا گیا تھا۔",
+      "image_url": "",
+      "published": "2026-11-29T15:33:32+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "Pakistan's Irfan and Mubashir settle for silver as India claim IBSF Team World Cup title",
@@ -618,386 +998,6 @@
       "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-29/b_1637749_090209_updates.jpg\"/",
       "published": "2026-11-29T15:11:27+00:00",
       "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "مولانا فضل الرحمان کا طبی معائنہ مکمل، اسپتال سے گھر منتقل",
-      "link": "https://jang.com.pk/news/1637748",
-      "summary": "اپوزیشن جماعت جمعیت علماء اسلام کے سربراہ مولانا فضل الرحمان کو طبی معائنہ مکمل ہونے کے بعد گھر منتقل کردیا گیا ہے۔اسپتال ذرائع کے...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-29/b_1637748_085651_updates.jpg\"/",
-      "published": "2026-11-29T15:11:23+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "انقرہ میں یومِ اقبال کی پروقار تقریب، علامہ اقبال کے افکار و فلسفے کو خراجِ عقیدت",
-      "link": "https://jang.com.pk/news/1637747",
-      "summary": "ترکیہ میں پاکستانی سفارتخانہ انقرہ نے پاکستان ایمبیسی انٹرنیشنل اسٹڈی گروپ کے اشتراک سے یومِ اقبال کے سلسلے میں ایک پروقار تقریب کا...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-29/b_1637747_085045_updates.jpg\"/",
-      "published": "2026-11-29T15:11:23+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
-      "summary": "It said the incorrect cause of death was recorded for a patient who died during surgery.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/171d/live/02eb8f30-ebeb-11f1-a13d-afbe46c7013a.jpg",
-      "published": "2026-11-29T15:08:54+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png",
-      "published": "2026-11-29T14:47:03+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Yemen’s army says 123 Houthi fighters ‘neutralized’ in 723 strikes",
-      "link": "https://tribune.com.pk/story/2643034/yemens-army-says-123-houthi-fighters-neutralized-in-723-strikes",
-      "summary": "Army accuses Houthis of killing three, including a 10-year-old boy, in Taiz attack",
-      "image_url": "",
-      "published": "2026-11-29T14:40:14+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "ماضی کی مشہور اداکارہ 36 سال بعد دوبارہ منظرِ عام پر، مداح حیران!",
-      "link": "https://www.express.pk/story/2846877/looks-unrecognisable-36-years-2846877",
-      "summary": "اداکارہ کی بدلی ہوئی شخصیت نے مداحوں کو حیران کر دیا",
-      "image_url": "",
-      "published": "2026-11-29T14:40:14+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "لاس اینجلس کے قریب 5.0 شدت کے زلزلے کے بعد کم از کم 90 آفٹر شاکس",
-      "link": "https://www.express.pk/story/2846876/us-earth-quake-after-shock-los-angelas-2846876",
-      "summary": "لاس اینجلس میں 5.0 سے زیادہ شدت کا زلزلہ گزشتہ 12 سال میں پہلی بار آیا ہے",
-      "image_url": "",
-      "published": "2026-11-29T14:38:55+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "لاس اینجلس؛ خوفناک زلزلے میں ماں کی نومولود کو سینے سے لگاکر بچانے کی ویڈیو وائرل",
-      "link": "https://www.express.pk/story/2846875/los-angeles-earth-quake-mother-safe-new-born-baby-video-viral-2846875",
-      "summary": "اس زلزلے کے بعد 90 سے زیادہ آفٹر شاکس بھی محسوس کیے گئے۔",
-      "image_url": "",
-      "published": "2026-11-29T14:34:40+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "ایڈمن سوسائٹی حادثہ، ملبے سے 15 افراد زندہ، 16 لاشیں نکالی گئیں، ایک تاحال لاپتا ہے، ریسکیو",
-      "link": "https://www.express.pk/story/2846874/admin-society-incident-15-people-rescued-alive-16-bodies-recovered-from-the-rubble-one-still-missing-says-rescue-2846874",
-      "summary": "واقعے کے تقریباً 20 منٹ بعد ریسکیو آپریشن شروع کردیا گیا تھا، ڈی جی ریسکیو 1122 سندھ بریگیڈیئر (ر) واجد صبغت اللہ مہر",
-      "image_url": "",
-      "published": "2026-11-29T14:34:12+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "ایشیا کپ رائزنگ اسٹارز: شکست کے باوجود پاکستان شاہینز کیلیے 5 کروڑ روپے انعام کا اعلان",
-      "link": "https://www.express.pk/story/2846873/asia-cup-rising-stars-rs-50-million-prize-announced-for-pakistan-shaheens-despite-defeat-2846873",
-      "summary": "چیئرمین پی سی بی نے کہا کہ اپنی ٹیم پر فخر ہے، کھلاڑیوں نے بہت اچھا کھیل پیش کیا",
-      "image_url": "",
-      "published": "2026-11-29T14:27:05+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "راولپنڈی: تلخ کلامی پر خاتون کی فائرنگ، 1 خاتون جاں بحق، دوسری زخمی",
-      "link": "https://jang.com.pk/news/1637743",
-      "summary": "علامتی فوٹوراولپنڈی کے گرجا روڈ پر خاتون کی فائرنگ سے ایک خاتون جاں بحق اور دوسری زخمی ہوگئی، واقعہ کا مقدمہ درج کرلیا گیا۔ پولیس کے...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-29/b_1637743_075600_updates.jpg\"/",
-      "published": "2026-11-29T14:11:34+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "فلسطین کا دو ریاستی حل کسی صورت قبول نہیں: حافظ نعیم الرحمان",
-      "link": "https://jang.com.pk/news/1637738",
-      "summary": "حافظ نعیم الرحمان : فائل فوٹو امیر جماعت اسلامی حافظ نعیم الرحمان کا کہنا ہے کہ فلسطین کا دو ریاستی حل کسی صورت قبول نہیں، مسلم...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-29/b_1637738_072429_updates.jpg\"/",
-      "published": "2026-11-29T14:11:28+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "اسپین الیکشن؛ ٹرمپ کے سامنے ڈٹ جانے والے ہسپانوی وزیراعظم کا سیاسی مستقبل خطرے میں",
-      "link": "https://www.express.pk/story/2846871/spain-pm-election-trump-influencer-2846871",
-      "summary": "54 سالہ سانچیز کو یوکرین کے مضبوط حامی اور فلسطینی حقوق کے آواز اٹھانے والے رہنما کے طور پر جانا جاتا ہے",
-      "image_url": "",
-      "published": "2026-11-29T14:10:29+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Switzerland votes to ease strict arms export rules",
-      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg",
-      "published": "2026-11-29T14:09:46+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Iran's supreme leader orders intelligence ministry overhaul",
-      "link": "https://www.dawn.com/news/2047908/irans-supreme-leader-orders-intelligence-ministry-overhaul",
-      "summary": "Iran’s Supreme Leader Ayatollah Mojtaba Khamenei has ordered a shake-up of the country’s intelligence system, said parliamentary speaker Mohammad Baqer Ghalibaf, after incidents in recent years exposed major gaps in Tehran’s security and intelligence apparatus. The government should not delay appointing a permanent minister once legislation to overhaul the i",
-      "image_url": "https://i.dawn.com/large/2026/11/291859045168586.webp",
-      "published": "2026-11-29T14:07:51+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "پیٹرول سبسڈی اسکیم؛ ایک کروڑ 84 لاکھ افراد مستفید، 52 ارب سے زائد رقم تقسیم ہوچکی ہے، وزیراعظم",
-      "link": "https://www.express.pk/story/2846870/prime-minister-petrol-subsidy-scheme-184-million-people-have-benefited-with-over-rs52-billion-distributed-2846870",
-      "summary": "اسکیم کے تحت ووزانہ اوسطاً ڈیڑھ لاکھ نئے صارفین کی رجسٹریشن اعتماد اور حکومتی اقدامات کی کامیابی کامظہر ہے، شہباز شریف",
-      "image_url": "",
-      "published": "2026-11-29T14:07:46+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "’’مریض ٹمٹماتی ہوئی روشنی ہے، ذرا سی غفلت سے بجھ جائے گی!‘‘",
-      "link": "https://www.express.pk/story/2846869/mareez-timtimati-hui-roshni-hai-zara-si-ghaflat-se-bujh-jayegi-2846869",
-      "summary": "ادویہ سازی کے حوالے سے ڈاکٹر عبید علی اور ڈاکٹر روحی عبید کی تصنیف ’Singlas in the shadows‘ کی تقریب رونمائی کا احوال",
-      "image_url": "",
-      "published": "2026-11-29T13:56:40+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-      "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5225/live/e1674410-ebe7-11f1-8b3e-2f7fe53d3e04.png",
-      "published": "2026-11-29T13:38:36+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "بھارت: چار ریچھوں کا حملہ، چڑیا گھر کا ملازم ہلاک",
-      "link": "https://www.express.pk/story/2846868/zookeeper-mauled-to-death-by-four-bears-2846868",
-      "summary": "حکام نے اجازت ملنے کے بعد چاروں ریچھوں کو مار دیا گیا",
-      "image_url": "",
-      "published": "2026-11-29T13:20:24+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "دنیا پنجاب کے اقدامات کی معترف، نوبل سسٹین ایبلٹی ٹرسٹ ہانگ کانگ سمٹ میں مریم نواز کا کلیدی خطاب",
-      "link": "https://www.express.pk/story/2846867/world-recognises-punjabs-initiatives-maryam-nawaz-delivers-keynote-address-at-nobel-sustainability-trust-hong-kong-summit-2846867",
-      "summary": "نوبل سسٹین ایبلٹی ٹرسٹ سمٹ کے چیئرمین پیٹر نوبل نے وزیراعلیٰ مریم نواز کو خصوصی طور پر کلیدی خطاب کے لیے مدعو کیا ہے",
-      "image_url": "",
-      "published": "2026-11-29T13:13:00+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "عظمیٰ بخاری کا شرجیل میمن کے بیان پر ردعمل",
-      "link": "https://jang.com.pk/news/1637739",
-      "summary": "عظمیٰ بخاری - فوٹو: فائلوزیراطلاعات پنجاب عظمیٰ بخاری نے سینئر وزیر سندھ شرجیل میمن کے بیان پر ردعمل دے دیا۔عظمیٰ بخاری نے کہا کہ...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-29/b_1637739_072347_updates.jpg\"/",
-      "published": "2026-11-29T13:11:46+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "چار ماہ میں فری لانسرز نے 760 ملین ڈالر کی آمدن کی: وزیر خزانہ",
-      "link": "https://jang.com.pk/news/1637737",
-      "summary": "وفاقی وزیر خزانہ سینیٹر محمد اورنگزیب نے کہا ہے کہ ہم ڈیجیٹل پاکستان کی جانب بڑے رہے ہیں، پاکستان میں آئی ٹی اور ٹیکنالوجی...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-29/b_1637737_071915_updates.jpg\"/",
-      "published": "2026-11-29T13:11:16+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Watch party",
-      "link": "https://www.dawn.com/news/2047825/watch-party",
-      "summary": "I WATCHED Dar-i-Nijaat because I was sure there was a column in it. There was. I still hate watching it. I did not expect to find myself defending it a fortnight later. Not from its critics in Pakistan, but from India. Last weekend, a café in Central Delhi hosted a watch party for the drama. The organiser, Abu Sufiyan, told The Print he had planned for 10 to",
-      "image_url": "https://i.dawn.com/large/2025/10/68fd8162725b8.jpg",
-      "published": "2026-11-29T13:02:22+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Strong turnout as Spain votes with far right close to power",
-      "link": "https://tribune.com.pk/story/2643017/strong-turnout-as-spain-votes-with-far-right-close-to-power",
-      "summary": "Turnout reached 45.7% by 2pm, up from 40.5% in 2023, as Sanchez mobilised left-wing voters",
-      "image_url": "",
-      "published": "2026-11-29T12:53:28+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "’محاربہ‘ کے الزام میں سزائے موت پانے والی 21 سالہ ترانہ رحیمی: ’بیٹیوں کے چہرے اتنے سوجے ہوئے تھے کہ میں پہچان نہیں سکی‘",
-      "link": "https://www.bbc.com/urdu/articles/cqm2jzdgel8zo?at_medium=RSS&at_campaign=rss",
-      "summary": "نور محمدی، جو اس وقت امریکہ میں مقیم ہیں، کے مطابق جب جڑواں بہنوں کی والدہ نے پہلی بار جیل میں اپنی دونوں بیٹیوں سے ملاقات کی تھی تو اُن (بہنوں) کے چہرے اتنے زیادہ سوجے ہوئے اور زخموں سے بھرے تھے کہ وہ انھیں پہچان نہیں پا رہی تھیں۔",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2474/live/7c560d00-eb19-11f1-99a1-253766e7ad8b.jpg",
-      "published": "2026-11-29T12:50:41+00:00",
-      "source": "BBC Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
-      "link": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
-      "summary": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb63/live/a8ab8480-ebef-11f1-a13d-afbe46c7013a.jpg",
-      "published": "2026-11-29T12:45:33+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "کراچی؛ مختلف علاقوں میں ٹریفک حادثات، خاتون سمیت 4 افراد جاں بحق",
-      "link": "https://www.express.pk/story/2846866/karachi-traffic-accident-in-different-areas-4-people-including-woman-killed-2846866",
-      "summary": "نیو کراچی 2 منٹ چورنگی کے قریب نامعلوم گاڑی کی ٹکر سے خاتون جاں بحق ہوگئیں، ایس ایچ او منظور حسین",
-      "image_url": "",
-      "published": "2026-11-29T12:35:34+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "کراچی؛ سیاسی جماعت کی ریلی، ریڈزون اور اہم شاہراہیں کنٹینرز لگا کر بند",
-      "link": "https://www.express.pk/story/2846865/karachi-political-party-rally-red-zone-and-major-roads-blocked-with-containers-2846865",
-      "summary": "لیاری ایکسپریس وے، نیشنل اور سپر ہائی وے، ایئرپورٹ آنے اور جانے والے شہریوں کے لیے شاہراہ فیصل کھلی رہی",
-      "image_url": "",
-      "published": "2026-11-29T12:20:18+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "پیٹرولیم ریلیف پر سبسڈی کی مد میں 52 ارب روپے جاری کیے جا چکے: شزا فاطمہ",
-      "link": "https://jang.com.pk/news/1637729",
-      "summary": "وفاقی وزیر آئی ٹی شزا فاطمہ : فائل فوٹو وفاقی وزیر آئی ٹی شزا فاطمہ کا کہنا ہے کہ پیٹرولیم ریلیف پر سبسڈی کی مد میں 52 ارب روپے جاری...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-29/b_1637729_051730_updates.jpg\"/",
-      "published": "2026-11-29T12:11:37+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "وزیر داخلہ نے جو بات کی تھی جواب دے دیا، بات ختم: رانا ثناء",
-      "link": "https://jang.com.pk/news/1637733",
-      "summary": "صوبوں کے معاملے پر اتفاق رائے سے آگے بڑھنا چاہیے، رانا ثناء اللّٰہ : فائل فوٹو وزیر اعظم کے مشیر برائے سیاسی امور رانا ثناء اللّٰہ کا...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-29/b_1637733_054313_updates.jpg\"/",
-      "published": "2026-11-29T12:11:30+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "عوام نے مولانا فضل الرحمان کو مسترد کردیا، وزیر تعلیم پنجاب",
-      "link": "https://jang.com.pk/news/1637734",
-      "summary": "وزیر تعلیم پنجاب رانا سکندر حیات نے کہا ہے کہ ملک بھر کے عوام نے مولانا فضل الرحمان کو مسترد کردیا ہے۔وزیر تعلیم پنجاب نے جے یو آئی...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-29/b_1637734_054342_updates.jpg\"/",
-      "published": "2026-11-29T12:11:28+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "سرگودھا پولیس لائن میں داخلے کی کوشش، جعلی لیڈی کانسٹیبل گرفتار",
-      "link": "https://jang.com.pk/news/1637732",
-      "summary": "سرگودھا میں پولیس وردی پہن کر سوشل میڈیا پر ویڈیوز بنانے اور پولیس لائن میں داخل ہونے کی کوشش پر جعلی لیڈی کانسٹیبل کو گرفتار کرلیا...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-29/b_1637732_053836_updates.jpg\"/",
-      "published": "2026-11-29T12:11:27+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "پاکستان فلسطینی عوام کے ناقابل تنسیخ حق خود ارادیت کی بھرپور حمایت کرتا ہے: ایاز صادق",
-      "link": "https://jang.com.pk/news/1637731",
-      "summary": "اسپیکر قومی اسمبلی ایاز صادق : فائل فوٹو اسپیکر قومی اسمبلی ایاز صادق نے فلسطینی عوام سے اظہار یکجہتی کے عالمی دن پر اپنے پیغام میں...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-11-29/b_1637731_053302_updates.jpg\"/",
-      "published": "2026-11-29T12:11:15+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Trump says US market regulator will require 'super intelligence' label for AI",
-      "link": "https://tribune.com.pk/story/2643012/trump-says-us-market-regulator-will-require-super-intelligence-label-for-ai",
-      "summary": "Trump ordered federal agencies in September to adopt \"super intelligence\" in official communications",
-      "image_url": "",
-      "published": "2026-11-29T12:10:13+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "نیتن یاہو کا پھر سے وزیراعظم بننے کا خواب چکنا چور؛ اپوزیشن رہنما نے پیشکش ٹھکرادی",
-      "link": "https://www.express.pk/story/2846864/netanyahu-israel-pm-elcetion-coalation-govt-2846864",
-      "summary": "نیتن یاہو نے تجویز دی تھی کہ ابتدائی مدت کے لیے آئزن کوٹ وزیراعظم بنیں اور بقیہ مدت کے لیے وہ خود بنیں گے",
-      "image_url": "",
-      "published": "2026-11-29T12:06:45+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "پاکستان کے مزید فوجی دستے سعودی عرب روانہ: یہ تعیناتی ریاض کی دفاعی صلاحیتوں کو کیسے بہتر کر سکتی ہے؟",
-      "link": "https://www.bbc.com/urdu/articles/c94gn51j6d33o?at_medium=RSS&at_campaign=rss",
-      "summary": "پاکستانی فوج کے مطابق یہ فوجی دستے دفاعی تعاون کے موجودہ انتظامات کے تحت سعودی عرب میں اپنی ذمہ داریاں انجام دیں گے، جبکہ اس تعیناتی کا مقصد خطے میں درپیش سکیورٹی خدشات کے تناظر میں مملکت کی دفاعی صلاحیتوں کو مزید مضبوط بنانا ہے۔",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2648/live/79cc2560-ebeb-11f1-a13d-afbe46c7013a.jpg",
-      "published": "2026-11-29T12:05:36+00:00",
-      "source": "BBC Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "مولانا اور حکومت میں بات چیت بند نہ ہوئی تو حالات انارکی کی طرف چلے جائیں گے، ملک احمد خان",
-      "link": "https://www.express.pk/story/2846863/if-the-dialogue-between-the-maulana-and-the-government-does-not-continue-the-situation-will-descend-into-anarchy-says-malik-ahmed-khan-2846863",
-      "summary": "بلاول بھٹو کس منطق سے نئے صوبوں کے قیام کی مخالفت کررہے ہیں؟ اسپیکر پنجاب اسمبلی",
-      "image_url": "",
-      "published": "2026-11-29T11:52:59+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "ایران جنگ اور تیل کی پیداواری صلاحیت؛ اوپیک کی میٹنگ کا بڑا فیصلہ آگیا",
-      "link": "https://www.express.pk/story/2846862/opec-puts-off-applying-baseline-production-levels-statement-2846862",
-      "summary": "اوپیک پلس ارکان نے موجودہ مارکیٹ اور غیر یقینی صورتحال پر مشاورت کی",
-      "image_url": "",
-      "published": "2026-11-29T11:43:17+00:00",
-      "source": "Express Urdu",
       "category": "اردو",
       "language": "ur"
     }
