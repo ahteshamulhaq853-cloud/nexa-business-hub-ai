@@ -1,15 +1,585 @@
 {
-  "updated": "2026-12-05T16:45:00.949015+00:00",
+  "updated": "2026-12-05T22:51:57.965357+00:00",
   "items": [
     {
-      "title": "Man Utd game goes ahead after fan protest blocked team bus",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked players from leaving the Old Trafford club's Carrington training ground.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ee4/live/9b9f1240-f0bb-11f1-a018-a520eb14a056.jpg",
-      "published": "2026-12-05T16:38:39+00:00",
+      "title": "King and Queen reveal 2026 Christmas card",
+      "link": "https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss",
+      "summary": "They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9485/live/ce39f3c0-f0b4-11f1-a018-a520eb14a056.jpg",
+      "published": "2026-12-05T22:03:43+00:00",
       "source": "BBC News",
       "category": "World",
       "language": "en"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+      "published": "2026-12-05T22:02:07+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+      "published": "2026-12-05T21:48:29+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "جرمنی کے وزیر خارجہ یوہان واڈے فل پاکستان پہنچ گئے",
+      "link": "https://jang.com.pk/news/1639615",
+      "summary": "جرمن وزیر خارجہ پاکستان کے دو روزہ سرکاری دورے پر اسلام آباد پہنچ گئے۔ترجمان دفترخارجہ نے کہا ہے کہ ایڈیشنل سیکریٹری یورپ عائشہ علی...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639615_021328_updates.jpg\"/",
+      "published": "2026-12-05T21:12:39+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "بلوچستان کی ترقی کو نشانہ بنانے والے ناکام ہوں گے، عطاء اللّٰہ تارڑ",
+      "link": "https://jang.com.pk/news/1639625",
+      "summary": "وزیر اطلاعات عطاء اللّٰہ تارڑ نے کہا ہے کہ ریکوڈک ریسکیو آپریشن کامیابی کے ساتھ مکمل کرلیا گیا۔ایک بیان میں انہوں نے کہا کہ پاک فوج...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639625_022912_updates.jpg\"/",
+      "published": "2026-12-05T21:12:12+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+      "published": "2026-12-05T20:56:26+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "ریکوڈک میں سکیورٹی آپریشن مکمل: تین غیرملکی ملازمین سمیت نو افراد ہلاک، سات حملہ آور بھی مارے گئے",
+      "link": "https://www.bbc.com/urdu/articles/cv36g3e16w7yo?at_medium=RSS&at_campaign=rss",
+      "summary": "پاکستان میں حکام کا کہنا ہے کہ بلوچستان میں واقع ریکوڈک کان کُنی منصوبے کے کیمپ پر عسکریت پسندوں کے حملے کے بعد وہاں یرغمال بنائے گئے ملازمین کی بازیابی کا آپریشن مکمل کر لیا گیا ہے تاہم اس دوران حملہ آوروں نے تین غیرملکی ملازمین اور پانچ پاکستانی شہریوں کو ہلاک کر دیا۔ ادھر بیرک مائننگ کارپوریشن نے ایک بیان میں اس منصوبے پر جاری کام معطل کرنے کا اعلان کر دی",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a084/live/dd278540-f0ce-11f1-9105-71ad8febac3b.jpg",
+      "published": "2026-12-05T20:49:27+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
+      "published": "2026-12-05T20:46:13+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "ریکوڈک کا المناک واقعہ عالمی برادری کے لیے لمحہ فکریہ ہے، سرفراز بگٹی",
+      "link": "https://jang.com.pk/news/1639613",
+      "summary": "وزیراعلیٰ بلوچستان سرفراز بگٹی نے سانحہ ریکوڈک میں جاں بحق افراد کے اہل خانہ سے تعزیت اور ہمدردی کا اظہار کرتے ہوئے کہا ہے کہ امن...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639613_014757_updates.jpg\"/",
+      "published": "2026-12-05T20:12:31+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "میجر شبیر شریف شہید کا 55واں یومِ شہادت، مسلح افواج نے خراجِ عقیدت پیش کیا",
+      "link": "https://jang.com.pk/news/1639614",
+      "summary": "میجر شبیر شریف شہید کے 55ویں یومِ شہادت پر مسلح افواج نے خراجِ عقیدت پیش کیا ہے۔فیلڈ مارشل سید عاصم منیر سمیت افواج کے سربراہان نے بھی...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-06/b_1639614_013832_updates.jpg\"/",
+      "published": "2026-12-05T20:12:16+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "فورٹ ہُڈ حملہ آور نضال حسن کو امریکی فوج نے فائرنگ سکواڈ کے ذریعے سزائے موت دے دی",
+      "link": "https://www.bbc.com/urdu/articles/ckgel7dqv1elo?at_medium=RSS&at_campaign=rss",
+      "summary": "امریکی فوج کے سابق ماہرِ نفسیات حسن جنھوں نے 2009 میں ٹیکساس کے فورٹ ہڈ فوجی اڈے پر 13 غیر مسلح فوجیوں کو ہلاک کیا تھا، 1961 کے بعد امریکی فوج کے ہاتھوں سزائے موت پانے والے پہلے شخص ہیں۔",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b598/live/84046220-c3b6-11f1-a0b5-7b6bc14012a9.png",
+      "published": "2026-12-05T19:51:05+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "US army executes Fort Hood shooter Nidal Hasan by firing squad",
+      "link": "https://www.dawn.com/news/2049250/us-army-executes-fort-hood-shooter-nidal-hasan-by-firing-squad",
+      "summary": "A firing squad executed Fort Hood gunman Nidal Hasan on Saturday for a deadly 2009 shooting rampage, a US army spokesperson said, marking the first time the US military has put a soldier to death in 65 years. The execution, the army’s first by firing squad since World War Two, followed the former military psychiatrist’s failed last-minute appeal to the US Su",
+      "image_url": "https://i.dawn.com/large/2026/12/060036280eb3c65.webp",
+      "published": "2026-12-05T19:39:40+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Wiegman building England 2.0 as World Cup beckons",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+      "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0751/live/ea99bf30-f0d9-11f1-9e7a-2f3e6e7f1688.jpg",
+      "published": "2026-12-05T19:31:15+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Cuba condemns airspace violation after plane flies over Havana, pamphlets scattered",
+      "link": "https://arynews.tv/cuba-condemns-airspace-violation-after-plane-flies-over-havana-pamphlets-scattered",
+      "summary": "",
+      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/low-flying-jet-sped-over-Havana-.jpg",
+      "published": "2026-12-05T19:29:19+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+      "link": "https://arynews.tv/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning",
+      "summary": "",
+      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/NSA-logo.jpg",
+      "published": "2026-12-05T19:18:10+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "How Ashleigh Gardner inspired Sydney Sixers’ WBBL triumph",
+      "link": "https://arynews.tv/how-ashleigh-gardner-inspired-sydney-sixers-wbbl-triumph",
+      "summary": "",
+      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-16.jpg",
+      "published": "2026-12-05T19:15:32+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Ahsan Iqbal calls for human-centric cities, mandatory green standards",
+      "link": "https://arynews.tv/ahsan-iqbal-calls-for-human-centric-cities-mandatory-green-standards",
+      "summary": "",
+      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Ahsan.jpg",
+      "published": "2026-12-05T19:01:23+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Two men die in Channel crossing after girl's death",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/006f/live/3a296f20-f006-11f1-9c9e-5f99ba2fa060.jpg",
+      "published": "2026-12-05T18:59:11+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Minimum wage and legal rights of foreign workers in Qatar",
+      "link": "https://arynews.tv/minimum-wage-and-legal-rights-of-foreign-workers-in-qatar",
+      "summary": "",
+      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Qatar-Pakistan-flag.jpg",
+      "published": "2026-12-05T18:57:56+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
+      "published": "2026-12-05T18:55:01+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "بلاول بھٹو کا ریفرنڈم اور نئے صوبوں کے قیام کے حوالے سے مئوقف تبدیل نہیں ہوا، حامد میر ... شہباز شریف کی کوششوں سے ان کے لب لہجے میں نرمی آئی ہے، محسن نقوی کا یہ بیان درست ... مزید",
+      "link": "https://urdupoint.com/n/5035361",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/pic_b4a1c_1788628575.jpg._3",
+      "published": "2026-12-05T18:48:53+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "مقبوضہ کشمیر: بھارتی پولیس نے بارہمولہ، اسلام آباد اضلاع سے 7 نوجوان گرفتار کر لیے",
+      "link": "https://urdupoint.com/n/5035360",
+      "summary": "",
+      "image_url": "",
+      "published": "2026-12-05T18:44:11+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "سرینگر: غیر مقامی شخص مردہ پایا گیا",
+      "link": "https://urdupoint.com/n/5035359",
+      "summary": "",
+      "image_url": "",
+      "published": "2026-12-05T18:44:08+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "ریکوڈک حملے کا مقصد پاکستان کی سلامتی اور معاشی ترقی کو نقصان پہنچانا ہے، دہشت گردوں اور ان کے بیرونی سرپرستوں کو کامیاب نہیں ہونے دیں گے، وزیراعظم شہباز شریف",
+      "link": "https://urdupoint.com/n/5035358",
+      "summary": "",
+      "image_url": "",
+      "published": "2026-12-05T18:44:06+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "آر فور گروپ کا علاقائی کشیدگی میں کمی اور بحرانوں کے سفارتی حل کے لیے مشترکہ کوششیں تیز کرنے پر اتفاق،مشترکہ اعلامیہ جاری",
+      "link": "https://urdupoint.com/n/5035357",
+      "summary": "",
+      "image_url": "",
+      "published": "2026-12-05T18:44:03+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "جرمن وزیر خارجہ جوہان ڈیوڈ واڈے فل سرکاری دورے پر پاکستان پہنچ گئے",
+      "link": "https://urdupoint.com/n/5035356",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2023/125x125/pic_6f1ad_1678104327.jpg._3",
+      "published": "2026-12-05T18:44:01+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "برلن میں پاکستانی طلبہ کے لیے سفارتخانے کے زیر اہتمام تعارفی و نیٹ ورکنگ تقریب، جرمنی میں تعلیمی اور پیشہ ورانہ زندگی سے متعلق رہنمائی فراہم کی گئی",
+      "link": "https://urdupoint.com/n/5035355",
+      "summary": "",
+      "image_url": "",
+      "published": "2026-12-05T18:43:04+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "میر واعظ کا بھارت میں جمہوری اداروں کی روز بہ روز گرتی ہوئی ساکھ پر اظہار تشویش،مسائل کا ذکر کرنے پر اگلے جمعہ کو جامع مسجد جانے سے روک دیا جاتا ہے، سینئر حریت رہنما",
+      "link": "https://urdupoint.com/n/5035354",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/mirwaiz-umar-farooq-20261123154046-f911f5.jpg._3",
+      "published": "2026-12-05T18:43:01+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Govt says 8, including 3 foreigners, martyred in terrorist attack on Reko Diq camp as rescue operation concludes",
+      "link": "https://www.dawn.com/news/2049174/govt-says-8-including-3-foreigners-martyred-in-terrorist-attack-on-reko-diq-camp-as-rescue-operation-concludes",
+      "summary": "The government said on Saturday that eight people, including three foreigners, were martyred while seven terrorists were killed in a terrorist attack on the Reko Diq mining project camp in Balochistan’s Chagai district. In a post on the social media platform X, the government said: “On the night of Dec 4/5, terrorists belonging to Indian-sponsored Fitna ul H",
+      "image_url": "https://i.dawn.com/large/2026/12/05171711592d67b.webp",
+      "published": "2026-12-05T18:14:02+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "پاسکو گوداموں سے 7 ارب کی گندم چوری کا اسکینڈل ہائی پروفائل قرار",
+      "link": "https://jang.com.pk/news/1639608",
+      "summary": "فیڈرل انویسٹی گیشن ایجنسی نے پاکستان ایگلریکلچرل اسٹوریج اینڈ سروسز کارپوریشن لمیٹڈ گوداموں سے 7 ارب کی گندم چوری کے اسکینڈل کو...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639608_113244_updates.jpg\"/",
+      "published": "2026-12-05T18:12:55+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "وزیراعظم کی ریکو ڈک میں گھناؤنے حملے کی مذمت، سیکیورٹی فورسز کو خراج تحسین",
+      "link": "https://jang.com.pk/news/1639607",
+      "summary": "فائل فوٹو۔وزیراعظم شہباز شریف نے ریکو ڈک میں دہشت گردی کے گھناؤنے حملے کی مذمت کرتے ہوئے کہا ہے کہ حملے میں 3 غیر ملکی شہریوں، 5...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639607_111725_updates.jpg\"/",
+      "published": "2026-12-05T18:12:14+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "MEPCO announces power shutdown schedule for THESE areas",
+      "link": "https://arynews.tv/mepco-announces-power-shutdown-schedule-for-these-areas",
+      "summary": "",
+      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Mepco.jpg",
+      "published": "2026-12-05T18:11:59+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "ریکوڈک آپریشن قومی عزم، پیشہ ورانہ مہارت اور بہادری کی روشن مثال ہے، ایک ہزار سے زائد ملازمین کی بازیابی اور سات دہشت گردوں کا خاتمہ سکیورٹی فورسز کی غیر معمولی صلاحیت ... مزید",
+      "link": "https://urdupoint.com/n/5035353",
+      "summary": "",
+      "image_url": "",
+      "published": "2026-12-05T18:07:10+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "خیبر پختونخوا کی ثقافت، موسیقی اور روایتی کھانے لوک میلہ کی توجہ کا مرکز، میوزیکل نائٹ میں علاقائی فنکاروں کی شاندار پرفارمنس",
+      "link": "https://urdupoint.com/n/5035352",
+      "summary": "",
+      "image_url": "",
+      "published": "2026-12-05T18:07:08+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "پاکستان کی ریکوڈک کان کنی منصوبے پر دہشت گرد حملے کی شدید مذمت، پاکستان دہشت گردی کے ناسور کے خاتمے کے لیے پُرعزم ہے، سیکرٹری خارجہ",
+      "link": "https://urdupoint.com/n/5035351",
+      "summary": "",
+      "image_url": "",
+      "published": "2026-12-05T18:07:01+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Geohot says AI outperforms him at coding in new post",
+      "link": "https://arynews.tv/geohot-says-ai-outperforms-him-at-coding-in-new-post",
+      "summary": "",
+      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/George-Hotz.jpg",
+      "published": "2026-12-05T18:03:06+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Reko Diq hostage rescue operation successfully completed",
+      "link": "https://arynews.tv/pakistan-says-reko-diq-hostage-rescue-operation-successfully-completed",
+      "summary": "",
+      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Reco-deq.jpg",
+      "published": "2026-12-05T17:55:29+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Pakistan, Saudi Arabia, Turkiye, Egypt reaffirm support for US-Iran mediation efforts",
+      "link": "https://www.dawn.com/news/2049185/pakistan-saudi-arabia-turkiye-egypt-reaffirm-support-for-us-iran-mediation-efforts",
+      "summary": "Pakistan, Saudi Arabia, Turkiye and Egypt on Saturday reaffirmed their support for mediation efforts by Islamabad and Doha to address tensions in the region and underscored their commitment to strengthening joint coordination and consultation, the Foreign Office (FO) said. The seventh R-4 ministerial meeting took place on the sidelines of the 24th Doha Forum",
+      "image_url": "https://i.dawn.com/large/2026/12/05204107775b3e5.webp",
+      "published": "2026-12-05T17:55:02+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "احسن اقبال کا دورہ چین، سی پیک کے دوسرے مرحلے میں سرمایہ کاری، ٹیکنالوجی منتقلی اور صنعتی تعاون پر توجہ",
+      "link": "https://urdupoint.com/n/5035350",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/pic_1793765339_574115.jpg._3",
+      "published": "2026-12-05T17:53:08+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "آج بھارتی میڈیا نے غیر ملکی شہریوں سمیت بے گناہ محنت کشوں کو یرغمال بنانے والے دہشت گردوں کی حوصلہ افزائی کی،اس کے برعکس پاکستانیوں نےپہلگام دہشت گرد حملہ کی مذمت کی تھی، ... مزید",
+      "link": "https://urdupoint.com/n/5035349",
+      "summary": "",
+      "image_url": "",
+      "published": "2026-12-05T17:53:05+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "دانیال چوہدری کا چھوٹے صوبوں کے قیام کو عوامی فلاح سے جوڑنے پر زور، رائے عامہ تشکیل دینے کی ضرورت پر تاکید",
+      "link": "https://urdupoint.com/n/5035348",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/pic_1793851951_575414.jpg._3",
+      "published": "2026-12-05T17:53:02+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "ہمارے بچے ملک کی بقا کے لیے جانیں قربان کر رہے ہیں اور ہم طاقت کی لڑائی میں مصروف ہیں، خواجہ آصف ... پاکستان دنیا بھر میں صلح اور امن کی بات کرتا ہے، تو کیا ہمارے سیاست دان ... مزید",
+      "link": "https://urdupoint.com/n/5035347",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2024/125x125/pic_c65a8_1728716097.jpg._3",
+      "published": "2026-12-05T17:49:21+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "ریکوڈک آپریشن قومی عزم، پیشہ ورانہ مہارت اور بہادری کی روشن مثال ہے، طارق فضل چوہدری ... ایس ایس جی نے کامیاب کارروائی میں ساتوں دہشت گردوں کو ہلاک کرکے ایک ہزار سے زائد ... مزید",
+      "link": "https://urdupoint.com/n/5035346",
+      "summary": "",
+      "image_url": "",
+      "published": "2026-12-05T17:40:06+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "ریکوڈک آپریشن میں ایک ہزار سے زائد ملازمین کی بحفاظت بازیابی سکیورٹی فورسز کی غیر معمولی پیشہ ورانہ صلاحیت کا ثبوت ہے، صدر آصف علی زرداری",
+      "link": "https://urdupoint.com/n/5035345",
+      "summary": "",
+      "image_url": "",
+      "published": "2026-12-05T17:32:01+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "یمن: اقوام متحدہ تعز میں انسانی امدادی سامان کی ترسیل میں کامیاب",
+      "link": "https://urdupoint.com/n/5035344",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/pic_1796491812_7578c.jpg._3",
+      "published": "2026-12-05T17:30:12+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "غذائی تحفظ: خود کاشتہ اناج میں مدد کے لیے تقریباً 3 ارب درکار",
+      "link": "https://urdupoint.com/n/5035343",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/pic_1796491805_b4a11.jpg._3",
+      "published": "2026-12-05T17:30:05+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "کویت میں غیرملکی بچہ چھت سے گرکر ہلاک ... کویتی حکام کے مطابق تفتیشی ٹیم واقعے کی تحقیقات کررہی ہے ، ذمہ داراں کے خلاف سخت کاروائی کی جائے گی",
+      "link": "https://urdupoint.com/n/5035342",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/pic_368ff_1796491710.jpg._3",
+      "published": "2026-12-05T17:26:39+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "WHO names Perijove COVID variant as U.S. health officials track spread",
+      "link": "https://arynews.tv/who-names-perijove-covid-variant-as-u-s-health-officials-track-spread",
+      "summary": "",
+      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/COVID-19.jpg",
+      "published": "2026-12-05T17:16:56+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "بلوچستان اور خیبرپختونخوا میں دہشت گردی کے پیچھے بھارت کا ہاتھ ہے، خواجہ آصف ... ۷بھارت اپنی شکست کا بدلہ دہشت گردوں کے ذریعے لینے کی کوشش کر رہا ہے، وزیر دفاع کی سیالکوٹ ... مزید",
+      "link": "https://urdupoint.com/n/5035341",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/pic_1793695319_115863.jpg._3",
+      "published": "2026-12-05T17:15:13+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "اسحاق ڈار کی دوحہ فورم کے موقع پر ایرانی وزیر خارجہ عباس عراقچی سے ملاقات ... ۷پاکستان اور ایران کے قریبی برادرانہ تعلقات کی توثیق، دوطرفہ تعاون مزید مضبوط بنانے کے طریقوں ... مزید",
+      "link": "https://urdupoint.com/n/5035340",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/doha-december-05-deputy-prime-minister-foreign-minister-sena-20261205224508-87e22c.jpg._3",
+      "published": "2026-12-05T17:15:11+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "کویت کی ریکوڈک منصوبے کے کیمپ پر دہشت گرد حملے کی شدید مذمت، پاکستان سے مکمل یکجہتی کا اظہار ... ۷کویتی وزارت خارجہ کا جانی نقصان، افراد کے زخمی ہونے اور متعدد افراد کو ... مزید",
+      "link": "https://urdupoint.com/n/5035339",
+      "summary": "",
+      "image_url": "",
+      "published": "2026-12-05T17:15:08+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "کویت میں پانچ بھارتی شہری منشیات فروخت کرتے پکڑے گئے ... کویتی حکام نے بھارتی شہریوں سے منشیات برآمد کرکے انہیں حراست میں لے لیا ہے",
+      "link": "https://urdupoint.com/n/5035338",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/pic_8ed91_1796491023.jpg._3",
+      "published": "2026-12-05T17:14:54+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "نائب وزیراعظم اسحاق ڈار کی ایرانی وزیر خارجہ عباس عراقچی سے ملاقات، دوطرفہ تعاون مزید مستحکم بنانے پر اتفاق",
+      "link": "https://urdupoint.com/n/5035337",
+      "summary": "",
+      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/doha-december-05-deputy-prime-minister-foreign-minister-sena-20261205224508-87e22c.jpg._3",
+      "published": "2026-12-05T17:13:04+00:00",
+      "source": "UrduPoint",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "اسحاق ڈار کی عباس عراقچی سے ملاقات، خطے کی بدلتی صورتحال پر گفتگو",
+      "link": "https://jang.com.pk/news/1639605",
+      "summary": "تصویر، پی آئی ڈینائب وزیراعظم، وزیر خارجہ سینیٹر اسحاق ڈار کی ایرانی وزیر خارجہ عباس عراقچی سے ملاقات ہوئی ہے۔ترجمان دفتر خارجہ کے...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639605_104403_updates.jpg\"/",
+      "published": "2026-12-05T17:12:13+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "India deploys snipers, drones, goats in 'man-eater' tiger search",
+      "link": "https://www.dawn.com/news/2049241/india-deploys-snipers-drones-goats-in-man-eater-tiger-search",
+      "summary": "India’s southernmost state has deployed armed commandos, thermal drones and even goats in a bid to find a tiger that escaped from its zoo enclosure, officials and local media reports said on Saturday. The tiger, named T37, was found missing from its cage at the Arignar Anna Zoological Park in Tamil Nadu state on Saturday morning, state Forest Minister RV Ran",
+      "image_url": "https://i.dawn.com/large/2026/12/052139022bd0ea8.webp",
+      "published": "2026-12-05T17:01:59+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Trump renames California forest after film star John Wayne",
+      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
+      "published": "2026-12-05T16:59:38+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "LDA Governing Body approves Lahore Division Master Plan 2050",
+      "link": "https://arynews.tv/lda-governing-body-approves-lahore-division-master-plan-2050",
+      "summary": "",
+      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-13.jpg",
+      "published": "2026-12-05T16:52:33+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "بلوچستان کے صحرائی قصبے ریکوڈک میں اربوں ڈالر مالیت کے سونے اور تانبے کی کان کُنی کا منصوبہ کیا ہے؟",
+      "link": "https://www.bbc.com/urdu/articles/c60rkjvy7wxeo?at_medium=RSS&at_campaign=rss",
+      "summary": "بلوچستان کو پاکستان کا معدنیاتی مرکز کہا جاتا ہے جہاں سونے، تانبے، کوئلے، کرومائٹ، سیسہ اور زنک سمیت متعدد معدنیات کے ذخائر موجود ہیں۔ ان میں سے کئی معدنیات کو سٹریٹجک اہمیت حاصل ہے۔ جیولوجیکل سروے آف پاکستان نے 1970 کی دہائی میں ضلع چاغی کے ریکوڈک اور سیندک علاقوں میں سونے اور تانبے کے ذخائر کی نشاندہی کی تھی۔",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e08/live/edc33dc0-f0ad-11f1-bc8d-79584d2d9d2b.jpg",
+      "published": "2026-12-05T16:52:00+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "India behind terrorism in Balochistan and KP, Says Khawaja Asif",
@@ -22,9 +592,59 @@
       "language": "en"
     },
     {
+      "title": "PSX slumps on bank fallout",
+      "link": "https://tribune.com.pk/story/2644100/psx-slumps-on-bank-fallout",
+      "summary": "KSE-100 index loses 2.18%; investor sentiment deteriorates over US action",
+      "image_url": "",
+      "published": "2026-12-05T16:13:32+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Binance launches $10m AI security fund",
+      "link": "https://tribune.com.pk/story/2644104/binance-launches-10m-ai-security-fund",
+      "summary": "Crypto industry steps up defences against AI-related encryption risks",
+      "image_url": "",
+      "published": "2026-12-05T16:13:32+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Pressure mounts on Nvidia board",
+      "link": "https://tribune.com.pk/story/2644103/pressure-mounts-on-nvidia-board",
+      "summary": "Directors under fire after CEO's controversial testimony in Senate",
+      "image_url": "",
+      "published": "2026-12-05T16:13:32+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "CCP imposes Rs15m penalty on tractor maker",
+      "link": "https://tribune.com.pk/story/2644101/ccp-imposes-rs15m-penalty-on-tractor-maker",
+      "summary": "Case concerns advertisement making misleading fuel saving claim",
+      "image_url": "",
+      "published": "2026-12-05T16:13:32+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "IMF seeks auto policy roadmap",
+      "link": "https://tribune.com.pk/story/2644095/imf-seeks-auto-policy-roadmap",
+      "summary": "Asks about practical steps to meet vehicle export, revenue collection targets",
+      "image_url": "",
+      "published": "2026-12-05T16:13:32+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
       "title": "برطانوی ہائی کمشنر کا بلوچستان میں دہشت گرد حملے پر اظہار تشویش",
       "link": "https://jang.com.pk/news/1639596",
-      "summary": "ہائی کمشنر جین میریٹ۔پاکستان میں برطانوی ہائی کمشنر جین میریٹ نے بلوچستان میں دہشت گردوں کے حملے پر اظہار تشویش کرتے ہوئے کہا ہے کہ...",
+      "summary": "پاکستان میں برطانوی ہائی کمشنر جین میریٹ نے بلوچستان میں دہشت گردوں کے حملے پر اظہار تشویش کرتے ہوئے کہا ہے کہ پاکستان میں تشدد...",
       "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639596_093003_updates.jpg\"/",
       "published": "2026-12-05T16:12:49+00:00",
       "source": "Jang",
@@ -44,7 +664,7 @@
     {
       "title": "بلوچستان میں دہشتگردی کے پیچھے بھارت کا ہاتھ ہے، خواجہ آصف",
       "link": "https://jang.com.pk/news/1639593",
-      "summary": "وزیر دفاع خواجہ آصف۔وزیر دفاع خواجہ آصف نے کہا کہ بلوچستان میں دہشت گردی کے پیچھے بھارت کا ہاتھ ہے، خیبر پختونخوا اور بلوچستان میں...",
+      "summary": "وزیر دفاع خواجہ آصف نے کہا کہ بلوچستان میں دہشت گردی کے پیچھے بھارت کا ہاتھ ہے، خیبر پختونخوا اور بلوچستان میں دہشت گردی بھارتی...",
       "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639593_091528_updates.jpg\"/",
       "published": "2026-12-05T16:12:27+00:00",
       "source": "Jang",
@@ -52,262 +672,32 @@
       "language": "ur"
     },
     {
-      "title": "جیکب آباد میں دو سال سے خالی اے ڈی سی ون کی نشست پر ارسلان چوہدری تعینات، دو سال تک اختیارات استعمال کرنے والے افسران کون تھی سابقہ احکامات، فیصلوں اور سرکاری اقدامات ... مزید",
-      "link": "https://urdupoint.com/n/5035271",
-      "summary": "",
+      "title": "اسلام آباد، 12 سالہ گھریلو ملازمہ بازیاب، میاں بیوی گرفتار",
+      "link": "https://jang.com.pk/news/1639598",
+      "summary": "اسلام آباد پولیس نے نیلور کے علاقے میں گھر میں کام کرنے والی بچی بازیاب کرالی۔پولیس نے 12 سالہ بچی پر مسلسل جسمانی تشدد کرنے والے...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639598_094045_updates.jpg\"/",
+      "published": "2026-12-05T16:12:07+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "ریکوڈک ریسکیو آپریشن کامیابی سے مکمل کرلیا گیا، تمام 7 دہشتگرد ہلاک کردیے گئے",
+      "link": "https://jang.com.pk/news/1639600",
+      "summary": "حکومت پاکستان کا کہنا ہے کہ ریکوڈک ریسکیو آپریشن کامیابی سے مکمل کرلیا گیا، آپریشن کے دوران تمام 7 دہشت گرد ہلاک کردیے گئے،...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639600_100131_updates.jpg\"/",
+      "published": "2026-12-05T16:12:03+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "لاہور: بارش کے باعث مکان کی چھت گرنے سے میاں بیوی جاں بحق",
+      "link": "https://www.express.pk/story/2848019/lahore-husband-and-wife-killed-after-house-roof-collapses-due-to-rain-2848019",
+      "summary": "جاں بحق افراد کی شناخت شاہد علی اور ان کی اہلیہ ثمینہ بی بی کے نام سے ہوئی ہے",
       "image_url": "",
-      "published": "2026-12-05T15:50:53+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "جیکب آباد میں آوارہ کتوں کی دہشت، 3 بچوں سمیت 4 افراد کو کاٹ کر زخمی کردیا، 2 اور 5 سالہ کمسن بچے بھی متاثر، تمام زخمی سول اسپتال منتقل",
-      "link": "https://urdupoint.com/n/5035270",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:51+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "جیکب آباد جمس میں ذیابیطس اور موٹاپے کے بڑھتے خطرات سے متعلق آگاہی سیشن، ڈاکٹر رخسار جبران کا خصوصی لیکچر، متوازن غذا، ورزش اور بروقت تشخیص کو بیماریوں سے بچاؤ کا مؤثر ... مزید",
-      "link": "https://urdupoint.com/n/5035269",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:48+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "پنوعاقل کی مندر گلی خواتین بازار میں ٹریفک جام معمول بن گیا، رکشوں اور ریڑھیوں کی بے ہنگم پارکنگ سے شہری پریشان ... تجاوزات کے خاتمے کے لیے عملے کی عدم موجودگی اور میونسپل ... مزید",
-      "link": "https://urdupoint.com/n/5035268",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:43+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "بدین، جے یو آئی رہنماؤں اور کارکنوں کی گرفتاریوں کے خلاف علامتی بھوک ہڑتال ... بدین پریس کلب کے سامنے سیکڑوں کارکنوں کا احتجاج، مولانا راشد محمود سومرو سمیت تمام گرفتار ... مزید",
-      "link": "https://urdupoint.com/n/5035267",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:40+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "کراچی، بندھانی کالونی میں گھر سے 28 سالہ نوجوان کی گولی لگی لاش برآمد ... پولیس نے مختلف پہلوؤں سے تحقیقات شروع کردیں، جائے وقوعہ سے گولی کا خول ملا، پستول برآمد نہ ہوسکا",
-      "link": "https://urdupoint.com/n/5035266",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:38+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "کراچی، ایم نائن موٹروے پر تاجر کے مبینہ اغوا کی کوشش ناکام، مغوی نے چلتی گاڑی سے چھلانگ لگا دی ... مسلح افراد نے مزاحمت پر فائرنگ کرکے شہری کو زخمی کردیا، مغوی عارف کا 15 ... مزید",
-      "link": "https://urdupoint.com/n/5035265",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:35+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "جامعہ کراچی کے اسٹاف کلب کی نئی بکنگز معطل، واقعے کی تحقیقات کے لیے تین رکنی کمیٹی قائم ... کمیٹی کو تین روز میں رپورٹ پیش کرنے کی ہدایت؛ غیر مجاز افراد کو سہولیات فراہم ... مزید",
-      "link": "https://urdupoint.com/n/5035264",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:33+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "جامعہ کراچی میں فائر سیفٹی انتظامات مزید مؤثر بنانے کا فیصلہ، کے ایم سی سے تکنیکی معاونت طلب ... کیمپس کا جامع فائر سیفٹی آڈٹ، حفاظتی آلات کی تنصیب اور عملے کی تربیت کی ... مزید",
-      "link": "https://urdupoint.com/n/5035263",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:30+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "کراچی ایئرپورٹ کا رن وے 25 ایل ایک ماہ تک روزانہ چار گھنٹے بند رکھنے کا فیصلہ ... لائٹنگ سسٹم کی مرمت کے باعث صبح 8 سے دوپہر 12 بجے تک فلائٹ آپریشن معطل رہے گا، پی اے اے نے نوٹم ... مزید",
-      "link": "https://urdupoint.com/n/5035262",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:28+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "منگھو پیر میں پاکستان کسٹمز انڈس کی کارروائی، 38 لاکھ روپے سے زائد مالیت کا اسمگل شدہ سامان اور گاڑی ضبط ... کسٹمز ٹیم پر حملے اور سرکاری کارروائی میں رکاوٹ ڈالنے کی کوشش ... مزید",
-      "link": "https://urdupoint.com/n/5035261",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:25+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "ڈریپ نے بلڈ پریشر، الرجی، کان اور آنکھوں کے انفیکشن کی چار ادویات کے مخصوص بیچز پر پابندی عائد کردی ... لیبارٹری ٹیسٹ میں غیر معیاری اور مضرِ صحت قرار دی گئیں، سپلائی ہونے ... مزید",
-      "link": "https://urdupoint.com/n/5035260",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:23+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "ڈاکٹر فاروق ستار کا راشد ممتاز کی بڑی بہن کے انتقال پر اظہارِ تعزیت ... ایم کیو ایم پاکستان کے تمام ذمہ داران اور کارکنان غمزدہ خاندان کے دکھ میں برابر کے شریک ہیں، مرحومہ ... مزید",
-      "link": "https://urdupoint.com/n/5035259",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:16+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "سندھ میں 12 دسمبر سے انسدادِ پولیو مہم شروع ہوگی، ایک کروڑ 3 لاکھ 30 ہزار بچوں کو قطرے پلانے کا ہدف ... پولیو مہم کے دوران تمام فیلڈ افسران کی چھٹیاں منسوخ، 30 اضلاع میں وٹامن ... مزید",
-      "link": "https://urdupoint.com/n/5035258",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:14+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "ڈاکٹر خالد مقبول صدیقی کی ریکوڈک کیمپ پر حملے کی شدید مذمت، شہداء کے اہل خانہ سے اظہارِ تعزیت ... 0 سے زائد یرغمالیوں کی بازیابی سیکیورٹی فورسز کی قابلِ تحسین کامیابی ہے، ... مزید",
-      "link": "https://urdupoint.com/n/5035257",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:11+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "پیپلز پارٹی نئے صوبوں کے قیام کی آئینی بات سے خوفزدہ ہے، نئے انتظامی یونٹس کا فائدہ تمام قومیتوں کو ہوگا، سید مصطفی کمال ... سندھ کو این ایف سی کے تحت سالانہ اربوں روپے ... مزید",
-      "link": "https://urdupoint.com/n/5035256",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:08+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "صدر مملکت آصف زرداری سے وزیر داخلہ محسن نقوی کی سکھر میں ملاقات ... ناصر شاہ کی رہائش گاہ پر ہونے والی ملاقات میں ملکی صورتحال اور باہمی دلچسپی کے امور پر تبادلہ خیال کیاگیا",
-      "link": "https://urdupoint.com/n/5035255",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:50:06+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Pakistan, Saudi Arabia, Turkiye and Egypt discuss Gaza and tensions in the Gulf: FO",
-      "link": "https://www.dawn.com/news/2049185/pakistan-saudi-arabia-turkiye-and-egypt-discuss-gaza-and-tensions-in-the-gulf-fo",
-      "summary": "Pakistan, Saudi Arabia, Turkiye and Egypt on Saturday exchanged views on regional developments, including the situation in Gaza and tensions in the Gulf, the Foreign Office (FO) said. The seventh R-4 ministerial meeting took place on the sidelines of the 24th Doha Forum. Deputy Prime Minister and Foreign Minister Ishaq Dar participated in the meeting. “The m",
-      "image_url": "https://i.dawn.com/large/2026/12/05204107775b3e5.webp",
-      "published": "2026-12-05T15:42:25+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "اسلام آباد پولیس نے کمسن گھریلو ملازمہ پر مبینہ تشدد کرنے والے میاں بیوی کو گرفتار کر لیا",
-      "link": "https://urdupoint.com/n/5035253",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:42:01+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "خواتین کی کہانیوں اور تخلیقی صلاحیتوں پر مبنی آرٹ نمائش‘‘ہر ورلڈ، ہر کلرز’’کا افتتاح ... خواتین کے احساسات، تجربات اور جدوجہد کو اجاگر کرنا ایک منفرد اور مؤثر اقدام ... مزید",
-      "link": "https://urdupoint.com/n/5035252",
-      "summary": "",
-      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/pic_1793801025_611721.jpg._3",
-      "published": "2026-12-05T15:41:56+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "صوبائی وزیر قانون پنجاب رانا محمد اقبال خان کی زیر صدارت ڈسٹرکٹ کوآرڈی نیشن کمیٹی قصور کا اجلاس ... )تمام متعلقہ محکمے اپنی کارکردگی کو مزید بہتر بنائیں ،جاری ترقیاتی ... مزید",
-      "link": "https://urdupoint.com/n/5035251",
-      "summary": "",
-      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/up-house-b02-kasur-04.jpg._3",
-      "published": "2026-12-05T15:41:53+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "مریم نواز راشن کارڈ کے تحت ماہ دسمبر کی راشن سبسڈی جاری ... ر* 12 لاکھ سے زائد محنت کشوں کے اکاؤنٹس میں 3 ارب 69 کروڑ 40 لاکھ روپے منتقل",
-      "link": "https://urdupoint.com/n/5035250",
-      "summary": "",
-      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/pic_692af_1771260508.jpg._3",
-      "published": "2026-12-05T15:41:50+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "صدر زرداری کی قیادت کی بدولت جمہوریت پروان چڑھ رہی ہے: گورنر پنجاب ... پاکستان کے عوام دل سے چاہتے ہیں کہ بلاول بھٹو ان کے وزیراعظم بنیں، سردار سلیم حیدر خان",
-      "link": "https://urdupoint.com/n/5035249",
-      "summary": "",
-      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/pic_1793851961_599398.jpg._3",
-      "published": "2026-12-05T15:41:48+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "فیصل آباد،پرانی دشمنی پر مسلح افراد کی فائرنگ سے سکیورٹی گارڈ قتل ... 7 فوڈ اتھارٹی نے مردہ جانوروں کا گوشت پکڑ لیا' جواریوں نے پولیس پارٹی کی دھنائی کر دی' بیٹے کا نام ... مزید",
-      "link": "https://urdupoint.com/n/5035248",
-      "summary": "",
-      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/up-house-b01-faisalabad-06.jpg._3",
-      "published": "2026-12-05T15:41:45+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "فیصل آباد،شدید دھند کے باعث بس الٹنے اور ٹرک کی ٹکر لگنے سے دو افراد جاں بحق اور متعدد افراد زخمی ... ھ* پولیس نے نعشیں ورثاء کے حوالے کر کے زخمیوں کو طبی امداد کے لیے ہسپتال ... مزید",
-      "link": "https://urdupoint.com/n/5035247",
-      "summary": "",
-      "image_url": "https://data.urdupoint.com/show_img_new/daily/todayNewsLive/2026/125x125/up-house-b01-faisalabad-08.jpg._3",
-      "published": "2026-12-05T15:41:42+00:00",
-      "source": "UrduPoint",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "تمام گرفتار رہنماؤں اور کارکنوں کو فوری طور پر رہا کیا جائے، مولانا عبدالرحمن رفیق",
-      "link": "https://urdupoint.com/n/5035246",
-      "summary": "",
-      "image_url": "",
-      "published": "2026-12-05T15:41:40+00:00",
-      "source": "UrduPoint",
+      "published": "2026-12-05T16:11:07+00:00",
+      "source": "Express Urdu",
       "category": "اردو",
       "language": "ur"
     },
@@ -322,16 +712,6 @@
       "language": "en"
     },
     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "published": "2026-12-05T15:39:33+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
       "title": "President Zardari summons joint session of Parliament on Dec 8",
       "link": "https://www.dawn.com/news/2049235/president-zardari-summons-joint-session-of-parliament-on-dec-8",
       "summary": "ISLAMABAD: President Asif Ali Zardari has summoned a joint sitting of parliament on Dec 8 (Tuesday) at 2pm, with the session expected to approve an extension in governor’s rule in Khyber Pakhtunkhwa. In a post on social media platform X on Saturday, the Presidency said President Zardari had approved the summary for summoning the joint session. Earlier this w",
@@ -340,16 +720,6 @@
       "source": "Dawn",
       "category": "Pakistan",
       "language": "en"
-    },
-    {
-      "title": "ریکوڈک حملہ: وزیر داخلہ کا چار عسکریت پسندوں کی ہلاکت کا دعویٰ، غیر ملکیوں سمیت یرغمالیوں کی بازیابی کے لیے آپریشن جاری",
-      "link": "https://www.bbc.com/urdu/articles/cv36g3e16w7yo?at_medium=RSS&at_campaign=rss",
-      "summary": "بلوچستان حکومت نے حملے میں ایک سکیورٹی اہلکار سمیت پانچ افراد کی ہلاکت کی تصدیق کی ہے۔ وزیر داخلہ محسن نقوی کے مطابق اولین ترجیح غیر ملکیوں سمیت دیگر یرغمالیوں کی رہائی ہے۔ اُن کا کہنا تھا کہ جن ممالک کے شہری اس واقعے سے متاثر ہوئے ہیں یا یرغمال بنائے گئے ہیں، حکومت ان کے ساتھ مسلسل رابطے میں ہے۔",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19e0/live/7f0f9760-f0ae-11f1-bc8d-79584d2d9d2b.jpg",
-      "published": "2026-12-05T15:30:38+00:00",
-      "source": "BBC Urdu",
-      "category": "اردو",
-      "language": "ur"
     },
     {
       "title": "Saim Ayub kicks off wedding festivities in Karachi",
@@ -370,6 +740,16 @@
       "source": "ARY News",
       "category": "Pakistan",
       "language": "en"
+    },
+    {
+      "title": "کراچی کے بڑے سرکاری اسپتال میں مسخ شدہ ، پرانی اور تعفن زدہ لاشوں کے ایکسرے پر مکمل پابندی عائد",
+      "link": "https://www.express.pk/story/2848017/complete-ban-imposed-on-x-rays-of-disfigured-decomposed-and-foul-smelling-corpses-at-a-major-government-hospital-in-karachi-2848017",
+      "summary": "دلچسپ بات یہ ہے کہ اسپتال کے مردہ خانے میں ایکسرے کی سہولت تک موجود نہیں ہے، انتظامیہ کا نوٹی فکیشن جاری",
+      "image_url": "",
+      "published": "2026-12-05T15:04:47+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "UK spy chief urges collective action over AI ‘peril’",
@@ -402,14 +782,34 @@
       "language": "en"
     },
     {
-      "title": "At least 5 people, including security official, martyred in terrorist attack on Reko Diq mining camp; clearance operation underway: govt",
-      "link": "https://www.dawn.com/news/2049174/at-least-5-people-including-security-official-martyred-in-terrorist-attack-on-reko-diq-mining-camp-clearance-operation-underway-govt",
-      "summary": "A security forces official and four civilians were martyred in a terrorist attack on the Reko Diq mining project camp in Chagai district and the subsequent exchange of fire, according to government officials. “Clearance operation by security forces against terrorists belonging to Fitna-al-Hindustan at Reko Diq mining project camp in District Chagai is ongoin",
-      "image_url": "https://i.dawn.com/large/2026/12/05171711592d67b.webp",
-      "published": "2026-12-05T14:31:20+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
+      "title": "دوحہ میں ایرانی اور سعودی وزرائے خارجہ کی اہم ملاقات، علاقائی کشیدگی پر تبادلہ خیال",
+      "link": "https://www.express.pk/story/2848016/iran-and-saudi-arab-foreign-ministers-meet-in-qatar-2848016",
+      "summary": "رہنماؤں نے خطے کی تازہ پیش رفت کا جائزہ لیا اور عدم تحفظ کو روکنے کے لیے تمام وسائل بروئے کار لانے کی ضرورت پر زور دیا",
+      "image_url": "",
+      "published": "2026-12-05T14:43:28+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "کراچی؛ اغوا برائے تاوان کی دو وارداتوں میں پولیس موبائل استعمال ہونے کا انکشاف",
+      "link": "https://www.express.pk/story/2848015/karachi-police-mobile-found-to-have-been-used-in-two-kidnapping-for-ransom-incidents-2848015",
+      "summary": "تھانہ گبول ٹاؤن میں مقدمہ درج، اینٹی وائلنٹ کرائم سیل پولیس نے پولیس افسر اور اہلکاروں سمیت 6 افراد کوحراست میں لے لیا",
+      "image_url": "",
+      "published": "2026-12-05T14:42:29+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "ایران جنگ سے گیس برآمدات متاثر، قطر کا امریکا سے مزید ایل این جی خریدنے کا فیصلہ",
+      "link": "https://www.express.pk/story/2848014/qatar-to-buy-lng-from-us-due-to-iran-war-2848014",
+      "summary": "قطر مستقبل میں دنیا کا سب سے بڑا ایل این جی تاجر بننے کا ہدف رکھتا ہے",
+      "image_url": "",
+      "published": "2026-12-05T14:16:58+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "لگتا ہے صوبوں پر پی پی، ن لیگ میں معاملات طے پاگئے، سینیٹر علی ظفر",
@@ -428,6 +828,16 @@
       "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639584_072511_updates.jpg\"/",
       "published": "2026-12-05T14:12:43+00:00",
       "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "وفاقی حکومت کا ملک میں معاشی پالیسی سازی کا نظام تبدیل کرنے کا فیصلہ",
+      "link": "https://www.express.pk/story/2848013/federal-govt-decide-to-change-the-countrys-economic-policy-making-system-2848013",
+      "summary": "وفاقی وزارتوں کو معاشی پالیسی وفاقی کابینہ میں پیش کرنے سے قبل پلاننگ کمیشن کے پالیسی ونگ سے منظوری لینا ہوگی",
+      "image_url": "",
+      "published": "2026-12-05T14:12:41+00:00",
+      "source": "Express Urdu",
       "category": "اردو",
       "language": "ur"
     },
@@ -492,6 +902,36 @@
       "language": "en"
     },
     {
+      "title": "مسلم لیگ (ن) کو شہباز شریف پر اعتماد ہے، وزارت عظمیٰ کا کوئی اور امیدوار نہیں، احسن اقبال",
+      "link": "https://www.express.pk/story/2848012/pml-n-has-confidence-in-shehbaz-sharif-there-is-no-other-candidate-for-the-post-of-prime-minister-says-ahsan-iqbal-2848012",
+      "summary": "پوری دنیا میں پاکستانی خلاباز کے خلا میں جانے کے چرچے ہیں، وفاقی وزیر منصوبہ بندی",
+      "image_url": "",
+      "published": "2026-12-05T14:05:28+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "مشرق وسطیٰ کی صورتحال اور ای سی او کا اجلاس",
+      "link": "https://www.express.pk/story/2848011/the-situation-in-the-middle-east-and-the-eco-meeting-2848011",
+      "summary": "ترک قبرصی ریاست مبصر کی حیثیت سے اجلاس میں شریک ہے",
+      "image_url": "",
+      "published": "2026-12-05T14:00:38+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "فرمائشی کالم (دوسرا حصہ)",
+      "link": "https://www.express.pk/story/2848010/requested-column-part-two-2848010",
+      "summary": "میرے کالمز میں اگر میرا لہجہ سخت اور بے لچک ہے تو یہ پاکستان کے ساتھ والہانہ محبت کی وجہ سے ہے",
+      "image_url": "",
+      "published": "2026-12-05T13:53:57+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
       "title": "Man Utd fans block training ground in a bid to get match called off",
       "link": "https://arynews.tv/man-utd-fans-block-training-ground-in-a-bid-to-get-match-called-off",
       "summary": "",
@@ -500,6 +940,16 @@
       "source": "ARY News",
       "category": "Pakistan",
       "language": "en"
+    },
+    {
+      "title": "سموگ … حل کیا ہے؟",
+      "link": "https://www.express.pk/story/2848009/smog-what-is-the-solution-2848009",
+      "summary": "پرانی رہائشی اسکیموں میں بھی ہر دس فٹ کے فاصلے پر درخت لگانے کا لازم قرار دیا جائے",
+      "image_url": "",
+      "published": "2026-12-05T13:48:31+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "Standard iPhone 18 mass production delayed as memory prices soar",
@@ -512,6 +962,16 @@
       "language": "en"
     },
     {
+      "title": "ارب پتیوں کی تعداد 3000 سے تجاوز، مجموعی دولت 200 کھرب ڈالر تک پہنچ گئی",
+      "link": "https://www.express.pk/story/2848007/number-of-billionaires-2848007",
+      "summary": "یو بی ایس بلینیئر ایمبیشنز رپورٹ کے مطابق ارب پتی افراد کی آبادی میں 13 فیصد اضافہ ہوا",
+      "image_url": "",
+      "published": "2026-12-05T13:47:05+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
       "title": "Saudi Arabia condemns terrorist attack on workers’ camp at Reko Diq mine in Pakistan",
       "link": "https://arynews.tv/saudi-arabia-condemns-terrorist-attack-on-workers-camp-at-reko-diq-mine-in-pakistan",
       "summary": "",
@@ -522,482 +982,22 @@
       "language": "en"
     },
     {
-      "title": "Girl who died crossing Channel was 11 and Turkish",
-      "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The young girl is thought to have been travelling with her mother and sibling.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/006f/live/3a296f20-f006-11f1-9c9e-5f99ba2fa060.jpg",
-      "published": "2026-12-05T13:37:00+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Secret GTA 6 alien quest leads to dreams and a hidden base",
-      "link": "https://arynews.tv/secret-gta-6-alien-quest-leads-to-dreams-and-a-hidden-base",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/GTA-6.jpg",
-      "published": "2026-12-05T13:34:30+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "معدنیات کا ’شو کیس‘: بلوچستان میں اربوں ڈالر کا ریکوڈک منصوبہ جو تنازعات کی زد میں بھی رہا",
-      "link": "https://www.bbc.com/urdu/articles/c60rkjvy7wxeo?at_medium=RSS&at_campaign=rss",
-      "summary": "بلوچستان کو پاکستان کا معدنیاتی مرکز کہا جاتا ہے جہاں سونے، تانبے، کوئلے، کرومائٹ، سیسہ اور زنک سمیت متعدد معدنیات کے ذخائر موجود ہیں۔ ان میں سے کئی معدنیات کو سٹریٹجک اہمیت حاصل ہے۔ جیولوجیکل سروے آف پاکستان نے 1970 کی دہائی میں ضلع چاغی کے ریکوڈک اور سیندک علاقوں میں سونے اور تانبے کے ذخائر کی نشاندہی کی تھی۔",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e08/live/edc33dc0-f0ad-11f1-bc8d-79584d2d9d2b.jpg",
-      "published": "2026-12-05T13:33:40+00:00",
-      "source": "BBC Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Crackdown on Illegal constructions in Karachi continues for sixth day",
-      "link": "https://arynews.tv/crackdown-on-illegal-constructions-in-karachi-continues-for-sixth-day",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Illegal.jpg",
-      "published": "2026-12-05T13:32:29+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "After the Burnham bounce, is this week the government's first wobble?",
-      "link": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
-      "summary": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed1a/live/900c6470-f005-11f1-99b6-a35a62fa4264.jpg",
-      "published": "2026-12-05T13:30:12+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Every game is must-win for Manchester United, says Pochettino",
-      "link": "https://arynews.tv/every-game-is-must-win-for-manchester-united-says-pochettino",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/1-139.jpg",
-      "published": "2026-12-05T13:25:10+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Germany’s AfD in push to appoint first-ever state premier in Saxony-Anhalt",
-      "link": "https://arynews.tv/germanys-afd-in-push-to-appoint-first-ever-state-premier-in-saxony-anhalt",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Saxony-Anhalts-regional-parliament-Ulrich-Siegmund.jpg",
-      "published": "2026-12-05T13:23:53+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "بیرک مائننگ منصوبے کی کان پر حملہ، یر غمالیوں میں دو آسٹریلوی شہری شامل",
-      "link": "https://jang.com.pk/news/1639577",
-      "summary": "فائل فوٹو ترجمان آسٹریلوی محکمہ خارجہ نے کہا ہے کہ بیرک مائننگ منصوبے کی کان پر حملے میں 30 سے زائد کان کن یرغمال ہیں، جن میں دو...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639577_062450_updates.jpg\"/",
-      "published": "2026-12-05T13:12:48+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "اڈیالہ جیل میں بانی پی ٹی آئی کا میڈیکل چیک اپ کیا گیا",
-      "link": "https://jang.com.pk/news/1639581",
-      "summary": "پاکستان انسٹیٹیوٹ آف میڈیکل سائنسز اسپتال کے ڈاکٹر عمر کی میڈیکل ٹیم اڈیالہ جیل راولپنڈی پہنچی۔اڈیالہ جیل ذرائع کے مطابق ڈاکٹر...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639581_071045_updates.jpg\"/",
-      "published": "2026-12-05T13:12:44+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "سانحہ ریکوڈک پر دلی صدمہ، دعا ہے بلوچستان سے دہشت گردی کا خاتمہ ہو، صدر آصف زرداری",
-      "link": "https://jang.com.pk/news/1639574",
-      "summary": "صدر مملکت آصف علی زرداری نے کہا ہے کہ سانحہ ریکوڈک پر دلی صدمہ ہوا ہے، دعا ہے بلوچستان سے دہشت گردی کا خاتمہ ہو۔سکھر میں صدر مملکت کے...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639574_061946_updates.jpg\"/",
-      "published": "2026-12-05T13:12:28+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "ریکوڈک واقعے کے بعد ہمارا جو جواب ہوگا دنیا دیکھے گی، وزیر اعلیٰ سرفراز بگٹی",
-      "link": "https://jang.com.pk/news/1639580",
-      "summary": "اسکرین گریب/ جیو نیوز وزیر اعلیٰ بلوچستان سرفراز بگٹی کا کہنا ہے کہ ریکوڈک میں معصوم شہریوں اور غیر ملکی مہمانوں کو اغوا کرنے کی مذمت...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639580_064947_updates.jpg\"/",
-      "published": "2026-12-05T13:12:20+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "کراچی: ایم نائن موٹروے پر تاجر کے اغوا کی کوشش ناکام، مغوی نے گاڑی سے چھلانگ لگا دی",
-      "link": "https://jang.com.pk/news/1639575",
-      "summary": "علامتی تصویرکراچی میں ایم نائن موٹر وے پر تاجر کو اغوا کرنے کی کوشش ناکام ہوگئی۔ پولیس کے مطابق مبینہ مغوی شہری نے اغوا کاروں کی گاڑی...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639575_062424_updates.jpg\"/",
-      "published": "2026-12-05T13:12:10+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "وزیر داخلہ محسن نقوی کا کوئٹہ کا مختصر دورہ",
-      "link": "https://jang.com.pk/news/1639576",
-      "summary": "وزیر داخلہ محسن نقوی نے کوئٹہ کا مختصر دورہ کیا اور وزیر اعلیٰ بلوچستان سرفراز بگٹی سے ملاقات کی۔ذرائع کے مطابق وزیر داخلہ...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639576_063504_updates.jpg\"/",
-      "published": "2026-12-05T13:12:08+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Selling or repairing your phone? Follow these essential steps to protect your data",
-      "link": "https://arynews.tv/selling-or-repairing-your-phone-follow-these-essential-steps-to-protect-your-data",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Mobile-phones-import-Pakistan.jpg",
-      "published": "2026-12-05T12:59:14+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-      "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
-      "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc3a/live/37446e00-f0be-11f1-99b6-a35a62fa4264.jpg",
-      "published": "2026-12-05T12:57:42+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Karachi Airport runway to close for four hours daily for a month",
-      "link": "https://arynews.tv/karachi-airport-runway-to-close-for-four-hours-daily-for-a-month",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/PAA.jpg",
-      "published": "2026-12-05T12:56:25+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "China's Tianwen-2 collects samples on asteroid 1 billion km away",
-      "link": "https://www.dawn.com/news/2049223/chinas-tianwen-2-collects-samples-on-asteroid-1-billion-km-away",
-      "summary": "China’s asteroid probe Tianwen-2 has collected samples of asteroid 2016 HO3 in its first sampling operation, state-run CCTV reported on Saturday. The probe launched on May 29, 2025, and has travelled over 1 billion kilometres. It touched down on the asteroid at 11:59am (8:59am PKT), and after collecting the samples, resumed flight without incident. The probe",
-      "image_url": "https://i.dawn.com/large/2026/12/05174623977292a.webp",
-      "published": "2026-12-05T12:49:15+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Prolonged delay or incarceration does not justify commutation of death sentence, SC rules",
-      "link": "https://www.dawn.com/news/2049216/prolonged-delay-or-incarceration-does-not-justify-commutation-of-death-sentence-sc-rules",
-      "summary": "ISLAMABAD: The Supreme Court (SC) ruled on Saturday that a prolonged delay or incarceration could not by itself justify commuting a death sentence without considering the gravity of the crime and suffering of the victim’s family. “The court cannot blindly apply compensation or counterbalance the rule of prolonged delay for mitigation,” observed Justice Muham",
-      "image_url": "https://i.dawn.com/large/2026/12/051705509f89ce3.webp",
-      "published": "2026-12-05T12:38:37+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
-      "link": "https://arynews.tv/us-army-prepares-to-execute-fort-hood-shooter-nidal-hasan",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Nidal.jpg",
-      "published": "2026-12-05T12:37:44+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Rain washes out youth one-day between Pakistan and England",
-      "link": "https://arynews.tv/rain-washes-out-youth-one-day-between-pakistan-and-england",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/1-31.jpg",
-      "published": "2026-12-05T12:36:03+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Kuwait Central Bank urges public to pay fine only through official channels",
-      "link": "https://arynews.tv/kuwait-central-bank-urges-public-to-pay-fine-only-through-official-channels",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Kuwait-1.jpg",
-      "published": "2026-12-05T12:32:04+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-      "published": "2026-12-05T12:28:39+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Federal cabinet forms committee to review one constitution avenue inquiry",
-      "link": "https://arynews.tv/federal-cabinet-forms-committee-to-review-one-constitution-avenue-inquiry",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/One.jpg",
-      "published": "2026-12-05T12:25:50+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "2 killed as Karachi witnesses first spell of winter rainfall",
-      "link": "https://www.dawn.com/news/2049190/2-killed-as-karachi-witnesses-first-spell-of-winter-rainfall",
-      "summary": "KARACHI: Two people were killed as light rain was reported in parts of the metropolis on Saturday. Gizri Police Station House Officer (SHO) Sadruddin Mirani said that a young man and his mother were travelling on a motorcycle when it spun out of control and slipped at an underpass at Punjab Chowrangi. Traffic police said that the two were then run over by an",
-      "image_url": "https://i.dawn.com/large/2026/12/051147071dae50d.webp",
-      "published": "2026-12-05T12:25:47+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Are weather forecasts predicting a cold snap next week?",
-      "link": "https://www.bbc.co.uk/weather/articles/cry49wkjnzzwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sarah Keith-Lucas looks at whether there's any cold or snowy weather predicted for the rest of December.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbbd/live/ecf01370-f0a6-11f1-bc8d-79584d2d9d2b.jpg",
-      "published": "2026-12-05T12:25:29+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "50% of Americans under 30 consider Israel a US enemy, poll shows",
-      "link": "https://arynews.tv/50-of-americans-under-30-consider-israel-a-us-enemy-poll-shows",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/us-protest-gaza-1.jpg",
-      "published": "2026-12-05T12:20:39+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "SHC grants bail to FIA officer in missing 40 tolas of gold, 64kg of silver case",
-      "link": "https://arynews.tv/shc-grants-bail-to-fia-officer-in-missing-40-tolas-of-gold-64kg-of-silver-case",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/01/FIA-Takes-Disciplinary.jpg.jpeg",
-      "published": "2026-12-05T12:19:20+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
-      "link": "https://arynews.tv/truck-fire-in-china-kills-26-in-fujian-highway-tunnel-cctv-reports",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/cHINA.jpg",
-      "published": "2026-12-05T12:15:22+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
-      "link": "https://arynews.tv/bitcoin-slides-towards-50000-as-ai-threat-to-encryption-sends-investors-into-quantum-safe-assets",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/01/Bitcoin-Price-in-Pakistan-Today.jpg.jpeg",
-      "published": "2026-12-05T12:13:20+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "کالعدم ایکشن کمیٹی دھرنا ختم کرے تو اتفاق رائے ممکن ہے، مسعود خان",
-      "link": "https://jang.com.pk/news/1639572",
-      "summary": "مسعود خان : فائل فوٹو آزاد کشمیر کے سابق صدر مسعود خان کا کہنا ہے کہ کالعدم ایکشن کمیٹی دھرنا ختم کرے تو باہمی اتفاق رائے ممکن ہے،...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639572_060548_updates.jpg\"/",
-      "published": "2026-12-05T12:12:04+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "مشرقی ہمسایہ ہمارے سافٹ پاور کے خوف میں مبتلا ہے ، وزیر اطلاعات عطا تارڑ",
-      "link": "https://jang.com.pk/news/1639570",
-      "summary": "وزیر اطلاعات عطا تارڑ : فائل فوٹو وزیر اطلاعات عطا تارڑ کا کہنا ہے کہ مشرقی ہمسایہ ہمارے سافٹ پاور کے خوف میں مبتلا ہے، ہمارے ڈرامہ...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639570_053902_updates.jpg\"/",
-      "published": "2026-12-05T12:12:04+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "کراچی، ایس بی سی اے کی کارروائیاں، کئی عمارتیں سیل",
-      "link": "https://jang.com.pk/news/1639567",
-      "summary": "سندھ بلڈنگ کنٹرول اتھارٹی نے شہر کے مختلف علاقوں میں کارروائیاں کیں اور کئی عمارتیں سیل کردیں۔ایس بی سی اے ترجمان کے مطابق پی ای سی...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639567_051819_updates.jpg\"/",
-      "published": "2026-12-05T12:12:01+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "اسلام آبا: منی لانڈرنگ کیس، سابق ایڈیشنل ڈائریکٹر نیب ضیاءاللہ کو جوڈیشل ریمانڈ پر جیل بھیج دیا گیا",
-      "link": "https://jang.com.pk/news/1639569",
-      "summary": "فائل فوٹو۔ڈسٹرکٹ اینڈ سیشن کورٹس اسلام آباد نے منی لانڈرنگ کیس میں سابق ایڈیشنل ڈائریکٹر نیب ضیاءاللہ طورو کو جوڈیشل ریمانڈ پر جیل...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639569_054133_updates.jpg\"/",
-      "published": "2026-12-05T12:12:00+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "'Potentially catastrophic risks': UK MI6 spy chief warns of AI peril",
-      "link": "https://www.dawn.com/news/2049217/potentially-catastrophic-risks-uk-mi6-spy-chief-warns-of-ai-peril",
-      "summary": "The head of Britain’s MI6 spy agency warned on Saturday of the “potentially catastrophic risks” AI posed and called for cooperation between the West and China to ensure humans remain in control of the fast-evolving technology. In only her second public remarks since she became MI6 chief, the head of Britain’s Secret Intelligence Service, Blaise Metreweli, to",
-      "image_url": "https://i.dawn.com/large/2026/12/05170231fbc2486.webp",
-      "published": "2026-12-05T12:03:28+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "سابق شوہر پر کروڑوں خرچ کرنے والی انفلوئنسر جن کی لاش کے اعضا سوپ کے برتنوں اور فریج سے ملے",
-      "link": "https://www.bbc.com/urdu/articles/cj62pd5n5yzko?at_medium=RSS&at_campaign=rss",
-      "summary": "فروری 2023 میں انھیں ایک نہایت ہولناک انداز سے قتل کر دیا گیا جس نے ہانگ کانگ کو ہلا کر رکھ دیا۔ ان کے جسم کے بعض حصے سوپ کے دو برتنوں میں ملے جبکہ دیگر حصے ایک ریفریجریٹر سے برآمد ہوئے۔",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/71c9/live/8e920a30-efe9-11f1-99b6-a35a62fa4264.jpg",
-      "published": "2026-12-05T12:01:32+00:00",
-      "source": "BBC Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Blaze in China expressway tunnel kills 26 trapped motorists",
-      "link": "https://www.dawn.com/news/2049183/blaze-in-china-expressway-tunnel-kills-26-trapped-motorists",
-      "summary": "A blaze in an expressway tunnel in eastern China killed 26 people who were trapped after a truck caught fire, state media reported on Saturday, the world’s deadliest road tunnel fire in years. “A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in Fujian province at around 11:50pm",
-      "image_url": "https://i.dawn.com/large/2026/12/05161753e54b5bd.webp",
-      "published": "2026-12-05T11:45:57+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Equal chances",
-      "link": "https://www.dawn.com/news/2049162/equal-chances",
-      "summary": "PAKISTANIS should be concerned about a system that has long locked out a vast swathe of the population. Sadly, laws such as the Disabled Persons (Employment and Rehabilitation) Ordinance, 1981, Disability Rights Act, and provincial regulations have failed to guarantee inclusion and equality to the differently-abled due to poor implementation . Promises — a 2",
+      "title": "دو روزہ قومی زبان کانفرنس",
+      "link": "https://www.express.pk/story/2848006/two-day-national-language-conference-2848006",
+      "summary": "اردو بھی ایک ایسی ہی زندہ، توانا اور وسیع تہذیبی روایت کی حامل زبان ہے",
       "image_url": "",
-      "published": "2026-12-05T11:25:48+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "اسحاق ڈار کی دوحہ میں کویتی وزیر خارجہ سے ملاقات",
-      "link": "https://jang.com.pk/news/1639564",
-      "summary": "تصویر سوشل میڈیا۔نائب وزیراعظم و وزیر خارجہ اسحاق ڈار کی دوحہ میں کویتی وزیر خارجہ شیخ جراح جابر الصباح سے ملاقات ہوئی۔ اسلام آباد...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-05/b_1639564_045332_updates.jpg\"/",
-      "published": "2026-12-05T11:12:55+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-      "published": "2026-12-05T10:59:40+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "مشہور باکسر دورانِ مقابلہ مکا لگنے سے ہلاک",
-      "link": "https://www.express.pk/story/2847976/bareknuckle-boxer-dies-2847976",
-      "summary": "افسوسناک واقعہ پولینڈ میں منعقد ہونے والے ایک ایونٹ کے پہلے مقابلے میں پیش آیا",
-      "image_url": "",
-      "published": "2026-12-05T10:49:37+00:00",
+      "published": "2026-12-05T13:43:21+00:00",
       "source": "Express Urdu",
       "category": "اردو",
       "language": "ur"
     },
     {
-      "title": "ڈنمارک کی پاکستانی صنعتوں کو توانائی کی بچت، استعداد بڑھانے کیلئے تکنیکی معاونت کی پیشکش",
-      "link": "https://www.express.pk/story/2847975/denmark-offers-technical-assistance-to-pakistani-industries-to-save-energy-and-increase-efficiency-2847975",
-      "summary": "ڈنمارک کی ڈپٹی ہیڈ آف مشن ماجا کولموس نے سائٹ ایسوسی ایشن آف انڈسٹری کا دورہ کیا اور اجلاس سے خطاب کیا",
+      "title": "اثاثہ یا بوجھ؟",
+      "link": "https://www.express.pk/story/2848005/asset-or-burden-2848005",
+      "summary": "معاشی ماہرین نوجوانوں کے اس غیرمعمولی تناسب کو ڈیموگرافک ڈیویڈنڈ کا نام دیتے ہیں",
       "image_url": "",
-      "published": "2026-12-05T10:46:01+00:00",
+      "published": "2026-12-05T13:40:10+00:00",
       "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "آسٹریلوی بیٹر ڈیوڈ وارنر رجسٹریشن کے باوجود آئی پی ایل 2027 کی نیلامی سے باہر ہوگئے",
-      "link": "https://www.express.pk/story/2847974/australian-batter-david-warner-has-been-excluded-from-the-ipl-2027-auction-despite-having-registered-2847974",
-      "summary": "ڈیوڈ وارنر نے 2025 میں کراچی کنگز کی جانب سے پی ایس ایل میں ڈیبیو کیا تھا اور انہیں ٹیم کا کپتان مقرر کیا گیا تھا",
-      "image_url": "",
-      "published": "2026-12-05T10:45:52+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Four labourers suffocate to death as fire erupts in Sialkot house",
-      "link": "https://arynews.tv/four-labourers-suffocate-to-death-as-fire-erupts-in-sialkot-house",
-      "summary": "",
-      "image_url": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Sialkot.jpg",
-      "published": "2026-12-05T10:36:07+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "یوکرین جنگ میں روس کے 6 لاکھ سے زائد فوجی ہلاک اور 10 لاکھ سے زائد زخمی ہوچکے ہیں",
-      "link": "https://www.express.pk/story/2847973/more-than-600000-russian-troops-killed-in-ukraine-war-mi6-chief-says-in-rare-speech-2847973",
-      "summary": "یوکرین میں روسی حملے کو اب پہلی جنگِ عظیم سے بھی زیادہ عرصہ گزر چکا ہے۔",
-      "image_url": "",
-      "published": "2026-12-05T10:32:21+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "اسموگ کے باعث قائداعظم ٹرافی کے دونوں فائنلز لاہور سے اسلام آباد اور راولپنڈی منتقل",
-      "link": "https://www.express.pk/story/2847972/due-to-smog-both-quaid-e-azam-trophy-finals-have-been-shifted-from-lahore-to-islamabad-and-rawalpindi-2847972",
-      "summary": "دونوں فائنلز اب 13 سے 17 دسمبر تک کھیلے جائیں گے",
-      "image_url": "",
-      "published": "2026-12-05T10:31:26+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "پارلیمنٹ کا مشترکہ اجلاس 8 دسمبر کو طلب",
-      "link": "https://www.express.pk/story/2847971/parliament-joint-session-summoned-for-dec-8-2847971",
-      "summary": "مشترکہ اجلاس میں خیبرپختونخوا میں ایمرجنسی اور گورنر راج میں توسیع کی قرارداد منظور کی جائے گی",
-      "image_url": "",
-      "published": "2026-12-05T10:28:45+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Saudi-led coalition launches 'decisive military response' against Houthis",
-      "link": "https://tribune.com.pk/story/2644069/saudi-led-coalition-launches-decisive-military-response-against-houthis",
-      "summary": "Houthis warn airlines over Saudi airspace, threaten strikes on Riyadh sites",
-      "image_url": "",
-      "published": "2026-12-05T10:27:24+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "چین انڈیا سرحدی تنازع: مسئلے کے حل میں رکاوٹ کیا ہے؟",
-      "link": "https://www.bbc.com/urdu/watch/c6n83j42d18po?at_medium=RSS&at_campaign=rss",
-      "summary": "کیا چین انڈیا دو طرفہ تجارت سکیورٹی کے بہتر حالات پیدا کرنے کی ضامن بھی ہے؟",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/03de/live/a1c6f0d0-f09c-11f1-99a1-253766e7ad8b.jpg",
-      "published": "2026-12-05T10:26:03+00:00",
-      "source": "BBC Urdu",
       "category": "اردو",
       "language": "ur"
     }
