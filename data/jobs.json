@@ -1,12 +1,11 @@
 {
-  "updated_at": "2026-12-20T00:59:48.791679+00:00",
+  "updated_at": "2026-12-20T01:43:27.805082+00:00",
   "sources": [
     "https://www.njp.gov.pk/index.php/jobs/live",
     "https://jobs.gov.pk/?pageid=602",
-    "https://www.rozee.pk/EN/jobs-in-pakistan/",
+    "https://www.rozee.pk/",
     "https://www.mustakbil.com/",
-    "https://auth.brightspyre.com/jobs",
-    "https://etea.online/"
+    "https://auth.brightspyre.com/jobs"
   ],
   "jobs": [
     {
@@ -29,7 +28,29 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439694",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
+    },
+    {
+      "title": "Success Coach",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at Tensor Solutions Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Success Coach Tensor Solutions · Karachi, Pakistan",
+      "education_required": "Not specified in advertisement",
+      "experience_needed": "US-shift customer support, sales support, or student advising is a plus, not a requirement. How hiring works Your first assessment is one short video recorded on your phone, in English, after you",
+      "experience_field": "US-shift customer support, sales support, or student advising is a plus, not a requirement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "PKR 90,000–130,000 a month",
+      "age_limit": "Not specified in advertisement",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1439021",
+      "url": "https://www.mustakbil.com/jobs/job/1439021",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1439021",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Executive & Personal Assistant to Founder & CEO (Remote - Pakistan)",
@@ -51,7 +72,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439504",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Personal Assistant To The CEO",
@@ -73,7 +94,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439470",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Sales Executive - B2B / Corporate (Business Solutions)",
@@ -95,7 +116,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439306",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Sales Executive - REMOTE (Night Shift) Canada/US Cold Calling",
@@ -117,7 +138,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1438469",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "District Business Manager",
@@ -139,7 +160,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439837",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Sales Executive",
@@ -161,7 +182,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439825",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Business Development Manager",
@@ -183,7 +204,29 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439782",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
+    },
+    {
+      "title": "Appointment Setter",
+      "company": "sees your application. The essentials",
+      "location": "Islamabad – On-site only Shift: 8:00 PM – 5:00 AM",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Appointment Setter BrainHub · Rawalpindi, Pakistan",
+      "education_required": "Intermediate or bachelor’s degree. Equivalent customer service, telesales, appointment-setting, or business development",
+      "experience_needed": "International Sales, Business Development, Lead Generation, and Cold Calling.",
+      "experience_field": "International Sales, Business Development, Lead Generation, and Cold Calling",
+      "skills_needed": ". Proficiency in Sales Pitching, Objection Handling, and Deal Closing. Familiarity with CRM tools, Sales Pipelines, and Lead Management. Target-driven attitude with",
+      "salary": "PKR 60,000–100,000 a month",
+      "age_limit": "ment. Target-driven attitude with",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1439676",
+      "url": "https://www.mustakbil.com/jobs/job/1439676",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1439676",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Architectural Revit Technician - REMOTE",
@@ -205,7 +248,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439829",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Online Sales Executive",
@@ -227,7 +270,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439739",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Hospital Administrator",
@@ -249,7 +292,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439625",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Hotel Sales Executive",
@@ -271,7 +314,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439905",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Customer Success Executive",
@@ -293,7 +336,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439903",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Site Engineer",
@@ -315,7 +358,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439881",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Ticketing Sales Agent",
@@ -337,7 +380,73 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439880",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
+    },
+    {
+      "title": "IT Lab Instructor",
+      "company": "Contact Post a job Sign up Log in Log in OraSoft Training Institute",
+      "location": "or schedule Jobs at OraSoft Training Institute Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "IT Lab Instructor OraSoft Training Institute · Karachi, Pakistan",
+      "education_required": "Management · Karachi Verified IT Lab Instructor Karachi Full-time Evening shift More jobs Karachi Education Pakistan Posted today , on 19 Dec 2026",
+      "experience_needed": "will be a strong plus; fresh graduates or final-year BS students with excellent communication",
+      "experience_field": "Not specified in advertisement",
+      "skills_needed": "are also encouraged to",
+      "salary": "PKR 30,000–40,000 a month",
+      "age_limit": "ment · Karachi Verified IT Lab Instructor Karachi Full-time Evening shift More jobs Karachi",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1439871",
+      "url": "https://www.mustakbil.com/jobs/job/1439871",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1439871",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
+    },
+    {
+      "title": "Customer Finder",
+      "company": "sees your application. The essentials",
+      "location": "to qualify prospects using clear criteria and maintain organized lead records",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Customer Finder Ak Development · Anywhere in Pakistan",
+      "education_required": "Intermediate or equivalent education required; a degree or relevant coursework in business, marketing, communications, or information technology is an advantage. Equivalent practical",
+      "experience_needed": "prospect research, customer outreach, lead generation, or maintaining business contact records will also be considered. Perks and benefits Incentive Bonus Leaves Never pay to",
+      "experience_field": "prospect research, customer outreach, lead generation, or maintaining business contact records will also be considered",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "PKR 30,000–50,000 a month",
+      "age_limit": ". Equivalent practical",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1439889",
+      "url": "https://www.mustakbil.com/jobs/job/1439889",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1439889",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
+    },
+    {
+      "title": "PPC Controller",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at Acheron Instruments Pvt Ltd Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "PPC Controller Acheron Instruments Pvt Ltd · Sialkot, Pakistan",
+      "education_required": "Bachelor’s degree or diploma in Industrial Engineering, Manufacturing, Supply Chain, or a related discipline preferred. Equivalent practical",
+      "experience_needed": "production planning and control within a manufacturing environment will also be considered. Perks and benefits Communication Incentive Bonus Leaves Medical Never pay to",
+      "experience_field": "production planning and control within a manufacturing environment will also be considered",
+      "skills_needed": "to identify bottlenecks, assess delays, and recommend practical schedule adjustments. Good attention to detail, follow-through, communication, and ability to manage competing production priorities.",
+      "salary": "PKR 50,000–80,000 a month",
+      "age_limit": "competing production priorities.",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1439877",
+      "url": "https://www.mustakbil.com/jobs/job/1439877",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1439877",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Driver (HTV/LTV - Lahore)",
@@ -359,7 +468,51 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439876",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
+    },
+    {
+      "title": "Purchaser",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at Acheron Instruments Pvt Ltd Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Purchaser Acheron Instruments Pvt Ltd · Sialkot, Pakistan",
+      "education_required": "Bachelor’s degree in Business, Supply Chain, Commerce or a related discipline preferred. Candidates with equivalent procurement",
+      "experience_needed": "manufacturing or medical devices is an advantage. Perks and benefits Communication Incentive Bonus Leaves Medical Never pay to",
+      "experience_field": "purchasing, procurement or sourcing, preferably in manufacturing or medical-device operations",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "PKR 30,000–50,000 a month",
+      "age_limit": ". Integrity, dependable record keeping and a practical approach to resolving supply issues.",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1439870",
+      "url": "https://www.mustakbil.com/jobs/job/1439870",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1439870",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
+    },
+    {
+      "title": "Part-Time Telecaller - Work From Home, Flexible Hours And Daily Pay",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at OKCALL Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Part-Time Telecaller - Work From Home, Flexible Hours And Daily Pay OKCALL · Anywhere in Pakistan",
+      "education_required": "Entry-level role. Beginners are welcome. Never pay to",
+      "experience_needed": "View company profile",
+      "experience_field": "Not specified in advertisement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "Not disclosed",
+      "age_limit": "Not specified in advertisement",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1439868",
+      "url": "https://www.mustakbil.com/jobs/job/1439868",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1439868",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "International Sales Representative (US Campaign)",
@@ -381,7 +534,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439865",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Email Marketing Executive",
@@ -403,7 +556,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439864",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Content & Listing Executive",
@@ -425,7 +578,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439847",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Senior Account Manager",
@@ -447,7 +600,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439843",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Sales Agent",
@@ -469,7 +622,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439845",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Business Analyst (Feed Mill Experience Is Must)",
@@ -491,7 +644,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439259",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "HR Representative Who Can Hire Automobile Sales Team",
@@ -513,7 +666,29 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439329",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
+    },
+    {
+      "title": "Urdu Audio Transcription Editor (Freelance, Remote in Pakistan)",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at Saywin Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Urdu Audio Transcription Editor (Freelance, Remote in Pakistan) Saywin · Anywhere in Pakistan",
+      "education_required": "Not specified in advertisement",
+      "experience_needed": "audio transcription is preferred. Never pay to",
+      "experience_field": "audio transcription is preferred",
+      "skills_needed": "in Urdu script. Ability to understand everyday spoken Urdu and recognize English words used in conversation. Access to a desktop or laptop, headphones, and an Urdu keyboard layout.",
+      "salary": "USD 100–150 a month",
+      "age_limit": "Not specified in advertisement",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1439235",
+      "url": "https://www.mustakbil.com/jobs/job/1439235",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1439235",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Coordinator",
@@ -535,7 +710,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439363",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Field Sales Ambassador (Commission Only, Part Time)",
@@ -544,7 +719,7 @@
       "category": "Private",
       "employment_type": "Not specified in advertisement",
       "description": "Field Sales Ambassador (Commission Only, Part Time) Market Academy · Karachi, Pakistan",
-      "education_required": "Management · Kuala Lumpur Verified Field Sales Ambassador (Commission Only, Part Time) Karachi Part-time 5 openings More jobs Karachi Sales Pakistan Posted today , on 18 Dec 2026",
+      "education_required": "Management · Kuala Lumpur Verified Field Sales Ambassador (Commission Only, Part Time) Karachi Part-time 5 openings More jobs Karachi Sales Pakistan Posted yesterday , on 18 Dec 2026",
       "experience_needed": "Under a year Career level : Entry level Shift : Morning shift",
       "experience_field": "Not specified in advertisement",
       "skills_needed": "Not specified in advertisement",
@@ -557,7 +732,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439402",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Commission-Based Sales Agent",
@@ -579,7 +754,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439408",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "B2B Sales Executive (Travel Agency)",
@@ -601,7 +776,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439412",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Visa Consultant",
@@ -623,7 +798,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439413",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
       "title": "Sales Executive",
@@ -645,103 +820,95 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439417",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-19T22:49:46.147104+00:00"
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
-      "title": "View job",
-      "company": "",
-      "location": "Karachi, Sindh, PK",
+      "title": "Pick your city",
+      "company": "· Islamabad, Pakistan Full-time , Morning shift , 2 years’",
+      "location": "Islamabad – On-site only Shift: 8:00 PM – 5:00 AM",
       "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1439021",
+      "employment_type": "Not specified in advertisement",
+      "description": "Locations Pick your city All locations",
+      "education_required": "; less than one year’s",
+      "experience_needed": "International Sales, Business Development, Lead Generation, and Cold Calling.",
+      "experience_field": "International Sales, Business Development, Lead Generation, and Cold Calling",
+      "skills_needed": ", and availability during North American business hours.",
+      "salary": "PKR 60,000–100,000. Description WE’RE HIRING",
+      "age_limit": "r Matrix Lubes · Karachi, Pakistan Full-time , Morning shift , 5 years’",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/pakistan",
+      "url": "https://www.mustakbil.com/jobs/pakistan",
       "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-20T00:59:44.469211+00:00"
+      "source_url": "https://www.mustakbil.com/jobs/pakistan",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
-      "title": "View job",
-      "company": "",
-      "location": "Rawalpindi, Punjab, PK",
+      "title": "Free job posting",
+      "company": "s on board Employers hiring on Mustakbil right now Profyd Print Volt localpro1 Zarghoon",
+      "location": "you named",
       "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1439676",
+      "employment_type": "Not specified in advertisement",
+      "description": "Free job posting Post a job at no cost. AI writes the ad for you and ranks your first 25 applicants. AI writes your job ad First 25 applicants AI-screened and ranked Boost any job for more applicants Post a job free More applicants Job posting packages Your job on the homepage and ranked above basic listings, sent to matching candidates, with every applicant screened and ranked by AI. Priced per job ad. About 3× to 10× more applicants Featured on the homepage Every applicant AI-screened and ranked Fewer than 5 applicants from a Boost? Run it again free. See packages and prices Resume database Search millions of CVs free, read full profiles, and pay only for the contact details of people you want to call. Search and read CVs free Filter by skills, city and experience Pay only to contact Search resumes",
+      "education_required": "Not specified in advertisement",
+      "experience_needed": "Not specified in advertisement",
+      "experience_field": "Not specified in advertisement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "Not specified in advertisement",
+      "age_limit": "for 3, 10 or 30 days, sends it to matching candidates and lets you invite up to 500 people to",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/employers/job-posting",
+      "url": "https://www.mustakbil.com/employers/job-posting",
       "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-20T00:59:44.469784+00:00"
+      "source_url": "https://www.mustakbil.com/employers/job-posting",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
-      "title": "View job",
-      "company": "",
-      "location": "Karachi, Sindh, PK",
+      "title": "Built different for your career",
+      "company": "has not selected remote work. Requires at least 3 years of analytics",
+      "location": "Not specified in advertisement",
       "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1439871",
+      "employment_type": "Not specified in advertisement",
+      "description": "Land your dream job in Pakistan AI-powered job matching that connects millions of job seekers with the right opportunities Job title or skill City Popular: IT jobs Lahore Karachi Islamabad Rawalpindi Remote Get started free Hiring now Latest jobs View all jobs Sr. Software Engineer, AI Model Training - REMOTE JobSourced · Anywhere in Pakistan Remote , Part-time , Posted 3 days ago PKR 300k–600k a month View job Success Coach Tensor Solutions · Karachi, Pakistan Full-time , Posted 15 days ago PKR 90k–130k a month View job Executive & Personal Assistant to Founder & CEO (Remote - Pakistan) Tensor Solutions · Anywhere in Pakistan Remote , Full-time , Posted 7 days ago View job Personal Assistant To The CEO MIY Consultants Inc. · Lahore, Pakistan Full-time , Posted 8 days ago PKR 45k–85k a month View job Sales Executive - B2B / Corporate (Business Solutions) Brand-Tech Consulting · Lahore, Pakistan Full-time , Posted 11 days ago PKR 50k–80k a month View job Sales Executive - REMOTE (Night Shift) Canada/US Cold Calling Stratwit Solutions Ltd. · Anywhere in Pakistan Remote , Full-time , Posted 25 days ago PKR 60k–120k a month View job ML District Business Manager Matrix Lubes · Karachi, Pakistan Full-time , Posted 1 day ago PKR 150k–300k a month View job AB Sales Executive ALEXIS BPO · Islamabad, Pakistan Hybrid , Full-time , Posted 1 day ago PKR 40k–80k a month View job Business Development Manager Ahmad Group Pvt Ltd · Karachi, Pakistan Full-time , Posted 2 days ago PKR 70k–80k a month View job Appointment Setter BrainHub · Rawalpindi, Pakistan Full-time , Posted 4 days ago PKR 60k–100k a month View job Architectural Revit Technician - REMOTE Gold Sketch Studios · Anywhere in Pakistan Remote , Full-time , Posted 1 day ago View job ET Online Sales Executive Eastern Trading ·",
+      "education_required": "Not specified in advertisement",
+      "experience_needed": "Cloud Infrastructure, DevOps, or Systems Administration; Kubernetes, Terraform / Infrastructure as Code, cloud platforms, Linux/Windows administration, monitoring, SQL, networking, and security knowledge.",
+      "experience_field": "web programming and digital marketing",
+      "skills_needed": ". Food manufacturing",
+      "salary": "is competitive and negotiable based on skills and",
+      "age_limit": "rial position requiring 2 years of",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/pakistan/information-technology",
+      "url": "https://www.mustakbil.com/jobs/pakistan/information-technology",
       "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-20T00:59:44.470309+00:00"
+      "source_url": "https://www.mustakbil.com/jobs/pakistan/information-technology",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     },
     {
-      "title": "View job",
-      "company": "",
-      "location": "",
+      "title": "Locations",
+      "company": "Marie Adelaide Leprosy Centre (MALC) Work",
+      "location": "Industry: - Health Care Full Time - Rs",
       "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1439889",
-      "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-20T00:59:44.470385+00:00"
-    },
-    {
-      "title": "View job",
-      "company": "",
-      "location": "Sialkot, Punjab, PK",
-      "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1439877",
-      "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-20T00:59:44.470466+00:00"
-    },
-    {
-      "title": "View job",
-      "company": "",
-      "location": "Sialkot, Punjab, PK",
-      "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1439870",
-      "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-20T00:59:44.470612+00:00"
-    },
-    {
-      "title": "View job",
-      "company": "",
-      "location": "",
-      "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1439868",
-      "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-20T00:59:44.470732+00:00"
-    },
-    {
-      "title": "View job",
-      "company": "",
-      "location": "",
-      "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1439235",
-      "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-20T00:59:44.471272+00:00"
+      "employment_type": "Not specified in advertisement",
+      "description": "Categories Health Care (68) Development Sector (21) Education (10) Tender (7) Administration (6) Engineering (6) Accounting/Auditing (6) Human Resource (5) Community & Social Services (5) Others (5) Project Management (5) Field (5) Purchasing & Procurement (5) Program Management (4) Legal officers & Practitioners (4) Finance (4) Social Mobilization (3) Monitoring & Evaluation (3) Marketing (2) Community Development (2) Media (2) Food (2) Disaster Management (1) Data Science (1) Enumerator (1) Logistics (1) Telecommunication / ICT (1) Gender (1) Business & Corporate Services (1) Communication (1) Health - Medical and Nursing (1) Office Assistant (1) Management and Executive (1) Architecture and Engineering (1) Information and Communications Technology (1) Training & Development (1) Consultancy (1) Research (1) Locations Lahore (45) Islamabad (34) Karachi (16) Khyber Pakhtunkhwa (9) Shangla (8) Peshawar (6) Dadu (Sindh) (5) Kpk (4) Gilgit (3) Quetta (3) Thatta & Tando Muhammad Khan (3) Hyderabad (3) Tehsil Sd Wazir (2) Larkana (Sindh) (2) Sba (2) Sanghar (2) Badin (Sindh) (2) Lower Dir (2) District Loralai (2) Mansehra (2) Rajanpur (2) Battagram (2) Dadu (2) Larkana (2) Pishin (2) Uc Ziarat-Ii (2) Lahore Onsite (2) Tharpakar (2) Uc Ziarat-I (2) District Chaghi (2) District Lasbela (2) District Tharparkar (1) And District Jaffarabad (1) Union Council Tdp Camp (1) Swabi (1) Sialkot (1) Susum (1) Various Districts Of Pakistan (1) Baltistan (1) Union Council Takhti Khel-2 (1) Orakzai District (1) District Khuzdar (1) Dhq Hospital Dassu (1) Kp (1) Umerkot (1) Dg Khan (1) South Waziristan Tribal District (1) Isslamabad (1) Sadar Fatozai (1) Upper Kohistan (1) Remote (1) Lower Chitral (1) Kandhkot (Sindh) (1) Skardu (1) Nowshera (1) Khander Khan Khel (1) Uc Ibrahim Khan (1) Naro",
+      "education_required": "&amp;",
+      "experience_needed": "Bachelor's or Master's degree in Occupational Therapy from a recognized institution. Relevant clinical tra .... #Karachi Marie Adelaide Leprosy Centre",
+      "experience_field": "Not specified in advertisement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": ". Behope.ca Last date to",
+      "age_limit": "r RI, Management HQ .... #Tehsil Domel # Tehsil SD Wazir Pakistan Red Crescent Society Merged Areas",
+      "last_date_to_apply": "2026-12-31",
+      "availability": "Active",
+      "official_url": "https://auth.brightspyre.com/jobs?category=583",
+      "url": "https://auth.brightspyre.com/jobs?category=583",
+      "source": "BrightSpyre",
+      "source_url": "https://auth.brightspyre.com/jobs?category=583",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-20T01:43:27.805082+00:00"
     }
   ]
 }
