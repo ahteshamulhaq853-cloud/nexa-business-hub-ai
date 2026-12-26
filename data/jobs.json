@@ -1,14 +1,35 @@
 {
-  "updated_at": "2026-12-26T05:56:20.612774+00:00",
+  "updated_at": "2026-12-26T11:29:16.591792+00:00",
   "sources": [
     "https://www.njp.gov.pk/index.php/jobs/live",
     "https://jobs.gov.pk/?pageid=602",
-    "https://www.rozee.pk/EN/jobs-in-pakistan/",
+    "https://www.rozee.pk/",
     "https://www.mustakbil.com/",
-    "https://auth.brightspyre.com/jobs",
-    "https://etea.online/"
+    "https://auth.brightspyre.com/jobs"
   ],
   "jobs": [
+    {
+      "title": "AI Systems & Technical Delivery Lead",
+      "company": "sees your application. The essentials",
+      "location": "Not specified in advertisement",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "AI Systems & Technical Delivery Lead Nexio24 · Anywhere in Pakistan",
+      "education_required": "3–4 years of proven hands-on engineering",
+      "experience_needed": ". Monthly performance bonuses may be awarded on verified objectives, quality, reliability and compliance. Bonuses are earned and never automatic or guaranteed. How to",
+      "experience_field": "Not specified in advertisement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "PKR 80,000–115,000 a month",
+      "age_limit": "hospitality, customer support, workforce systems, SaaS or multi-tenant/white-label platforms",
+      "last_date_to_apply": "2027-01-30",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1440323",
+      "url": "https://www.mustakbil.com/jobs/job/1440323",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1440323",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
+    },
     {
       "title": "Personal Assistant / Operations & Project Manager",
       "company": "site Save for later Free to",
@@ -29,7 +50,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440229",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Senior Business Development & Sales Manager RCM (US Healthcare)",
@@ -51,7 +72,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439988",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Sales Manager / Sales Person",
@@ -65,7 +86,7 @@
       "experience_field": "Not specified in advertisement",
       "skills_needed": "Not specified in advertisement",
       "salary": "PKR 50,000–100,000 a month",
-      "age_limit": "r / Sales Person Lahore Full-time More jobs Lahore Sales Pakistan Posted 2 days ago , on 23 Dec 2026",
+      "age_limit": "r / Sales Person Lahore Full-time More jobs Lahore Sales Pakistan Posted 3 days ago , on 23 Dec 2026",
       "last_date_to_apply": "Not specified in advertisement",
       "availability": "Active",
       "official_url": "https://www.mustakbil.com/jobs/job/1440140",
@@ -73,7 +94,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440140",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Sales And Marketing Specialist - Advertising Field",
@@ -95,7 +116,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440055",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Part-Time Telemarketing Representative",
@@ -117,7 +138,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439748",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Sr. Software Engineer, AI Model Training - REMOTE",
@@ -139,7 +160,29 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439694",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
+    },
+    {
+      "title": "Success Coach",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at Tensor Solutions Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Success Coach Tensor Solutions · Karachi, Pakistan",
+      "education_required": "Not specified in advertisement",
+      "experience_needed": "US-shift customer support, sales support, or student advising is a plus, not a requirement. How hiring works Your first assessment is one short video recorded on your phone, in English, after you",
+      "experience_field": "US-shift customer support, sales support, or student advising is a plus, not a requirement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "PKR 90,000–130,000 a month",
+      "age_limit": "Not specified in advertisement",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1439021",
+      "url": "https://www.mustakbil.com/jobs/job/1439021",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1439021",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Executive & Personal Assistant to Founder & CEO (Remote - Pakistan)",
@@ -161,7 +204,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439504",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Personal Assistant To The CEO",
@@ -183,7 +226,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439470",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Sales Executive - B2B / Corporate (Business Solutions)",
@@ -205,7 +248,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439306",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Accountant",
@@ -227,7 +270,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440179",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Junior Marketing Assistant",
@@ -249,7 +292,29 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439982",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
+    },
+    {
+      "title": "Business Development Executives",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at EZRA Technologies Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Business Development Executives EZRA Technologies · Lahore, Pakistan",
+      "education_required": ", or business development. No previous sales",
+      "experience_needed": "d professionals. Requirements Strong communication and interpersonal",
+      "experience_field": "field sales, software sales, marketing, or educational services will be an advantage",
+      "skills_needed": "Business Development Lead Generation Field Sales Negotiation Customer Relationship Management Presentation Skills Sales Prospecting Time Management Client Acquisition Perks and benefits Incentive Bonus Never pay to",
+      "salary": "Not disclosed Closes in 5 days",
+      "age_limit": "ment Client Acquisition Perks and benefits Incentive Bonus Never pay to",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1440000",
+      "url": "https://www.mustakbil.com/jobs/job/1440000",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1440000",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Defense Analyst",
@@ -271,7 +336,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439977",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "District Business Manager",
@@ -293,7 +358,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439837",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Sales Executive",
@@ -315,7 +380,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439825",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Business Development Manager",
@@ -337,7 +402,29 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1439782",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
+    },
+    {
+      "title": "Business Solution Sales Executive",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at Brand-Tech Consulting Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Business Solution Sales Executive Brand-Tech Consulting · Lahore, Pakistan",
+      "education_required": "Bachelor’s degree in business, marketing, social sciences, research or a related discipline preferred. Equivalent professional",
+      "experience_needed": "B2B Sales, Corporate Sales or Business Development. Good communication and negotiation",
+      "experience_field": "B2B Sales, Corporate Sales or Business Development",
+      "skills_needed": ". Confidence in making sales calls and conducting client meetings. Ability to generate leads and close sales. Basic knowledge of MS Office and email communication. Self-motivated, organized and target-oriented. What We Offer Competitive",
+      "salary": "PKR 50,000–80,000 a month",
+      "age_limit": "ment Problem-Solving & Professional Networking",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1438753",
+      "url": "https://www.mustakbil.com/jobs/job/1438753",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1438753",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Sr. Manager Marketing",
@@ -359,7 +446,117 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440147",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
+    },
+    {
+      "title": "Office Work",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at Pak Law Publications Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Office Work Pak Law Publications · Lahore, Pakistan",
+      "education_required": "Not specified in advertisement",
+      "experience_needed": "Student Career level : Student Shift : Morning shift",
+      "experience_field": "Not specified in advertisement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "PKR 20,000–25,000 a month",
+      "age_limit": "Not specified in advertisement",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1440345",
+      "url": "https://www.mustakbil.com/jobs/job/1440345",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1440345",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
+    },
+    {
+      "title": "Accountant (Remote)",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at Real Homes - Residency Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Accountant (Remote) Real Homes - Residency · Anywhere in Pakistan",
+      "education_required": "Bachelor’s degree in Accounting, Finance, or a related discipline preferred. Applicants with a relevant accounting diploma or equivalent practical bookkeeping and accounting",
+      "experience_needed": "preparing expense reports, financial summaries, and organized month-end supporting schedules. Strong spreadsheet",
+      "experience_field": "Not specified in advertisement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "PKR 60,000–100,000 a month",
+      "age_limit": ". Never pay to",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1440340",
+      "url": "https://www.mustakbil.com/jobs/job/1440340",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1440340",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
+    },
+    {
+      "title": "Social Media Manager",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at Better Future Consultants (Pvt",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Social Media Manager Better Future Consultants (Pvt.) Ltd. · Karachi, Pakistan",
+      "education_required": "Bachelor's degree in Marketing, Mass Communication, Media Studies, or a related field (preferred). Fresh graduates with relevant",
+      "experience_needed": "social media management will be an advantage. Relevant certifications in digital marketing or social media are a plus. Never pay to",
+      "experience_field": "social media management will be an advantage",
+      "skills_needed": ". Social media analytics and performance tracking. Strong communication and teamwork skills. Ability to develop creative marketing strategies.",
+      "salary": "Not specified in advertisement",
+      "age_limit": "r Karachi Full-time More jobs Karachi Marketing Pakistan Posted today , on 26 Dec 2026",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1440339",
+      "url": "https://www.mustakbil.com/jobs/job/1440339",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1440339",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
+    },
+    {
+      "title": "Creative Video Editor (Gujranwala Incubation Center)",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at Gujranwala Incubation Center Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Creative Video Editor (Gujranwala Incubation Center) Gujranwala Incubation Center · Gujranwala, Pakistan",
+      "education_required": "Bachelor’s degree or diploma in Film, Media, Multimedia, Animation, Communications, or a related field preferred. Equivalent practical video-editing",
+      "experience_needed": "supported by a portfolio or showreel will also be considered. Never pay to",
+      "experience_field": "Not specified in advertisement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "PKR 40,000–60,000 a month",
+      "age_limit": "ment & Attention to Detail Ability to work collaboratively and meet deadlines",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1440331",
+      "url": "https://www.mustakbil.com/jobs/job/1440331",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1440331",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
+    },
+    {
+      "title": "Creative Graphic Designer (Gujranwala Incubation Center)",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at Gujranwala Incubation Center Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Creative Graphic Designer (Gujranwala Incubation Center) Gujranwala Incubation Center · Gujranwala, Pakistan",
+      "education_required": "Bachelor’s degree or diploma in Graphic Design, Visual Communication, Fine Arts, or a related field; equivalent professional",
+      "experience_needed": "may be considered. A portfolio demonstrating relevant design work is required. Never pay to",
+      "experience_field": "Not specified in advertisement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "PKR 40,000–60,000 a month",
+      "age_limit": "ment Portfolio of Previous Design Work",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1440330",
+      "url": "https://www.mustakbil.com/jobs/job/1440330",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1440330",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Educational Counsellor & Admission Officer",
@@ -381,7 +578,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440260",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Retention Officer",
@@ -403,7 +600,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440259",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Chat Support / Sales",
@@ -425,12 +622,12 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440245",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Field Sales Representative / Visitor",
       "company": "sees your application. The essentials",
-      "location": "or schedule Jobs at PEPINA Every open role at this",
+      "location": "Not specified in advertisement",
       "category": "Private",
       "employment_type": "Not specified in advertisement",
       "description": "Field Sales Representative / Visitor PEPINA · Islamabad, Pakistan",
@@ -447,7 +644,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440224",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Personal Staff Officer",
@@ -469,7 +666,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440222",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Real Estate Sale Executive",
@@ -491,7 +688,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440221",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Content Operations Assistant",
@@ -513,7 +710,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440217",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Logistics Support & Sales Representative",
@@ -535,7 +732,29 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440214",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
+    },
+    {
+      "title": "Ambassador",
+      "company": "sees your application. The essentials",
+      "location": "or schedule Jobs at PakRobots Every open role at this",
+      "category": "Private",
+      "employment_type": "Not specified in advertisement",
+      "description": "Ambassador PakRobots · Anywhere in Pakistan",
+      "education_required": "Not specified in advertisement",
+      "experience_needed": "View company profile",
+      "experience_field": "Not specified in advertisement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "Not specified in advertisement",
+      "age_limit": "Not specified in advertisement",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/job/1440089",
+      "url": "https://www.mustakbil.com/jobs/job/1440089",
+      "source": "Mustakbil",
+      "source_url": "https://www.mustakbil.com/jobs/job/1440089",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Branch Manager",
@@ -557,7 +776,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440153",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "AI & Automation Specialist",
@@ -579,7 +798,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440114",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Corporate Sales Executive",
@@ -601,7 +820,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440174",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Area Sales Manager",
@@ -623,7 +842,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440178",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Customer Service Representative",
@@ -645,7 +864,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440180",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Sales Executive",
@@ -667,7 +886,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440188",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Graphic Designer / Video Editor",
@@ -689,7 +908,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440190",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Client Acquisition Executive - Remote",
@@ -711,7 +930,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440191",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Sales Executive",
@@ -733,7 +952,7 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440193",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
       "title": "Virtual Assistant",
@@ -755,463 +974,95 @@
       "source": "Mustakbil",
       "source_url": "https://www.mustakbil.com/jobs/job/1440199",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
-      "title": "Software Marketing",
-      "company": "sees your application. The essentials",
-      "location": "or schedule Jobs at Coditium Solutions Every open role at this",
+      "title": "Pick your city",
+      "company": "· Lahore, Pakistan Hybrid , Full-time , Morning shift , 5 years’",
+      "location": "and requires a commercially focused professional who can manage the complete sales cycle",
       "category": "Private",
       "employment_type": "Not specified in advertisement",
-      "description": "Software Marketing Coditium Solutions · Karachi, Pakistan",
-      "education_required": "Bachelor’s degree in Marketing, Business, Communications, or a related field preferred. Equivalent practical",
-      "experience_needed": "software or technology marketing may be considered. Demonstrated ability to create marketing content and support campaigns is desirable. Never pay to",
-      "experience_field": "software or technology marketing may be considered",
-      "skills_needed": ", attention to detail, and ability to manage concurrent tasks and deadlines. Confident collaboration with product and sales teams, with clear communication and a customer-focused approach.",
-      "salary": "PKR 60,000–120,000 a month",
-      "age_limit": "Not specified in advertisement",
-      "last_date_to_apply": "Not specified in advertisement",
-      "availability": "Active",
-      "official_url": "https://www.mustakbil.com/jobs/job/1440184",
-      "url": "https://www.mustakbil.com/jobs/job/1440184",
-      "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/jobs/job/1440184",
-      "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
-    },
-    {
-      "title": "Stock Manager",
-      "company": "sees your application. The essentials",
-      "location": "or schedule Jobs at People Perfect Bridge Every open role at this",
-      "category": "Private",
-      "employment_type": "Not specified in advertisement",
-      "description": "Stock Manager People Perfect Bridge · Lahore, Pakistan",
-      "education_required": "Not specified in advertisement",
-      "experience_needed": "hardware accessories will be preferred. Basic computer",
-      "experience_field": "hardware accessories will be preferred",
-      "skills_needed": ". Basic understanding of inventory and stock management. Some knowledge or",
-      "salary": "Not disclosed",
-      "age_limit": "r Lahore Full-time More jobs Lahore Supply Chain Pakistan Posted yesterday , on 24 Dec 2026",
-      "last_date_to_apply": "Not specified in advertisement",
-      "availability": "Active",
-      "official_url": "https://www.mustakbil.com/jobs/job/1440202",
-      "url": "https://www.mustakbil.com/jobs/job/1440202",
-      "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/jobs/job/1440202",
-      "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
-    },
-    {
-      "title": "Shopify & Customer Support Intern",
-      "company": "sees your application. The essentials",
-      "location": "Karachi, Pakistan",
-      "category": "Private",
-      "employment_type": "Internship, with a full-time opportunity based on performance Duration: 3 months",
-      "description": "Shopify & Customer Support Intern Titans Corporation · Karachi, Pakistan",
-      "education_required": "Not specified in advertisement",
-      "experience_needed": "customer support or e-commerce Familiarity with Shopify or similar platforms Experience with WhatsApp Business and social media inquiries Never pay to",
-      "experience_field": "customer support or e-commerce Familiarity with Shopify or similar platforms Experience with WhatsApp Business and social media inquiries Never pay to",
+      "description": "Locations Pick your city All locations",
+      "education_required": "or sales",
+      "experience_needed": ", Posted 3 days ago Full-time, on-site Sales Manager / Sales Person role in Lahore, Pakistan, with a morning shift and",
+      "experience_field": "acquiring and closing US healthcare clients through outbound sales, managing business development teams, and executing multi-channel lead generation and marketing campaigns",
       "skills_needed": "Not specified in advertisement",
-      "salary": "PKR 25,000 a month",
-      "age_limit": "rial Shift : Morning shift",
+      "salary": "Not specified in advertisement",
+      "age_limit": "r Nexio24 · Islamabad, Pakistan Hybrid , Full-time , On rotation , 2 years’",
       "last_date_to_apply": "Not specified in advertisement",
       "availability": "Active",
-      "official_url": "https://www.mustakbil.com/jobs/job/1440200",
-      "url": "https://www.mustakbil.com/jobs/job/1440200",
+      "official_url": "https://www.mustakbil.com/jobs/pakistan",
+      "url": "https://www.mustakbil.com/jobs/pakistan",
       "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/jobs/job/1440200",
+      "source_url": "https://www.mustakbil.com/jobs/pakistan",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
-      "title": "Study Visa Counselor Intern",
-      "company": "Contact Post a job Sign up Log in Log in Alpha Global",
-      "location": "Lahore",
+      "title": "Free job posting",
+      "company": "s on board Employers hiring on Mustakbil right now Profyd Print Volt localpro1 Namuve Zarghoon",
+      "location": "you named",
       "category": "Private",
-      "employment_type": "On-site Opportunity: Practical",
-      "description": "Study Visa Counselor Intern Alpha Global Education and Immigration Consultants · Lahore, Pakistan",
-      "education_required": "and Immigration Consultants Education Management · Lahore Verified Study Visa Counselor Intern Lahore Internship 3 openings More jobs Lahore Education Pakistan Posted yesterday , on 24 Dec 2026",
-      "experience_needed": "student counselling, admissions and visa processing. What we’re looking for Good English communication",
-      "experience_field": "student counselling, admissions and visa processing",
-      "skills_needed": ". Interest in international",
-      "salary": "Not disclosed",
-      "age_limit": "ment · Lahore Verified Study Visa Counselor Intern Lahore Internship 3 openings More jobs Lahore",
+      "employment_type": "Not specified in advertisement",
+      "description": "Free job posting Post a job at no cost. AI writes the ad for you and ranks your first 25 applicants. AI writes your job ad First 25 applicants AI-screened and ranked Boost any job for more applicants Post a job free More applicants Job posting packages Your job on the homepage and ranked above basic listings, sent to matching candidates, with every applicant screened and ranked by AI. Priced per job ad. About 3× to 10× more applicants Featured on the homepage Every applicant AI-screened and ranked Fewer than 5 applicants from a Boost? Run it again free, unless candidates apply on your own website. See packages and prices Resume database Search millions of CVs free, read full profiles, and pay only for the contact details of people you want to call. Search and read CVs free Filter by skills, city and experience Pay only to contact Search resumes",
+      "education_required": "Not specified in advertisement",
+      "experience_needed": "Not specified in advertisement",
+      "experience_field": "Not specified in advertisement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": "Not specified in advertisement",
+      "age_limit": "for 3, 10 or 30 days, sends it to matching candidates and lets you invite up to 500 people to",
       "last_date_to_apply": "Not specified in advertisement",
       "availability": "Active",
-      "official_url": "https://www.mustakbil.com/jobs/job/1440187",
-      "url": "https://www.mustakbil.com/jobs/job/1440187",
+      "official_url": "https://www.mustakbil.com/employers/job-posting",
+      "url": "https://www.mustakbil.com/employers/job-posting",
       "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/jobs/job/1440187",
+      "source_url": "https://www.mustakbil.com/employers/job-posting",
       "verified_detail_page": true,
-      "fetched_at": "2026-12-26T04:55:08.607114+00:00"
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
-      "title": "View job",
-      "company": "",
-      "location": "Karachi, Sindh, PK",
+      "title": "Frequently asked questions",
+      "company": "has not selected remote work. Requires at least 3 years of analytics",
+      "location": "Not specified in advertisement",
       "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1439021",
+      "employment_type": "Not specified in advertisement",
+      "description": "Got questions? Frequently asked questions Everything you need to know about finding jobs in Pakistan. What is Mustakbil.com? Mustakbil.com has been a jobs website in Pakistan since 2004, with 1,169 open jobs today from 822 companies hiring. Jobseekers search jobs in every city, build a resume and apply free; employers post jobs free, feature them for more applicants and search the CV database. What are the most in-demand jobs in Pakistan? The most in-demand jobs include software development , digital marketing, healthcare , and engineering roles . The IT industry is rapidly growing, providing high-paying opportunities. How can I find government jobs in Pakistan? You can find government jobs through official portals like FPSC , PPSC , and provincial websites. Where can I find remote jobs in Pakistan? Remote jobs are available in IT, customer service, and content writing. Mustakbil.com offers a section dedicated to remote job listings . How do I apply for jobs on Mustakbil.com? Simply create a profile, search for jobs using keywords or filters, and apply online. It's fast, free, and easy! Does Mustakbil.com offer a resume builder? Yes, Mustakbil.com provides an AI-enabled online resume builder that assists job seekers in creating professional and tailored resumes. Can I find part-time jobs in Pakistan? Yes, part-time jobs are available in retail, education, and freelancing. Check our part-time jobs section.",
+      "education_required": "Not specified in advertisement",
+      "experience_needed": "Cloud Infrastructure, DevOps, or Systems Administration; Kubernetes, Terraform / Infrastructure as Code, cloud platforms, Linux/Windows administration, monitoring, SQL, networking, and security knowledge.",
+      "experience_field": "web programming and digital marketing",
+      "skills_needed": ". Food manufacturing",
+      "salary": "is competitive and negotiable based on skills and",
+      "age_limit": "rial position requiring 2 years of",
+      "last_date_to_apply": "Not specified in advertisement",
+      "availability": "Active",
+      "official_url": "https://www.mustakbil.com/jobs/pakistan/information-technology",
+      "url": "https://www.mustakbil.com/jobs/pakistan/information-technology",
       "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-26T05:56:17.078055+00:00"
+      "source_url": "https://www.mustakbil.com/jobs/pakistan/information-technology",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     },
     {
-      "title": "View job",
-      "company": "",
-      "location": "Lahore, Punjab, PK",
+      "title": "Locations",
+      "company": "s. AKHS, P delivers qu .... #Susum # Lower Chitral THEPALLADIUMGROUP",
+      "location": "Industry: - Health Care Full Time - Rs",
       "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1440000",
-      "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-26T05:56:17.078324+00:00"
-    },
-    {
-      "title": "Accountant",
-      "company": "",
-      "location": "Gujranwala, Punjab, PK",
-      "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1440328",
-      "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-26T05:56:17.078564+00:00"
-    },
-    {
-      "title": "View job",
-      "company": "",
-      "location": "",
-      "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1440089",
-      "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-26T05:56:17.078975+00:00"
-    },
-    {
-      "title": "View job",
-      "company": "",
-      "location": "Islamabad, Islamabad, PK",
-      "category": "Private",
-      "employment_type": "",
-      "description": "Vacancy listing imported from Mustakbil. Open the official listing for full requirements and application instructions.",
-      "url": "https://www.mustakbil.com/jobs/job/1440198",
-      "source": "Mustakbil",
-      "source_url": "https://www.mustakbil.com/",
-      "fetched_at": "2026-12-26T05:56:17.079436+00:00"
-    },
-    {
-      "title": "DC Mansehra - 2026",
-      "company": "ETEA / DC Mansehra - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 923. Last date shown on ETEA portal: 15-January-2027. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2027-01-15",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/923_dc_manshra_2026.jpeg",
-      "url": "https://etea.online/advertisement/923_dc_manshra_2026.jpeg",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "923",
-      "fetched_at": "2026-12-26T05:56:19.889790+00:00"
-    },
-    {
-      "title": "DG Population & Welfare Department - 2026",
-      "company": "ETEA / DG Population & Welfare Department - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 922. Last date shown on ETEA portal: 15-January-2027. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2027-01-15",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/922_dg_population_2026.jpeg",
-      "url": "https://etea.online/advertisement/922_dg_population_2026.jpeg",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "922",
-      "fetched_at": "2026-12-26T05:56:19.889862+00:00"
-    },
-    {
-      "title": "Senior Civil Judge South Waziristan Upper - 2026",
-      "company": "ETEA / Senior Civil Judge South Waziristan Upper - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 921. Last date shown on ETEA portal: 25-January-2027. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2027-01-25",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/921_senion_south_wazir_upper_2026.jpeg",
-      "url": "https://etea.online/advertisement/921_senion_south_wazir_upper_2026.jpeg",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "921",
-      "fetched_at": "2026-12-26T05:56:19.889903+00:00"
-    },
-    {
-      "title": "District and Session Judge, South Wazirastan Upper - 2026",
-      "company": "ETEA / District and Session Judge, South Wazirastan Upper - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 920. Last date shown on ETEA portal: 25-January-2027. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2027-01-25",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/920_senior_south_wazirastan_upper_2026.jpeg",
-      "url": "https://etea.online/advertisement/920_senior_south_wazirastan_upper_2026.jpeg",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "920",
-      "fetched_at": "2026-12-26T05:56:19.889938+00:00"
-    },
-    {
-      "title": "MTI Hayatabad Medical Complex (HMC)/KGMC - 2026",
-      "company": "ETEA / MTI Hayatabad Medical Complex (HMC)/KGMC - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 919. Last date shown on ETEA portal: 12-January-2027. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2027-01-12",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/919_hmc_2026.jpg",
-      "url": "https://etea.online/advertisement/919_hmc_2026.jpg",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "919",
-      "fetched_at": "2026-12-26T05:56:19.889970+00:00"
-    },
-    {
-      "title": "MTI AMC/ACD Ayub Medial/Dental College - 2026",
-      "company": "ETEA / MTI AMC/ACD Ayub Medial/Dental College - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 918. Last date shown on ETEA portal: 01-January-2027. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2027-01-01",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/918_37bf5f40ac3c2dfaa1f406e675a2052c.pdf",
-      "url": "https://etea.online/advertisement/918_37bf5f40ac3c2dfaa1f406e675a2052c.pdf",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "918",
-      "fetched_at": "2026-12-26T05:56:19.890002+00:00"
-    },
-    {
-      "title": "Office of the District and Sessions Judge Lower Kohistan - 2026",
-      "company": "ETEA / Office of the District and Sessions Judge Lower Kohistan - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 917. Last date shown on ETEA portal: 05-January-2027. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2027-01-05",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/917_district_session_kohstan_2026.jpg",
-      "url": "https://etea.online/advertisement/917_district_session_kohstan_2026.jpg",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "917",
-      "fetched_at": "2026-12-26T05:56:19.890032+00:00"
-    },
-    {
-      "title": "University of Peshawar - 2026",
-      "company": "ETEA / University of Peshawar - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 916. Last date shown on ETEA portal: 05-January-2027. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2027-01-05",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/916_uni_peshawar_2026.jpg",
-      "url": "https://etea.online/advertisement/916_uni_peshawar_2026.jpg",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "916",
-      "fetched_at": "2026-12-26T05:56:19.890070+00:00"
-    },
-    {
-      "title": "Swat Irrigation Circle, Gulkada Saidu Sharif Swat - 2026",
-      "company": "ETEA / Swat Irrigation Circle, Gulkada Saidu Sharif Swat - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 915. Last date shown on ETEA portal: 31-December-2026. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
+      "employment_type": "Not specified in advertisement",
+      "description": "Categories Health Care (60) Development Sector (16) Others (11) Project Management (9) Program Management (7) Legal officers & Practitioners (7) Accounting/Auditing (5) Climate Change (4) Tender (4) Education (4) Human Resource (3) Administration (3) Finance (3) Purchasing & Procurement (3) Social Mobilization (3) Planning, Policy, Strategy (3) Field (3) Engineering (2) Community & Social Services (2) Media (2) Gender (1) Supply Chain (1) Proposal/Quotations (1) Research (1) Agriculture (1) Communication (1) Marketing (1) Business Operations (1) Food (1) Business & Corporate Services (1) Insurance (1) Architecture and Engineering (1) Locations Lahore (46) Islamabad (30) Karachi (17) Peshawar (5) Kpk (4) Hyderabad (3) Gilgit (3) Umerkot (2) Uc Ziarat-Ii (2) Lahore Onsite (2) Battagram (2) Uc Ziarat-I (2) Pakistan (2) Larkana (2) Quetta (2) Sindh (2) Kohistan/Besham (2) Sanghar (2) Mansehra (2) Dadu (2) Tehsil Sd Wazir (2) Sba (2) Narowal (2) District Zhob (1) Bannu (1) Khyber Pakhtunkhwa (1) Rawalpindi / Islamabad (1) Gilgit Baltistan (1) Sukkur (1) District Bannu Tehsil Domel (1) Union Council Asperka (1) Lower Dir (1) Tehsil Domel (1) Islmabad (1) District Pishin (1) With Regular Travel Bahawalnagar And Occasional Travel To Lahore And Islamabad (1) Multiple Cities (1) Tharparkar (Chachro) (1) And District Jaffarabad (1) Pithoro & Kunri (1) District Chaghi (1) Union Council Tdp Camp (1) Swabi (1) Sialkot (1) Susum (1) Khander Khan Khel (1) Nowshera (1) Union Council Takhti Khel-2 (1) Orakzai District (1) Mirpurkhas (1) National (1) Uc Ibrahim Khan (1) District Khuzdar (1) Sukkher (1) Subdivision Wazir (1) Dg Khan (1) South Waziristan Tribal District (1) Bhu Azim Kala (1) Isslamabad (1) District Loralai (1) Sadar Fatozai (1) Bahawalpur (1) Remote (1) Uc Bagh Barshore (1)",
+      "education_required": "al and professional qualif .... #KPK Aga Khan Health Service, Pakistan",
+      "experience_needed": "d and qualified Optometrist (Low Vision) to provide specialized low vision assessme .... #Karachi Marie Adelaide Leprosy Centre",
+      "experience_field": "Not specified in advertisement",
+      "skills_needed": "Not specified in advertisement",
+      "salary": ". Behope.ca Last date to",
+      "age_limit": "ment (7) Legal officers & Practitioners (7) Accounting/Auditing (5) Climate Change (4) Tender (4)",
       "last_date_to_apply": "2026-12-31",
       "availability": "Active",
-      "official_url": "https://etea.online/advertisement/915_irrigation_swat_circle_2026.jpg",
-      "url": "https://etea.online/advertisement/915_irrigation_swat_circle_2026.jpg",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "915",
-      "fetched_at": "2026-12-26T05:56:19.890101+00:00"
-    },
-    {
-      "title": "Police Constable (BPS-07) - 2027 [Police Department Khyber Pakhtunkhwa]",
-      "company": "ETEA / Police Constable (BPS-07) - 2027 [Police Department Khyber Pakhtunkhwa]",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 914. Last date shown on ETEA portal: 03-January-2027. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2027-01-03",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/914_pc_2026.jpeg",
-      "url": "https://etea.online/advertisement/914_pc_2026.jpeg",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "914",
-      "fetched_at": "2026-12-26T05:56:19.890131+00:00"
-    },
-    {
-      "title": "Senior Special Judge Anti Corruption - 2026",
-      "company": "ETEA / Senior Special Judge Anti Corruption - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 913. Last date shown on ETEA portal: 30-December-2026. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2026-12-30",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/913_anti_corruption_2026.jpg",
-      "url": "https://etea.online/advertisement/913_anti_corruption_2026.jpg",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "913",
-      "fetched_at": "2026-12-26T05:56:19.890162+00:00"
-    },
-    {
-      "title": "District Judge Tank - 2026",
-      "company": "ETEA / District Judge Tank - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 911. Last date shown on ETEA portal: 08-January-2027. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2027-01-08",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/911_district_judge_tank_2026.jpg",
-      "url": "https://etea.online/advertisement/911_district_judge_tank_2026.jpg",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "911",
-      "fetched_at": "2026-12-26T05:56:19.890191+00:00"
-    },
-    {
-      "title": "Provincial Health Services Academy - 2026",
-      "company": "ETEA / Provincial Health Services Academy - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 910. Last date shown on ETEA portal: 28-December-2026. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2026-12-28",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/910_phsa_2026.jpg",
-      "url": "https://etea.online/advertisement/910_phsa_2026.jpg",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "910",
-      "fetched_at": "2026-12-26T05:56:19.890220+00:00"
-    },
-    {
-      "title": "Senior Civil Judge Charsadda - 2026",
-      "company": "ETEA / Senior Civil Judge Charsadda - 2026",
-      "location": "Khyber Pakhtunkhwa",
-      "category": "Government",
-      "employment_type": "Government Recruitment",
-      "description": "ETEA recruitment project 906. Last date shown on ETEA portal: 31-December-2026. Open the official advertisement for eligibility, vacancies, and application instructions.",
-      "education_required": "See official advertisement",
-      "experience_needed": "See official advertisement",
-      "experience_field": "",
-      "skills_needed": "See official advertisement",
-      "salary": "See official advertisement",
-      "age_limit": "See official advertisement",
-      "last_date_to_apply": "2026-12-31",
-      "availability": "Active",
-      "official_url": "https://etea.online/advertisement/906_judical_complex_charsadda_2026.pdf",
-      "url": "https://etea.online/advertisement/906_judical_complex_charsadda_2026.pdf",
-      "source": "ETEA",
-      "source_url": "https://etea.online/",
-      "project_code": "906",
-      "fetched_at": "2026-12-26T05:56:19.890249+00:00"
+      "official_url": "https://auth.brightspyre.com/jobs?category=583",
+      "url": "https://auth.brightspyre.com/jobs?category=583",
+      "source": "BrightSpyre",
+      "source_url": "https://auth.brightspyre.com/jobs?category=583",
+      "verified_detail_page": true,
+      "fetched_at": "2026-12-26T11:29:16.591792+00:00"
     }
   ]
 }
