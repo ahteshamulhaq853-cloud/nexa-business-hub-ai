@@ -1,15 +1,835 @@
 {
-  "updated": "2026-12-30T00:18:39.357073+00:00",
+  "updated": "2026-12-30T06:50:04.294988+00:00",
   "items": [
     {
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-      "published": "2026-12-29T23:46:29+00:00",
+      "title": "Neetu Kapoor joins Humayun Saeed in singing ‘Mere Paas Tum Ho’ OST",
+      "link": "https://arynews.tv/neetu-kapoor-joins-humayun-saeed-in-singing-mere-paas-tum-ho-ost",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/humayun.jpg",
+      "published": "2026-12-30T06:49:33+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "North Korea condemns US ‘violation’ of Cuba sovereignty",
+      "link": "https://arynews.tv/north-korea-condemns-us-violation-of-cuba-sovereignty",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/North-Korean-leader-Kim-Jong-Un.jpg",
+      "published": "2026-12-30T06:31:33+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
+      "link": "https://arynews.tv/north-korea-stole-record-7-billion-cryptocurrency-2026-seoul",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/11/Binance.jpg",
+      "published": "2026-12-30T06:28:54+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Telegram makes its free speech recognition tool open source",
+      "link": "https://arynews.tv/telegram-makes-its-free-speech-recognition-tool-open-source",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Telegram-.jpg",
+      "published": "2026-12-30T06:25:47+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Timothée Chalamet celebrates 31st birthday with Kylie Jenner drops cute post",
+      "link": "https://arynews.tv/timothee-chalamet-celebrates-31st-birthday-with-kylie-jenner-drops-cute-post",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Kylie.jpg",
+      "published": "2026-12-30T06:22:32+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+      "published": "2026-12-30T06:20:15+00:00",
       "source": "BBC News",
       "category": "World",
       "language": "en"
+    },
+    {
+      "title": "Karachi traffic police introduce instant e-challan against wrong parking in Saddar",
+      "link": "https://arynews.tv/karachi-traffic-police-introduce-instant-e-challan-against-wrong-parking-in-saddar",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/karachi-oin-the-spot-echallan.jpg",
+      "published": "2026-12-30T06:19:22+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Tanker at Saudi refinery hit by projectile: maritime agency",
+      "link": "https://arynews.tv/tanker-at-saudi-refinery-hit-projectile-maritime-agency",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/07/Houthis-Saudi-Arabia.jpg",
+      "published": "2026-12-30T06:16:54+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Karachi shivers as cold winds continue across the city",
+      "link": "https://arynews.tv/karachi-shivers-as-cold-winds-continue-across-the-city",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Karachi-weather-cold.jpg",
+      "published": "2026-12-30T06:14:41+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Arijit Singh takes scooty to reach concert amid massive traffic jam",
+      "link": "https://arynews.tv/arijit-singh-takes-scooty-to-reach-concert-amid-massive-traffic-jam",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/arjit.jpg",
+      "published": "2026-12-30T06:10:16+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+      "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2552/live/08c9b400-0409-11f2-b462-6bbda1ac84cb.jpg",
+      "published": "2026-12-30T06:10:02+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Authorities warn against using AI-generated or digitally altered photos for ID cards, passports",
+      "link": "https://www.dawn.com/news/2054746/authorities-warn-against-using-ai-generated-or-digitally-altered-photos-for-id-cards-passports",
+      "summary": "The National Database and Registration Authority (Nadra) and the Directorate General of Immigration and Passports have warned that AI-generated or digitally altered photographs will not be accepted for identity cards, passports and visas. In a joint public advisory posted on X and shared by Nadra’s official handle late on Tuesday, the authorities said photog",
+      "image_url": "https://i.dawn.com/large/2026/12/301059104624014.webp",
+      "published": "2026-12-30T06:08:24+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Half-Life mod Reprocessing wins ModDB 2026 Players’ Choice award",
+      "link": "https://arynews.tv/half-life-mod-reprocessing-wins-moddb-2026-players-choice-award",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Half-Life-Game.jpg",
+      "published": "2026-12-30T06:06:12+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "'The space mission that's kept me awake at night'",
+      "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
+      "published": "2026-12-30T06:05:25+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "بنگلہ دیش کا ترک ہیلی کاپٹر خریدنے کا معاہدہ: ٹی 129 جسے ماضی میں پاکستان بھی خریدنا چاہتا تھا",
+      "link": "https://www.bbc.com/urdu/articles/cqd00n74my88o?at_medium=RSS&at_campaign=rss",
+      "summary": "کمپنی کے مطابق ٹی 129 اٹیک ہیلی کاپٹر اعلیٰ کارکردگی، تیزی اور مہارت سے سمت تبدیل کرنے کی صلاحیت، مختلف ترتیب میں ہتھیار لے جانے کی سہولت، کم شور اور ریڈار پر کم نمایاں ہونے، شدید ضرب برداشت کرنے اور گولیوں کے اثرات سے محفوظ رہنے جیسی خصوصیات کے باعث مختلف جنگی حالات میں مؤثر کارروائیاں انجام دے سکتے ہیں۔",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc4c/live/c2bfe6c0-0375-11f2-bee4-d9097f1e3b0d.jpg",
+      "published": "2026-12-30T05:51:17+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Iqra Aziz, Yasir Hussain mark 7th wedding anniversary with intimate celebration",
+      "link": "https://arynews.tv/iqra-aziz-yasir-hussain-mark-7th-wedding-anniversary-with-intimate-celebration",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Iqra.jpg",
+      "published": "2026-12-30T05:48:37+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Trump hails 'extremely good' Cuba talks as world warns against more strikes",
+      "link": "https://www.dawn.com/news/2054744/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes",
+      "summary": "President Donald Trump on Tuesday hailed “extremely good talks” with Cuba following US airstrikes on the communist-ruled island, as world powers warned Washington against further military action. In Havana, residents went about their business but voiced anxiety following Monday’s bombardment of a naval shipyard in the capital. Washington insisted its attack ",
+      "image_url": "https://i.dawn.com/large/2026/12/30104036a77d60b.webp",
+      "published": "2026-12-30T05:45:08+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Liquor worth Rs1 mn seized from beneath toilet in Gujarat",
+      "link": "https://arynews.tv/liquor-worth-rs1-mn-seized-from-beneath-toilet-in-gujarat",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/toilet-chamber.jpg",
+      "published": "2026-12-30T05:42:22+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Pakistan establishes Cybersecurity Task Force amid rising threats",
+      "link": "https://arynews.tv/pakistan-establishes-cybersecurity-task-force-amid-rising-threats",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/07/NCCIA-data-leak-mobile-PTA.jpg",
+      "published": "2026-12-30T05:31:16+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Sahar Hashmi joins Kylie Jenner’s viral ‘bedazzled’ trend in adorable video",
+      "link": "https://arynews.tv/sahar-hashmi-joins-kylie-jenners-viral-bedazzled-trend-in-adorable-video",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Sahar-1.jpg",
+      "published": "2026-12-30T05:18:58+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Graduating from the IMF",
+      "link": "https://www.dawn.com/news/2054712/graduating-from-the-imf",
+      "summary": "PAKISTAN’S growing credibility with lenders and rating agencies after coming perilously close to default is no mean achievement. But with the IMF programme due to expire in October 2027, two questions arise. Will Pakistan’s political economy permit the reforms needed to stand on its own feet? Or will another programme be required? Pakistan’s economy has stab",
+      "image_url": "https://i.dawn.com/large/2025/09/68d0ad88b3c24.png",
+      "published": "2026-12-30T05:10:38+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1592/live/30b478e0-03e3-11f2-980a-3786c72e5a8a.jpg",
+      "published": "2026-12-30T05:07:00+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Economic optimism",
+      "link": "https://www.dawn.com/news/2054708/economic-optimism",
+      "summary": "FOR a central banker, State Bank Governor Jameel Ahmed has considerable optimism. He believes that the economy is better placed than it was three years ago to grow over the long term without losing stability. He further expects it to expand by close to 4pc this year. He has solid figures to lean on. The current account deficit, which reached $17.5bn in FY22,",
+      "image_url": "",
+      "published": "2026-12-30T05:05:40+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+      "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1635/live/d289d9a0-03ff-11f2-83aa-1be806eb3ef7.jpg",
+      "published": "2026-12-30T05:02:01+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions",
+      "link": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
+      "summary": "State Minister for Finance Bilal Azhar Kayani said on Tuesday the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure. His remarks followed public complaints that many digital banking services, including the digital wallets easypaisa and JazzCash, faced disruptions for unknown",
+      "image_url": "https://i.dawn.com/large/2026/11/07002505635e294.webp",
+      "published": "2026-12-30T05:00:45+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "JazzCash introduces updated mobile app to enhance security",
+      "link": "https://arynews.tv/jazzcash-introduces-updated-mobile-app-to-enhance-security",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Jazzcash-Cybersecureity-threats-Pakistan.jpg",
+      "published": "2026-12-30T04:59:33+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "‘Spider-Man: Brand New Day’ extended cut swings onto Netflix",
+      "link": "https://arynews.tv/spider-man-brand-new-day-extended-cut-swings-onto-netflix",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/tom-5.jpg",
+      "published": "2026-12-30T04:53:22+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Heavy snowfall cripples connectivity in Gilgit-Baltistan",
+      "link": "https://www.dawn.com/news/2054687/heavy-snowfall-cripples-connectivity-in-gilgit-baltistan",
+      "summary": "• KKH closed for fourth day in a row, Baltistan Road for sixth • Affected areas face shortages of food, medicines, firewood • Fresh spell of snowfall forecast from Jan 2 to 6 GILGIT: Major roads in Gilgit-Baltistan, including the Karakoram Highway (KKH), Baltistan Road, Ghizer-Shandur Road and link roads to upper areas, remained blocked on Tuesday, while fli",
+      "image_url": "https://i.dawn.com/large/2026/12/30093634db96532.webp",
+      "published": "2026-12-30T04:47:46+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Bank deposits remain safe, says Bilal Azhar Kayani amid cyber threats",
+      "link": "https://arynews.tv/bank-deposits-safe-in-pakistan-bilal-azhar-amid-cyber-threats",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/07/Salary.jpg",
+      "published": "2026-12-30T04:32:11+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Brendan Fraser’s ‘The Mummy’ sequel had Michael Johnston fangirling on set",
+      "link": "https://arynews.tv/brendan-frasers-the-mummy-sequel-had-michael-johnston-fangirling-on-set",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/The-Mummy.jpg",
+      "published": "2026-12-30T04:30:02+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Death toll from Bangladesh unrest over Hasina rises to 17",
+      "link": "https://www.dawn.com/news/2054694/death-toll-from-bangladesh-unrest-over-hasina-rises-to-17",
+      "summary": "DHAKA: The death toll from violence around ousted Bangladeshi Prime Minister Sheikh Hasina’s failed return from India has risen to at least 17 people, authorities said on Tuesday, with one of the nation’s most feted cricketers among scores arrested. The unrest, which spread across a quarter of Bangladesh’s 64 districts, has raised fears of a wider campaign o",
+      "image_url": "https://i.dawn.com/large/2026/12/300239235495912.webp",
+      "published": "2026-12-30T04:28:55+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Kylie Jenner, Timothée Chalamet twin in pink during Aspen ski trip",
+      "link": "https://arynews.tv/kylie-jenner-timothee-chalamet-twin-in-pink-during-aspen-ski-trip",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/kylie-1.jpg",
+      "published": "2026-12-30T04:19:21+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "National CERT warns against potential AI-driven cyberattacks, issues security advisory",
+      "link": "https://arynews.tv/cert-warns-banks-against-ai-driven-cyberattacks-in-pakistan",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/cyberattack.jpg",
+      "published": "2026-12-30T04:15:49+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Devolve not divide",
+      "link": "https://www.dawn.com/news/2054713/devolve-not-divide",
+      "summary": "IT was a most defiant speech by the head of state. Addressing a charged crowd at Garhi Khuda Bakhsh on Sunday, on the death anniversary of Benazir Bhutto, President Asif Ali Zardari declared that the division of Sindh was unacceptable. The speech was hard-hitting and implicitly addressed to the powers that be; the tone was harsh but not unexpected. The propo",
+      "image_url": "https://i.dawn.com/large/2023/04/19085329f4eec05.jpg",
+      "published": "2026-12-30T04:14:31+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "شہباز تتلہ قتل کیس، سابق ایس ایس پی کی عمر قید کے خلاف اپیل خارج",
+      "link": "https://jang.com.pk/news/1646286",
+      "summary": "---فائل فوٹولاہور ہائی کورٹ نے سابق اسسٹنٹ ایڈووکیٹ جنرل پنجاب شہباز تتلہ کے قتل کے کیس میں سابق ایس ایس پی مفخر عدیل کی عمر قید کی سزا...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-30/b_1646286_103148_updates.jpg\"/",
+      "published": "2026-12-30T04:12:48+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "لاہور ہائیکورٹ: قتل کے ملزم کی عمر قید کالعدم، بری کرنے کا حکم",
+      "link": "https://jang.com.pk/news/1646284",
+      "summary": "— فائل فوٹولاہور ہائی کورٹ نے قتل مقدمے کے ملزم کی عمر قید کی سزا کالعدم کر کے بری کرنے کا حکم دے دیا۔ پی ٹی آئی رہنما کے مبینہ 4...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-30/b_1646284_094048_updates.jpg\"/",
+      "published": "2026-12-30T04:12:25+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Neymar welcomes fifth child, baby girl Mariah, with Bruna Biancardi",
+      "link": "https://arynews.tv/neymar-welcomes-fifth-child-baby-girl-mariah-with-bruna-biancardi",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/neymar.jpg",
+      "published": "2026-12-30T04:08:40+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Kuwait announces new smart civil ID policy for women without citizenship",
+      "link": "https://arynews.tv/kuwait-new-smart-civil-id-policy-for-women-without-citizenship",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Kuwait-workers-housing-rule.jpg",
+      "published": "2026-12-30T04:04:36+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Harsh cold drives wildlife into populated areas in Hazara",
+      "link": "https://www.dawn.com/news/2054698/harsh-cold-drives-wildlife-into-populated-areas-in-hazara",
+      "summary": "MANSEHRA: Wildlife department workers install plastic sheets at the Dodial Peasantry to protect pheasants from the cold.—Dawn MANSEHRA: The harsh cold spell that has gripped Hazara division for the last couple of weeks has compelled wildlife to leave their natural habitats and move into densely populated villages in search of food. “Yes, this is the case as ",
+      "image_url": "https://i.dawn.com/large/2026/12/30030501518e064.webp",
+      "published": "2026-12-30T03:54:10+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "نو سال قبل صوابی سے لاپتہ ہونے والا نوجوان جو افغانستان میں کابل کی سڑک سے ملا",
+      "link": "https://www.bbc.com/urdu/articles/c5lyyn423d7do?at_medium=RSS&at_campaign=rss",
+      "summary": "ابراہیم ان نو برسوں میں کہاں رہے، وہ صوابی سے کابل کیسے پہنچے اور پھر اُن کے ساتھ کیا کچھ ہوا، یہ سوال ابراہیم کے پاکستان پہنچنے کے باوجود اب بھی جواب طلب ہیں۔",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7d3/live/b407bd80-03a5-11f2-83aa-1be806eb3ef7.jpg",
+      "published": "2026-12-30T03:53:10+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Minister meets Bangladesh premier, opposition leader",
+      "link": "https://www.dawn.com/news/2054700/minister-meets-bangladesh-premier-opposition-leader",
+      "summary": "DHAKA: Federal Minister for Planning, Development and Special Initiatives Ahsan Iqbal on Tuesday met Bangladeshi Prime Minister Tarique Rahman and Leader of the Opposition Dr Md Shafiqur Rahman to discuss ways to strengthen bilateral relations and expand cooperation in areas of mutual interest. Minister of State-I for Foreign Affairs Humaiun Kobir, Minister ",
+      "image_url": "https://i.dawn.com/large/2026/12/30084701762158d.webp",
+      "published": "2026-12-30T03:47:43+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "US FDA issues third warning to Medline over manufacturing quality violations",
+      "link": "https://arynews.tv/us-fda-issues-third-warning-to-medline-over-quality-violations",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/US-FDA.jpg",
+      "published": "2026-12-30T03:45:11+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "published": "2026-12-30T03:43:45+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "link": "https://arynews.tv/google-says-hacker-stole-code-of-gemini-ai-models-in-data-breach",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/10/Nano-Banana-2.1.jpg",
+      "published": "2026-12-30T03:40:36+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "National Assembly panel proposes 15-year agriculture plan",
+      "link": "https://www.dawn.com/news/2054676/national-assembly-panel-proposes-15-year-agriculture-plan",
+      "summary": "ISLAMABAD: The National Assembly Standing Committee on National Food Security on Tuesday recommended formulating and implementing a comprehensive, consistent, long-term 15-year ‘National Agriculture Development Plan’ to ensure the sustainable revival, growth, and modernisation of the agricultural sector. The committee meeting, chaired by MNA Syed Hussain Tar",
+      "image_url": "https://i.dawn.com/large/2026/12/300157102640f89.webp",
+      "published": "2026-12-30T03:38:19+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "حسینہ واجد کی سرحد پر موجودگی، ڈھاکہ کا احتجاج اور دلی کا جواب: ’دروازے بند تھے، مسلح افراد انڈیا کی سرزمین پر پتھر پھینک رہے تھے‘",
+      "link": "https://www.bbc.com/urdu/articles/cmy55nkn04zzo?at_medium=RSS&at_campaign=rss",
+      "summary": "انڈیا کی وزارت خارجہ نے کہا ہے کہ بنگلہ دیش کی سابق وزیراعظم شیخ حسینہ نے اپنے طور پر بنگلہ دیش واپس جانے کا فیصلہ کیا تھا، تاہم ’سرحد پر دروازے بند تھے اور مسلح افراد بنگلہ دیش کی جانب سے پتھر پھینک رہے تھے جس کے بعد حسینہ واجد نے خود انڈیا کی طرف لوٹنے کا فیصلہ کیا۔‘",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5ddf/live/ef29df00-03fb-11f2-a6fd-3d1bd4e067be.jpg",
+      "published": "2026-12-30T03:38:08+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Islamabad serves as ‘mediator of choice’ in major disputes: envoy",
+      "link": "https://www.dawn.com/news/2054716/islamabad-serves-as-mediator-of-choice-in-major-disputes-envoy",
+      "summary": "WASHINGTON: Pakistan has often been the “mediator of choice” in major international disputes, as demonstrated during the Iran-US war, Islamabad’s ambassador in Washington, Rizwan Saeed Sheikh, observed on Monday. Linking the country’s diplomatic role to Quaid-i-Azam Muhammad Ali Jinnah’s vision of Pakistan as “the pivot of the world”, the ambassador describe",
+      "image_url": "https://i.dawn.com/large/2025/05/031215072bf4cab.png",
+      "published": "2026-12-30T03:18:11+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Industry itself to repay relief debt: Awais",
+      "link": "https://www.dawn.com/news/2054719/industry-itself-to-repay-relief-debt-awais",
+      "summary": "KARACHI: Power Mini­ster Awais Leghari has said the debt raised (from banks) under the tariff financing arrangement (to fund the reduction in industrial electricity tariffs ) would be serviced exclusively by the industrial sector, with no other category of consumers bearing its burden. “The rate of Rs25.20 per unit , or nine US cents, includes the debt servi",
+      "image_url": "https://i.dawn.com/large/2026/12/07190744e6164fd.webp",
+      "published": "2026-12-30T03:05:38+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "’سائبر حملوں کے بڑھتے ہوئے خطرات‘: پاکستان میں ایزی پیسہ، جاز کیش سمیت کئی بینکنگ ایپس کی سروسز متاثر ہونے کے بعد سائبر سکیورٹی ٹاسک فورس کی تشکیل",
+      "link": "https://www.bbc.com/urdu/articles/cwlyy633vqyvo?at_medium=RSS&at_campaign=rss",
+      "summary": "پاکستان میں منگل کے دن ڈیجیٹل مالیاتی خدمات فراہم کرنے والے مختلف اداروں، بشمول ایزی پیسہ اور جاز کیش، کی ایپس میں تعطل اور لین دین میں مشکلات کی شکایات سامنے آنے کے بعد وزیر اعظم شہباز شریف کی جانب سے سائبر سکیورٹی ٹاسک فورس کی تشکیل کا اعلان کیا گیا ہے۔",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c923/live/53e72f90-039f-11f2-ac2c-63cc85dabc94.jpg",
+      "published": "2026-12-30T03:01:48+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "New video games and industry trends to watch in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
+      "summary": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6304/live/e10c8500-fd6e-11f1-83aa-1be806eb3ef7.jpg",
+      "published": "2026-12-30T02:56:15+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "AJK PM assesses losses after bridge collapse",
+      "link": "https://www.dawn.com/news/2054721/ajk-pm-assesses-losses-after-bridge-collapse",
+      "summary": "MUZAFFARABAD: Azad Jammu and Kashmir (AJK) Prime Minister Iftikhar Gillani on Tuesday visited snowbound Sharda in Neelum Valley to inspect the site of a bridge collapse and meet families affected by the incident. The visit came a day after Prime Minister She­hbaz Sharif called Mr Gillani to express sorrow over the losses caused by heavy rains and snowfall in",
+      "image_url": "https://i.dawn.com/large/2026/11/300851208cffea9.webp",
+      "published": "2026-12-30T02:52:14+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Industry to get power boost for ‘many years’: PM",
+      "link": "https://www.dawn.com/news/2054726/industry-to-get-power-boost-for-many-years-pm",
+      "summary": "• Says tariff cut by half since 2024 to take effect from Jan 1, 2027 • Acknowledges support, efforts of DPM, CDF, ministers • Aurangzeb terms move an important milestone for export-led growth • Power minister claims bill recovery reached 98pc • Traders, industrialists hail step towards economic revival ISLAMABAD: Prime Minister Shehbaz Sharif on Tuesday anno",
+      "image_url": "https://i.dawn.com/large/2026/12/30030610bc4c0db.webp",
+      "published": "2026-12-30T02:31:25+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+      "published": "2026-12-30T02:28:36+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Will shops open on New Year's Day and are trains running? Your festive guide",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "summary": "From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg",
+      "published": "2026-12-30T02:22:06+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
+      "published": "2026-12-30T02:07:07+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "’میں اپنا چہرہ ڈھانپے بغیر مرنا چاہتا ہوں۔۔۔‘: جب صدام حسین ہاتھ میں قرآن اٹھائے پھانسی گھاٹ کی جانب بڑھے",
+      "link": "https://www.bbc.com/urdu/articles/cl4e8d7e4l1o?at_medium=RSS&at_campaign=rss",
+      "summary": "عراق کے سرکاری ٹی وی پر نشر ہونے والی فوٹیج میں دکھایا گیا کہ نقاب پوشوں کے ایک گروپ نے صدام حسین کو پھانسی کے تختے پر چڑھایا، تاہم پھانسی لگنے کے لمحات کو ٹی وی پر نشر نہیں کیا گیا۔",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/195/cpsprodpb/e0d2/live/739f3f80-a4bb-11ee-862d-af5cf46fa683.jpg",
+      "published": "2026-12-30T01:53:49+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb9c/live/febcdc40-03e9-11f2-857b-116d6e26972c.jpg",
+      "published": "2026-12-30T01:33:11+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "شادی کی تقریب میں مووی بنوانے کا تنازع خونی واردات میں تبدیل، جیٹھ کے ہاتھوں بھابھی قتل",
+      "link": "https://www.express.pk/story/2851788/wedding-videography-dispute-turns-deadly-as-man-kills-sister-in-law-2851788",
+      "summary": "ملزم کو بھابھی کا شادی پر مووی بنوانا ناگوار گزرا، مقتولہ نیلم دو بچوں کی ماں تھی",
+      "image_url": "",
+      "published": "2026-12-30T01:31:34+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "شیخ حسینہ کی واپسی کا معاملہ، بنگلہ دیش نے بھارتی سفیر کو طلب کرلیا",
+      "link": "https://www.express.pk/story/2851787/bangladesh-summons-indian-envoy-over-sheikh-hasinas-staged-return-attempt-2851787",
+      "summary": "بنگلہ دیش کی وزارت خارجہ نے منگل کو ڈھاکا میں بھارتی ہائی کمشنر دنیش ترویدی کو طلب کیا اور انہیں احتجاجی مراسلہ دیا",
+      "image_url": "",
+      "published": "2026-12-30T01:25:34+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Newly released government files show concerns over George Best's funeral funding",
+      "link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8364/live/e9d30680-ff00-11f1-9fa6-cf13276c3d88.jpg",
+      "published": "2026-12-30T01:20:21+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "قومی ٹیم کی فیلڈنگ بہتر بنانے کیلئے غیر ملکی فیلڈنگ کوچ کی خدمات لینے کا فیصلہ",
+      "link": "https://www.express.pk/story/2851784/pcb-decide-to-hire-new-feilding-coach-for-pakistan-cricket-team-2851784",
+      "summary": "پی سی بی کے آسٹریلیا کے فرسٹ کلاس کرکٹر ایلیکس روس کے ساتھ معاملات طے",
+      "image_url": "",
+      "published": "2026-12-30T01:12:31+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "بھارتی ریاست منی پور میں نسلی تشدد پھر بھڑک اٹھا، مسلح افراد کے حملے میں 7 افراد ہلاک",
+      "link": "https://www.express.pk/story/2851783/seven-members-of-naga-community-killed-in-fresh-ethnic-violence-in-indias-manipur-2851783",
+      "summary": "مسلح افراد نے ضلع کامجونگ میں ایک گروپ کو گھات لگا کر حملے کا نشانہ بنایا، جس میں طلبہ رہنما بھی شامل تھے",
+      "image_url": "",
+      "published": "2026-12-30T01:09:11+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg",
+      "published": "2026-12-30T01:03:49+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "بینک صارفین سائبر حملوں سے پریشان؛ حکومت کی اہم وضاحت",
+      "link": "https://www.express.pk/story/2851781/bank-customers-concerned-about-cyberattacks-government-issues-important-clarification-2851781",
+      "summary": "حکومت اور اسٹیٹ بینک آف پاکستان اس معاملے پر مسلسل نظر رکھے ہوئے ہے، وزیر مملکت",
+      "image_url": "",
+      "published": "2026-12-30T01:01:15+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "بنگلہ دیش میں حسینہ واجد کی واپسی کی کوشش کے بعد ہنگامے، ہلاکتیں 17 ہوگئیں، 200 سے زائد گرفتار",
+      "link": "https://www.express.pk/story/2851779/bangladesh-unrest-after-sheikh-hasinas-failed-return-bid-leaves-17-dead-2851779",
+      "summary": "حسینہ کے سیاسی گڑھ گوپال گنج کے قریب تشدد کے واقعات میں کم از کم 9 افراد ہلاک اور تقریباً 100 زخمی ہوئے",
+      "image_url": "",
+      "published": "2026-12-30T00:52:17+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "پاکستان کرکٹ ٹیم نئے سال کا آغاز آئرلینڈ کے خلاف سیریز سے کرے گی",
+      "link": "https://www.express.pk/story/2851778/ireland-cricket-team-tour-to-pakistan-on-next-month-2851778",
+      "summary": "آئرش ٹیم نو جنوری کولاہور پہنچ رہی ہے، قومی ٹیم کا اعلان اگلے ہفتے ہوگا",
+      "image_url": "",
+      "published": "2026-12-30T00:50:36+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "بلوچستان میں فورسز کا فتنۃ الہندوستان کیخلاف آپریشن، 3 دہشتگرد ہلاک",
+      "link": "https://www.express.pk/story/2851777/security-forces-conduct-operation-against-fitna-tul-hind-in-balochistan-3-terrorists-killed-2851777",
+      "summary": "آپریشن کے دوران جہنم واصل ہونے والے دہشتگردوں کے قبضے سے بھاری مقدار میں اسلحہ و بارود برآمد کرلیا گیا",
+      "image_url": "",
+      "published": "2026-12-30T00:50:35+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "غیر رجسٹرڈ ڈرونز پر پابندی عائد، رجسٹریشن اور پائلٹ لائسنس لازمی قرار",
+      "link": "https://www.express.pk/story/2851776/unregistered-drones-banned-as-registration-and-pilot-licence-made-mandatory-2851776",
+      "summary": "ڈرون استعمال کرنے کے خواہش مند افراد رجسٹریشن کے لیے سول ایوی ایشن اتھارٹی کی ویب سائٹ پر درخواست دیں",
+      "image_url": "",
+      "published": "2026-12-30T00:50:11+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "ملک میں نئے انتظامی یونٹس اورچھوٹے صوبوں کے قیام کی بھرپور عوامی حمایت",
+      "link": "https://www.express.pk/story/2851775/strong-public-support-for-the-creation-of-new-administrative-units-and-smaller-provinces-in-the-country-2851775",
+      "summary": "بلوچستان کی انتظامی، معاشی اور معاشرتی ترقی کے لیے چھوٹے انتظامی یونٹس کا قیام ناگزیر ہے، شہری",
+      "image_url": "",
+      "published": "2026-12-30T00:44:14+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "جنوبی افریقا اور انگلینڈ کے درمیان تیسرا ٹیسٹ 3 جنوری سے شروع ہوگا",
+      "link": "https://www.express.pk/story/2851774/south-africa-vs-england-third-test-2851774",
+      "summary": "جنوبی افریقا نے دوسرے ٹیسٹ میں شاندار کم بیک کرتے ہوئے انگلش ٹیم کو 191 رنز سے ہرا کر سیریز برابر کردی",
+      "image_url": "",
+      "published": "2026-12-30T00:38:47+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "عالمی بحرانوں میں پاکستانی معیشت مستحکم،2027 میں ترقی و سرمایہ کاری کے نئے امکانات",
+      "link": "https://www.express.pk/story/2851773/pakistani-economy-stable-amid-global-crises-new-prospects-for-growth-and-investment-in-2027-2851773",
+      "summary": "عالمی کریڈٹ ریٹنگ ایجنسیوں کی جانب سے پاکستان کی خود مختار کریڈٹ ریٹنگ میں بہتری ملکی معیشت پر بڑھتے ہوئے عالمی اعتماد کا مظہر ہے",
+      "image_url": "",
+      "published": "2026-12-30T00:38:27+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "صبا قمر کا سنجے دت کو گلے لگانا مہنگا پڑ گیا",
+      "link": "https://www.express.pk/story/2851772/saba-qamars-hugging-of-sanjay-dutt-proved-costly-2851772",
+      "summary": "ان کا سنجے دت کو گلے لگانا بعض پاکستانی سوشل میڈیا صارفین کو پسند نہیں آیا۔",
+      "image_url": "",
+      "published": "2026-12-30T00:34:02+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'",
+      "link": "https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/001a/live/915dca60-03df-11f2-b462-6bbda1ac84cb.jpg",
+      "published": "2026-12-30T00:28:54+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "طالبان رجیم کی مذہبی عدم برداشت؛ اسماعیلی کمیونٹی کی عبادت گاہ پر دھاوا",
+      "link": "https://www.express.pk/story/2851771/religious-intolerance-of-the-taliban-regime-raid-on-the-ismaili-communitys-place-of-worship-2851771",
+      "summary": "افغان طالبان رجیم میں فرقہ وارانہ انتہا پسندی عروج پر ہے",
+      "image_url": "",
+      "published": "2026-12-30T00:25:01+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "عاطف اسلم کا ’کوئیک اسٹائل‘ کے ساتھ لاہور قلعے میں بھنگڑا، ویڈیو وائرل",
+      "link": "https://www.express.pk/story/2851770/atif-aslams-bhangra-with-quick-style-at-lahore-fort-video-goes-viral-2851770",
+      "summary": "کوئیک اسٹائل اپنے منفرد ڈانس اسٹیپس اور وائرل ڈانس ویڈیوز کے باعث دنیا بھر میں مقبول ہے۔",
+      "image_url": "",
+      "published": "2026-12-30T00:24:10+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "خلیج میں آئل ٹینکرز پر حملوں کے باوجود عالمی منڈی میں خام تیل کی قیمتوں میں کمی",
+      "link": "https://www.express.pk/story/2851769/oil-prices-fall-despite-fresh-attacks-on-tankers-near-strait-of-hormuz-2851769",
+      "summary": "نئے سال کے موقع پر تعطیل کے باعث عالمی منڈی میں کاروباری سرگرمیاں محدود رہیں اور تیل کی خرید و فروخت کا حجم کم رہا",
+      "image_url": "",
+      "published": "2026-12-30T00:23:35+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "بھارتی گینگ کی سرحد پار دہشتگردی؛ کیلیفورنیا فائرنگ کے بعد مزید حملوں کی دھمکی",
+      "link": "https://www.express.pk/story/2851767/cross-border-terrorism-by-an-indian-gang-threats-of-further-attacks-following-the-california-shooting-2851767",
+      "summary": "پڑوسی ممالک کے بعد بھارتی منظم جرائم پیشہ گروہ اب عالمی سطح پر بھی ایک خطرناک ناسور بن چکے ہیں، مبصرین",
+      "image_url": "",
+      "published": "2026-12-30T00:18:56+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "کراچی میں یخ بستہ ہواؤں کی رفتار میں اضافہ، شہری ٹھٹھر کر رہ گئے",
+      "link": "https://www.express.pk/story/2851766/icy-winds-intensify-in-karachi-leaving-residents-shivering-2851766",
+      "summary": "شہر میں ہواؤں کی رفتار 50 کلو میٹر ریکارڈ کی گئی، گرد اُڑنے سے حدِ نگاہ 2 کلو میٹر تک گر گئی",
+      "image_url": "",
+      "published": "2026-12-30T00:16:27+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "کراچی؛ رینجرز ریکروٹس کی 34ویں پاسنگ آؤٹ پریڈ کی پُروقار تقریب",
+      "link": "https://www.express.pk/story/2851765/karachi-dignified-ceremony-for-the-34th-passing-out-parade-of-rangers-recruits-2851765",
+      "summary": "کورکمانڈر5 کورنےرینجرزٹریننگ سینٹراینڈ اسکول کراچی نےتربیت مکمل کرنے پررینجرزریکروٹس اوران کے اہلِخانہ کومبارکباد دی",
+      "image_url": "",
+      "published": "2026-12-30T00:00:21+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "لاہور سمیت پنجاب بھر میں شدید سردی اور دھند، کئی پروازیں منسوخ",
+      "link": "https://www.express.pk/story/2851764/severe-cold-and-fog-across-punjab-including-lahore-disrupt-flight-operations-2851764",
+      "summary": "لاہور میں کم سے کم درجہ حرارت 5 جبکہ زیادہ سے زیادہ 16 ڈگری سینٹی گریڈ ریکارڈ کیا گیا",
+      "image_url": "",
+      "published": "2026-12-29T23:57:39+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "اتحادی جماعتیں قومی وحدت کے لیے بوجھ بن چکی ہیں، لیاقت بلوچ",
+      "link": "https://www.express.pk/story/2851763/allied-parties-have-become-a-burden-on-national-unity-says-liaquat-baloch-2851763",
+      "summary": "کمزور اور ناکام حکومتوں کے بچاؤ کےلیے تعصبات اور نفرتیں پھیلائی جا رہی ہیں، نائب امیر جماعت اسلامی پاکستان",
+      "image_url": "",
+      "published": "2026-12-29T23:57:29+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "پاکستان ایمبیسی کالج بیجنگ؛ پہلے پاکستانی خلا باز کے اعزازمیں خصوصی استقبالیہ",
+      "link": "https://www.express.pk/story/2851762/pakistan-embassy-college-beijing-special-reception-in-honor-of-the-first-pakistani-astronaut-2851762",
+      "summary": "پاکستان کی خلائی تحقیق کے تاریخی سنگ میل کواجاگر کرنے کے لیے پاکستانی سفارتخانے کی تقریبات کا سلسلہ جاری ہے",
+      "image_url": "",
+      "published": "2026-12-29T23:57:27+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "کیوبا کے لیے جاسوسی کرنے والے سابق امریکی سفیر وکٹر روچا کی شہریت منسوخ",
+      "link": "https://www.express.pk/story/2851761/former-us-diplomat-victor-rocha-loses-american-citizenship-over-cuba-espionage-2851761",
+      "summary": "وکٹر روچا نے شہریت حاصل کرتے وقت اپنی کمیونسٹ وابستگی اور سرگرمیوں کو چھپایا تھاا، امریکی حکام",
+      "image_url": "",
+      "published": "2026-12-29T23:57:13+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
@@ -22,11 +842,111 @@
       "language": "en"
     },
     {
+      "title": "سہیل عدنان اسکاٹش جونیئر اوپن اسکواش چیمپئن شپ کے فائنل میں پہنچ گئے",
+      "link": "https://www.express.pk/story/2851760/sohail-adnan-reaches-scottish-junior-open-final-2851760",
+      "summary": "فائنل میں سہیل عدنان کا مقابلہ اسکاٹ لینڈ کے سیکنڈ سیڈ کالم اسمتھ سے ہوگا",
+      "image_url": "",
+      "published": "2026-12-29T23:42:53+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "شہباز تتلہ قتل کیس، سابق ایس ایس پی مفخر عدیل کی عمر قید کی سزا برقرار",
+      "link": "https://www.express.pk/story/2851759/shahbaz-tattla-murder-case-2851759",
+      "summary": "لاہور ہائیکورٹ نے مفخر عدیل کی اپیل مسترد کرتے ہوئے سیشن عدالت کا فیصلہ برقرار رکھا",
+      "image_url": "",
+      "published": "2026-12-29T23:42:13+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Karachi shivers as mercury stays in single digits",
+      "link": "https://www.dawn.com/news/2054651/karachi-shivers-as-mercury-stays-in-single-digits",
+      "summary": "KARACHI: Mercury remained in single digits in Karachi for the second consecutive day as people continued to endure cold and dry weather on Tuesday. According to the Met Office, the minimum temperature recorded in Karachi was 9 degrees Celsius. The maximum temperature was 24°C, while relative humidity in the morning and evening was 24 per cent and 7pc, respec",
+      "image_url": "https://i.dawn.com/large/2020/01/5e0c626e8ee81.jpg",
+      "published": "2026-12-29T23:31:14+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Helpline launched to help sugarcane growers",
+      "link": "https://www.dawn.com/news/2054701/helpline-launched-to-help-sugarcane-growers",
+      "summary": "ISLAMABAD: The government on Tuesday launched the Mera Kisan Helpline to assist sugarcane growers across the country and ensure fair, transparent procurement during the ongoing harvesting season. According to a press release from the Ministry of National Food Security, the initiative reflects the government’s commitment to protecting farmers’ rights, promoti",
+      "image_url": "https://i.dawn.com/large/2026/01/27075607ef7c33b.webp",
+      "published": "2026-12-29T23:30:03+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Pakistan, Jordan agree to deepen oil, gas, minerals cooperation",
+      "link": "https://www.dawn.com/news/2054715/pakistan-jordan-agree-to-deepen-oil-gas-minerals-cooperation",
+      "summary": "ISLAMABAD: Paki­s­tan and Jordan on Tuesday agreed to deepen bilateral cooperation in oil, gas and mineral sectors, with particular focus on joint exploration and tapping into Jordan’s vast potash reserves to support Pakis­tan’s fertiliser industry. During a meeting between Petroleum Mini­ster Ali Pervaiz Malik and Jordanian Ambassador Dr Maen Khreasat, both",
+      "image_url": "https://i.dawn.com/large/2026/12/30074332aceb00d.webp",
+      "published": "2026-12-29T23:29:16+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Sugarcane growers bear brunt of mill-price dispute",
+      "link": "https://tribune.com.pk/story/2648093/sugarcane-growers-bear-brunt-of-mill-price-dispute",
+      "summary": "Rs50-per-maund gap dispute stalls procurement",
+      "image_url": "",
+      "published": "2026-12-29T22:47:35+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "'She's world class' - Beau Greaves' historic run is just the start for darts world's new star",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+      "summary": "If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
+      "published": "2026-12-29T22:21:16+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
       "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
       "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
       "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c2a/live/8b692a40-03d1-11f2-9789-d34d7df2383c.jpg",
       "published": "2026-12-29T22:12:18+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Punjab's past gets a fresh lease of life",
+      "link": "https://tribune.com.pk/story/2648081/punjabs-past-gets-a-fresh-lease-of-life",
+      "summary": "Walled Cities Authority completed multiple renovation projects in 2026",
+      "image_url": "",
+      "published": "2026-12-29T22:01:44+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Hospital's digital system draws complaints",
+      "link": "https://tribune.com.pk/story/2648085/hospitals-digital-system-draws-complaints",
+      "summary": "Attendants report difficulties accessing diagnostic images, delays in emergency registration",
+      "image_url": "",
+      "published": "2026-12-29T22:01:44+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+      "published": "2026-12-29T21:34:32+00:00",
       "source": "BBC News",
       "category": "World",
       "language": "en"
@@ -52,23 +972,13 @@
       "language": "en"
     },
     {
-      "title": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions",
-      "link": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
-      "summary": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure. His remarks followed public complaints that many digital banking services, including the digital wallets easypaisa and JazzCash, faced disruptions for unknown",
-      "image_url": "https://i.dawn.com/large/2026/11/07002505635e294.webp",
-      "published": "2026-12-29T20:58:15+00:00",
-      "source": "Dawn",
+      "title": "Twin cities shiver as temperatures plunge",
+      "link": "https://tribune.com.pk/story/2648079/twin-cities-shiver-as-temperatures-plunge",
+      "summary": "Mercury dips to 1°C as pollution, dense fog worsen; air quality reaches unhealthy levels",
+      "image_url": "",
+      "published": "2026-12-29T20:57:58+00:00",
+      "source": "Express Tribune",
       "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-      "published": "2026-12-29T20:40:58+00:00",
-      "source": "BBC News",
-      "category": "World",
       "language": "en"
     },
     {
@@ -82,921 +992,11 @@
       "language": "en"
     },
     {
-      "title": "GTA VI actor sues Rockstar over Boobie Ike character",
-      "link": "https://arynews.tv/gta-vi-actor-sues-rockstar-over-boobie-ike-character",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-34-1.jpg",
-      "published": "2026-12-29T20:20:31+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
       "title": "شادی کیلئے کراچی آنیوالی برطانوی خاتون اور بچوں کو ویزہ جاری",
       "link": "https://jang.com.pk/news/1646114",
       "summary": "فائل فوٹو۔ایف آئی اے زرائع کا بتانا ہے کہ برطانیہ سے پاکستان آئی خاتون مسافر وکٹوریہ رابعہ مارگریٹ کو پاکستان نے ویزہ جاری کردیا۔...",
       "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646114_060217_updates.jpg\"/",
       "published": "2026-12-29T20:12:43+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Victim identified as 32-year-old Navdeep Randhava in California Sikh temple shooting",
-      "link": "https://arynews.tv/victim-identified-as-32-year-old-navdeep-randhava-in-california-sikh-temple-shooting",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Sikh-Temple-Shooting.jpg",
-      "published": "2026-12-29T19:35:47+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Banking services in Pakistan disrupted following attempted cyberattacks",
-      "link": "https://arynews.tv/banking-services-in-pakistan-disrupted-following-attempted-cyberattacks",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-7-4.jpg",
-      "published": "2026-12-29T19:27:16+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Flames force evacuations in Kailua-Kona as 140acre brush fire burns on Hawaii’s big island",
-      "link": "https://arynews.tv/flames-force-evacuations-in-kailua-kona-as-140acre-brush-fire-burns-on-hawaiis-big-island",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Hawaiian-brush-fire.jpg",
-      "published": "2026-12-29T19:17:34+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "ملک بھر سے 526 پروازیں آپریٹ، 53 منسوخ 85 میں تاخیر",
-      "link": "https://jang.com.pk/news/1646154",
-      "summary": "منگل کو ملک بھر سے 526 پروازیں آپریٹ کی گئیں، 53 منسوخ یا نان آپریشنل رہیں، 85 پروازوں میں تاخیر ہوئی جبکہ موسمی خرابی پر شارجہ سے...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-30/b_1646154_010533_updates.jpg\"/",
-      "published": "2026-12-29T19:12:09+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Michael Douglas, Catherine Zeta-Jones quietly leave LA for Christmas getaway",
-      "link": "https://arynews.tv/michael-douglas-catherine-zeta-jones-quietly-leave-la-for-christmas-getaway",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-33-1.jpg",
-      "published": "2026-12-29T18:51:29+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "شادی کے لیے کراچی آنے والی برطانوی خاتون ایئرپورٹ پر پھنس گئیں، وجہ کیا بنی؟",
-      "link": "https://www.express.pk/story/2851748/a-british-woman-arriving-in-karachi-for-a-wedding-got-stuck-at-the-airportwhat-was-the-reason-2851748",
-      "summary": "برطانوی خاتون کی کراچی میں ایک پاکستانی نوجوان سے آج شادی طے تھی",
-      "image_url": "",
-      "published": "2026-12-29T18:46:02+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "PTI urges govt to ‘clarify stance’ on new provinces before NA, stresses consensus",
-      "link": "https://www.dawn.com/news/2054577/pti-urges-govt-to-clarify-stance-on-new-provinces-before-na-stresses-consensus",
-      "summary": "PTI Chairman Barrister Gohar Ali Khan on Tuesday urged the PML-N-led federal government to clarify its stance on the creation of new provinces before the National Assembly, stressing consensus among all political stakeholders. Gohar has previously cautioned against any hasty decision on the matter, while PTI’s Senator Ali Zafar has said their party founder I",
-      "image_url": "https://i.dawn.com/large/2026/12/29190158a7b1993.webp",
-      "published": "2026-12-29T18:38:47+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
-      "link": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d814/live/fd004ee0-038b-11f2-961e-b970dd85c568.jpg",
-      "published": "2026-12-29T18:35:25+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "کراچی، بولٹن مارکیٹ کے قریب دکانوں میں آتشزدگی، فائر بریگیڈ نے آگ پر قابو پالیا",
-      "link": "https://www.express.pk/story/2851747/fire-breaks-out-in-shops-near-bolton-market-in-karachi-fire-brigade-brings-the-fire-under-control-2851747",
-      "summary": "آتشزدگی کے باعث ہونے والے نقصانات کی تفصیلات تاحال سامنے نہیں آسکیں",
-      "image_url": "",
-      "published": "2026-12-29T18:33:29+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "ججز کارکردگی، قواعد سازی کیلیے رولز کمیٹی اجلاس 5 جنوری کو طلب",
-      "link": "https://www.express.pk/story/2851745/rules-committee-meeting-convened-on-january-5-to-review-judges-performance-and-formulate-rules-2851745",
-      "summary": "جسٹس عامر فاروق کی سربراہی میں کمیٹی ججز تقرری رولز 2024 میں ترامیم پر بھی غور کریگی",
-      "image_url": "",
-      "published": "2026-12-29T18:20:45+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset",
-      "link": "https://www.dawn.com/news/2054591/sheikh-hasinas-failed-return-threatens-indias-bangladesh-reset",
-      "summary": "Sheikh Hasina’s failed return to Bangladesh may have averted an explosive political crisis in Dhaka, but India’s help in getting the ousted prime minister to the border has renewed hostilities and complicated both governments’ efforts to repair ties. Hasina’s return to a country where she faces a death sentence could have turned her into a political martyr a",
-      "image_url": "https://i.dawn.com/large/2026/12/292228301f72bc1.webp",
-      "published": "2026-12-29T18:17:30+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Bangladesh summons Indian envoy over ousted Sheikh Hasina’s 'staged' return bid",
-      "link": "https://www.dawn.com/news/2054539/bangladesh-summons-indian-envoy-over-ousted-sheikh-hasinas-staged-return-bid",
-      "summary": "Bangladesh on Tuesday summoned the Indian envoy in Dhaka to seek an explanation for ousted prime minister Sheikh Hasina’s “staged” attempt to return through the land border, demanding assurances that such incidents would not recur. Hasina, who fled to India after her government was toppled following a student-led uprising in 2024, has been convicted of crime",
-      "image_url": "https://i.dawn.com/large/2026/12/29231359db383e9.webp",
-      "published": "2026-12-29T18:16:29+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "وزیراعظم آزاد کشمیر افتخار گیلانی کے گھر سے قیمتی پالتو کتا چوری، مقدمہ درج",
-      "link": "https://jang.com.pk/news/1646149",
-      "summary": "وزیراعظم آزاد کشمیر افتخار علی گیلانی کے گھر سے قیمتی پالتو کتا چوری ہونے کا مقدمہ درج کرلیا گیا۔ڈیڑھ لاکھ روپے مالیت کے کتے کی چوری...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646149_110708_updates.jpg\"/",
-      "published": "2026-12-29T18:12:34+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "سائبر حملوں کے خطرات سے حکومت آگاہ ہے، بینکوں کے ڈپازٹس محفوظ ہیں: بلال اظہر کیانی",
-      "link": "https://jang.com.pk/news/1646151",
-      "summary": "وزیرِ مملکت برائے خزانہ بلال اظہر کیانی نے کہا ہے کہ سائبر حملوں کے خطرات سے حکومت آگاہ ہے۔ بینکوں کی ڈپازٹس محفوظ ہیں۔ بینک روزانہ...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646151_120014_updates.jpg\"/",
-      "published": "2026-12-29T18:12:02+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Intelligence Bureau assistant director dismissed",
-      "link": "https://arynews.tv/intelligence-bureau-assistant-director-dismissed",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-11-1.jpg",
-      "published": "2026-12-29T18:08:53+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "کراچی، رواں ماہ 31 شہری نامعلوم سمت سے آئی گولیاں لگنے سے زخمی",
-      "link": "https://www.express.pk/story/2851743/karachi-31-citizens-injured-this-month-after-being-struck-by-bullets-coming-from-an-unknown-direction-2851743",
-      "summary": "پولیس شہر میں اسلحے کے غیر قانونی اور بے دریغ استعمال کو روکنے میں ناکام",
-      "image_url": "",
-      "published": "2026-12-29T17:59:21+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Hafizabad wheat scandal caused a loss of Rs6bn to national exchequer, NA panel told",
-      "link": "https://www.dawn.com/news/2054584/hafizabad-wheat-scandal-caused-a-loss-of-rs6bn-to-national-exchequer-na-panel-told",
-      "summary": "ISLAMABAD: The Hafizabad wheat scandal caused a loss of Rs6 billion to the national exchequer, the food ministry told a National Assembly panel on Tuesday. Last month, the FIA launched an inquiry after reports of the alleged theft of thousands of wheat bags from the stores of Pakistan Agricultural Storage and Services Corporation (Passco) in Hafizabad. On Tu",
-      "image_url": "https://i.dawn.com/large/2024/05/664ab3a3c0056.jpg",
-      "published": "2026-12-29T17:54:59+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
-      "published": "2026-12-29T17:54:00+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "لیبارٹری ٹیسٹوں کی قیمتوں میں اضافے سے مریضوں کو مشکلات",
-      "link": "https://www.express.pk/story/2851741/rising-prices-of-laboratory-tests-cause-hardship-for-patients-2851741",
-      "summary": "چھوٹی لیبارٹریوں کی رپورٹیں مشکوک، پرائیویٹ لیبارٹریوں پر چیک اینڈ بیلنس نہیں",
-      "image_url": "",
-      "published": "2026-12-29T17:49:16+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Pakistan raises petrol price, cuts diesel price for 30 December 2026",
-      "link": "https://arynews.tv/pakistan-raises-petrol-price-cuts-diesel-price-for-30-december-2026",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/PSO.jpg",
-      "published": "2026-12-29T17:42:28+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Saba Qamar faces criticism after hugging Sanjay Dutt",
-      "link": "https://arynews.tv/saba-qamar-faces-criticism-after-hugging-sanjay-dutt",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-32-1.jpg",
-      "published": "2026-12-29T17:32:15+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
-      "link": "https://www.dawn.com/news/2054590/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
-      "summary": "A hacker stole software code from two of Google’s widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, the Alphabet-owned company said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm. In a blog post, Google said the rogue actor exploited a vulnerability “involving an employee cred",
-      "image_url": "https://i.dawn.com/large/2026/12/2922250108770fd.webp",
-      "published": "2026-12-29T17:27:37+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Smith leads Australia fightback with New Zealand series on the line",
-      "link": "https://arynews.tv/smith-leads-australia-fightback-with-new-zealand-series-on-the-line",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-10-3.jpg",
-      "published": "2026-12-29T17:26:01+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "‘This is not political maturity’: PPP slams ‘hateful’ reaction to leadership’s remarks on new provinces",
-      "link": "https://www.dawn.com/news/2054543/this-is-not-political-maturity-ppp-slams-hateful-reaction-to-leaderships-remarks-on-new-provinces",
-      "summary": "Sindh Senior Minister Sharjeel Inam Memon on Tuesday condemned recent remarks by the Muttahida Qaumi Movement-Pakistan (MQM-P) and others regarding the PPP leadership’s stance against creating new provinces, saying that such remarks did not demonstrate “political maturity”. His condemnation, expressed during a press conference in Karachi, comes after MQM-P C",
-      "image_url": "https://i.dawn.com/large/2026/12/29171900eafaf1f.webp",
-      "published": "2026-12-29T17:15:49+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "حافظ نعیم کا بجلی بلوں کے ذریعے بھاری ٹیکس وصولی ختم کرنے کا مطالبہ",
-      "link": "https://jang.com.pk/news/1646146",
-      "summary": "امیر جماعت اسلامی پاکستان حافظ نعیم الرحمان نے بجلی بلوں کے ذریعے بھاری ٹیکسوں کی وصولی ختم کرنے کا مطالبہ کردیا۔لاہور سے جاری بیان...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646146_104334_updates.jpg\"/",
-      "published": "2026-12-29T17:12:10+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "وزیراعظم کیخلاف سازش، بلاول بھٹو کے بیان پر طارق فضل چوہدری کا ردعمل",
-      "link": "https://jang.com.pk/news/1646147",
-      "summary": "وفاقی وزیر پارلیمانی امور ڈاکٹر طارق فضل چوہدری نے بلاول بھٹو زرداری کے وزیراعظم کے خلاف سازش سے متعلق بیان پر ردعمل دیا ہے۔جیو نیوز...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646147_104744_updates.jpg\"/",
-      "published": "2026-12-29T17:12:09+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "اسلام آباد سے لاپتہ 3 لڑکیاں کوئٹہ سے بازیاب",
-      "link": "https://jang.com.pk/news/1646145",
-      "summary": "دارالحکومت اسلام آباد سے لاپتہ ہونے والی 3 لڑکیوں کو کوئٹہ سے بازیاب کرالیا گیا۔ایس پی عبداللّٰہ شہریار نے دیگر افسران کے ہمراہ...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646145_101135_updates.jpg\"/",
-      "published": "2026-12-29T17:12:07+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Bradley Cooper and Gigi Hadid launch first joint brand drop: Cheesesteaks meet cashmere",
-      "link": "https://arynews.tv/bradley-cooper-and-gigi-hadid-launch-first-joint-brand-drop-cheesesteaks-meet-cashmere",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Gigi-Hadid-and-Bradley-Cooper.jpg",
-      "published": "2026-12-29T17:09:14+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Billionaire's staff cottages plans branded 'feudal'",
-      "link": "https://www.bbc.co.uk/news/articles/cr2kkgql1k2do?at_medium=RSS&at_campaign=rss",
-      "summary": "The plans for Chris Rokos' estate are said to be required for staff who \"need to be available 24/7\".",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/fbacac20-0393-11f2-961e-b970dd85c568.jpg",
-      "published": "2026-12-29T17:03:23+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Govt raises petrol price, lowers diesel rate by Re1",
-      "link": "https://www.dawn.com/news/2054587/govt-raises-petrol-price-lowers-diesel-rate-by-re1",
-      "summary": "The government on Tuesday increased the price of petrol by Re1 per litre, while the rate of high-speed diesel (HSD) was reduced by the same amount. The prices are applicable for Dec 30 (Wednesday), according to a notification issued by the Oil and Gas Regulatory Authority (Ogra). Following the revision, diesel will retail at Rs313 per litre, while petrol wil",
-      "image_url": "https://i.dawn.com/large/2023/09/0107170405ff271.jpg",
-      "published": "2026-12-29T16:59:13+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Pakistan launches 24-hour ‘Mera Kisan helpline’ for sugarcane growers",
-      "link": "https://arynews.tv/pakistan-launches-24-hour-mera-kisan-helpline-for-sugarcane-growers",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-9-3.jpg",
-      "published": "2026-12-29T16:44:37+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-      "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
-      "published": "2026-12-29T16:44:33+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "’ہر جگہ ٹرانزیکشن ناکام‘: پاکستان میں ایزی پیسہ، جاز کیش سمیت کئی بینکنگ ایپس کی سروسز متاثر، صارفین پریشان",
-      "link": "https://www.bbc.com/urdu/articles/cwlyy633vqyvo?at_medium=RSS&at_campaign=rss",
-      "summary": "پاکستان میں ڈیجیٹل بینکنگ ایپس میں تعطل کے باعث صارفین رقم منتقل کرنے اور روزمرہ کی ادائیگیاں کرنے سے قاصر ہیں۔ ایزی پیسہ اور جاز کیش سمیت متعدد سروسز متاثر ہونے کے بعد سائبر حملوں کے خدشات بھی سامنے آئے ہیں۔",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c923/live/53e72f90-039f-11f2-ac2c-63cc85dabc94.jpg",
-      "published": "2026-12-29T16:43:43+00:00",
-      "source": "BBC Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Shoaib Akhtar finally meets his viral female doppelgänger",
-      "link": "https://arynews.tv/shoaib-akhtar-finally-meets-his-viral-female-doppelganger",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-31-2.jpg",
-      "published": "2026-12-29T16:31:14+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Jinnah protected South Asian Muslims from Hindu nationalist rule, Says Pakistan’s Ambassador",
-      "link": "https://arynews.tv/jinnah-protected-south-asian-muslims-from-hindu-nationalist-rule-says-pakistans-ambassador",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-8-4.jpg",
-      "published": "2026-12-29T16:21:01+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "کالا پانی (آخری قسط)",
-      "link": "https://www.express.pk/story/2851739/kala-pani-aakhri-qist-2851739",
-      "summary": "کالا پانی کے قیدی جعفر تھانیسری لکھتے ہیں ’’میری بیوی کی جلد موت واقع ہوگئی، اس کے بعد میں دو برس مجرد رہا",
-      "image_url": "",
-      "published": "2026-12-29T16:19:01+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
-      "published": "2026-12-29T16:18:28+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "کراچی: صبا سینما کے قریب فائرنگ، بیٹا جاں بحق، والد زخمی",
-      "link": "https://jang.com.pk/news/1646143",
-      "summary": "علامتی فوٹوکراچی کے علاقے نیو کراچی میں صبا سینما کے قریب فائرنگ کے واقعے میں بیٹا جاں بحق جبکہ والد زخمی ہوگیا۔ پولیس کے مطابق جاں...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646143_095942_updates.jpg\"/",
-      "published": "2026-12-29T16:12:54+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "مریم نواز نے اپنی چھت اپنا گھر پروگرام کی تفصیل بتادی",
-      "link": "https://jang.com.pk/news/1646142",
-      "summary": "وزیراعلیٰ پنجاب مریم نواز نے اپنی چھت اپنا گھر پروگرام میں پیشرفت سوشل میڈیا پر جاری کردی۔رپورٹ کے مطابق اس پروگرام کے تحت 337 ارب...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646142_100502_updates.jpg\"/",
-      "published": "2026-12-29T16:12:45+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "پی اے اے کا مسافروں کی رہنمائی کیلئے موبائل ایپ کا اجرا",
-      "link": "https://jang.com.pk/news/1646136",
-      "summary": "پاکستان ایئرپورٹس اتھارٹی نے مسافروں کی رہنمائی کے لیے موبائل ایپ کا اجرا کردیا۔ترجمان پی اے اے کے مطابق یہ اقدام وزارتِ دفاع کی...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646136_091413_updates.jpg\"/",
-      "published": "2026-12-29T16:12:09+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
-      "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6830/live/1bec0c70-039d-11f2-95fd-433a5331e6e7.jpg",
-      "published": "2026-12-29T16:09:29+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Tribute to dad stabbed outside home on Christmas Day",
-      "link": "https://www.bbc.co.uk/news/articles/crd6653ew5eno?at_medium=RSS&at_campaign=rss",
-      "summary": "David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a04f/live/d237dcf0-039a-11f2-961e-b970dd85c568.jpg",
-      "published": "2026-12-29T16:06:35+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "IHC directs verification of Imran and Bushra's 13 powers of attorney",
-      "link": "https://www.dawn.com/news/2054580/ihc-directs-verification-of-imran-and-bushras-13-powers-of-attorney",
-      "summary": "ISLAMABAD: The Islamabad High Court (IHC) has directed the jail authorities to complete the verification of 13 powers of attorney for incarcerated PTI founder Imran Khan and his wife Bushra Bibi and hand them over to their counsel without delay. The couple is serving prison sentences in the £190 million corruption case, also known as the Al-Qadir Trust case.",
-      "image_url": "https://i.dawn.com/large/2026/04/29175800a108e70.webp",
-      "published": "2026-12-29T16:02:10+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "اولین ترجیح",
-      "link": "https://www.express.pk/story/2851738/awwaleen-tarjeeh-2851738",
-      "summary": "ہمارے سیاست دان اچھی طرح جانتے ہیں کہ ملک کے ہر شہری کو طبی سہولیات کی فراہمی عوام کا حق ہے مگر یہاں یہ حق سیاست دانوں کو ملتا ہے",
-      "image_url": "",
-      "published": "2026-12-29T15:59:39+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "عورتوں کے نام",
-      "link": "https://www.express.pk/story/2851737/aurtton-ke-naam-2851737",
-      "summary": "میرا خیال ہے کہ انسان کو زندگی میں روٹی، خواب اور محبت کے ساتھ اعتراف کی بھی ضرورت ہوتی ہے",
-      "image_url": "",
-      "published": "2026-12-29T15:59:38+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "نیا بلدیاتی نظام",
-      "link": "https://www.express.pk/story/2851736/naya-baldiati-nizam-2851736",
-      "summary": "سندھ سمیت کسی صوبائی حکومت نے صوبائی مالیاتی کمیشن قائم نہیں کیا۔ یوں بلدیاتی اداروں کو ملنے والی گرانٹ کا تعین نہ ہوسکا",
-      "image_url": "",
-      "published": "2026-12-29T15:59:38+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "تعلیم اور حکومتی ترجیحات",
-      "link": "https://www.express.pk/story/2851735/taleem-aur-hakoomati-tarjeehat-2851735",
-      "summary": "مشہور فلاسفر ارسطو کے بقول’’تمام ان لوگوں نے جو انسانوں پر حکومت کرنے کے فن پر غور کیا ہے",
-      "image_url": "",
-      "published": "2026-12-29T15:59:37+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "ایران کی جنگ اور امریکی طاقت کا زوال",
-      "link": "https://www.express.pk/story/2851734/iran-ki-jang-aur-amriki-taqat-ka-zawal-2851734",
-      "summary": "آبنائے ہرمز میں جہاز رکتے ہیں تو امریکی منڈیوں میں تیل مہنگا ہوتا ہے",
-      "image_url": "",
-      "published": "2026-12-29T15:59:37+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Factory floors emerge as data source",
-      "link": "https://tribune.com.pk/story/2648040/factory-floors-emerge-as-data-source",
-      "summary": "World Context bets on manual industry to train frontier robots",
-      "image_url": "",
-      "published": "2026-12-29T15:53:05+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Pakistan, Jordan to expand energy ties",
-      "link": "https://tribune.com.pk/story/2648044/pakistan-jordan-to-expand-energy-ties",
-      "summary": ".",
-      "image_url": "",
-      "published": "2026-12-29T15:53:05+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "FPCCI welcomes Rs25.20 power tariff",
-      "link": "https://tribune.com.pk/story/2648042/fpcci-welcomes-rs2520-power-tariff",
-      "summary": "Says cut eases export cost disadvantage, FBATI calls it historic",
-      "image_url": "",
-      "published": "2026-12-29T15:53:05+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "A harvest of losses and broken promises",
-      "link": "https://tribune.com.pk/story/2648041/a-harvest-of-losses-and-broken-promises",
-      "summary": "Farmers grapple with rising costs, weak prices and disrupted markets",
-      "image_url": "",
-      "published": "2026-12-29T15:53:05+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "TCP mulls sugar sale to Bangladesh",
-      "link": "https://tribune.com.pk/story/2648035/tcp-mulls-sugar-sale-to-bangladesh",
-      "summary": "Cabinet authorises G2G engagement as CCP reviews possible collusion",
-      "image_url": "",
-      "published": "2026-12-29T15:53:05+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
-      "link": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20f2/live/386033c0-0381-11f2-b462-6bbda1ac84cb.jpg",
-      "published": "2026-12-29T15:51:58+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "کیوبا پر امریکی جارحیت",
-      "link": "https://www.express.pk/story/2851733/cuba-par-amriki-jarihaiyat-2851733",
-      "summary": "امریکی کانگریس کے اندر سے سامنے آنے والی مخالفت بھی قابلِ توجہ ہے۔",
-      "image_url": "",
-      "published": "2026-12-29T15:51:38+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Pakistan and ADB ink US$165 million projects for Water and sanitation in Sindh",
-      "link": "https://arynews.tv/pakistan-and-adb-ink-us165-million-projects-for-water-and-sanitation-in-sindh",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-6-6.jpg",
-      "published": "2026-12-29T15:29:33+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "کیوبا پر حملہ، سلامتی کونسل کا ہنگامی اجلاس، برطانیہ اور فرانس کا امریکی حمایت سے انکار",
-      "link": "https://www.express.pk/story/2851732/cuba-attack-security-council-emergency-meeting-britain-and-france-refuse-to-support-us-2851732",
-      "summary": "چین اور روس نے امریکی حملوں کی مذمت کرتے ہوئے کارروائیاں روک کر مذاکرات کا راستہ اپنانے پر زور دیا",
-      "image_url": "",
-      "published": "2026-12-29T15:27:04+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Qatar MoI warns beach campers to keep 500 meters clear",
-      "link": "https://arynews.tv/qatar-moi-warns-beach-campers-to-keep-500-meters-clear",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Qatar-Oil-and-Gas.jpg",
-      "published": "2026-12-29T15:23:52+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "It Takes Two sequel gets 2028 release window",
-      "link": "https://arynews.tv/it-takes-two-sequel-gets-2028-release-window",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-30-1.jpg",
-      "published": "2026-12-29T15:21:36+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "NADRA introduces new facility for pensioners",
-      "link": "https://arynews.tv/nadra-introduces-new-facility-for-pensioners",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-5-12.jpg",
-      "published": "2026-12-29T15:19:14+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "شاہ رخ خان کی فلم ’کنگ‘ پر ہندوؤں کے بعد مسلمانوں کے جذبات مجروح کرنے کا الزام",
-      "link": "https://www.bbc.com/urdu/articles/cwz00r2yk4ydo?at_medium=RSS&at_campaign=rss",
-      "summary": "بالی وڈ کے ’بادشاہ‘ شاہ رخ خان کی کرسمس کے موقع پر ریلیز ہونے والی فلم ’کنگ‘ نے جہاں ریکارڈ اوپننگ کی ہے وہیں اسے پہلے ہندوؤں کے ایک طبقے کی مخالفت کا سامنا کرنا پڑا اور اب اسے مسلمانوں کے جذبات مجروح کرنے کے الزام کا سامنا ہے۔",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d81/live/e1f9ad30-039a-11f2-b297-174bb711ea3b.jpg",
-      "published": "2026-12-29T15:18:03+00:00",
-      "source": "BBC Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Laughing all the way to free agency: Sophie Cunningham shrugs off Togethxr’s viral snub",
-      "link": "https://arynews.tv/laughing-all-the-way-to-free-agency-sophie-cunningham-shrugs-off-togethxrs-viral-snub",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/11/Sophie-Cunningham-shares-stunning-BTS-photos.jpg",
-      "published": "2026-12-29T15:16:13+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "کراچی اب زرداری خاندان، وڈیرہ شاہی کی غلامی سے نکل رہا ہے، لیاقت بلوچ",
-      "link": "https://jang.com.pk/news/1646135",
-      "summary": "نائب امیر جماعت اسلامی پاکستان لیاقت بلوچ نے کہا ہے کہ کراچی اب زرداری خاندان اور وڈیرہ شاہی کی غلامی سے نکل رہا ہے۔لاہور سے جاری بیا...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646135_085916_updates.jpg\"/",
-      "published": "2026-12-29T15:12:46+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "South Africa crush England to square Test series",
-      "link": "https://arynews.tv/south-africa-crush-england-to-square-test-series",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/1-1-2.jpg",
-      "published": "2026-12-29T15:12:15+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "پی ٹی آئی رہنما کے مبینہ 4 قاتلوں کی پولیس مقابلے میں ہلاکت، رپورٹ لاہور ہائیکورٹ میں پیش",
-      "link": "https://jang.com.pk/news/1646130",
-      "summary": "تحریک انصاف کے رہنما عبداللّٰہ طاہر قتل کیس کے 4 مبینہ ملزمان کی ہلاکتوں کی رپورٹ لاہور ہائیکورٹ میں پیش کردی گئی۔کرائم کنٹرول...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646130_085211_updates.jpg\"/",
-      "published": "2026-12-29T15:12:13+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "How Americans feel about Cuba strikes",
-      "link": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
-      "summary": "While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14d0/live/829f7f80-0373-11f2-b462-6bbda1ac84cb.jpg",
-      "published": "2026-12-29T15:03:20+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "How the rivalry between the US and Cuba began",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a15/live/dd561510-1cc4-11f1-a77f-65f2fdb37c23.jpg",
-      "published": "2026-12-29T15:02:48+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Govt announces power relief package for industries in bid to boost exports",
-      "link": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-in-bid-to-boost-exports",
-      "summary": "Prime Minister Shehbaz Sharif on Tuesday announced a power relief package for industries across the country, reducing the electricity tariff to Rs25.20 per unit from January 2027. Addressing a ceremony in Islamabad organised for the package, the premier said, “Starting January, for industries across all of Pakistan, whether large scale, medium scale, small s",
-      "image_url": "https://i.dawn.com/large/2026/12/29195710dd525d1.webp",
-      "published": "2026-12-29T14:59:26+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Fresh plea in FCC seeks to declare Punjab Local Govt Act unconstitutional over devolution",
-      "link": "https://www.dawn.com/news/2054575/fresh-plea-in-fcc-seeks-to-declare-punjab-local-govt-act-unconstitutional-over-devolution",
-      "summary": "ISLAMABAD: The Punjab Local Government Act 2025 was again challenged before the Federal Constitutional Court (FCC) on Tuesday, with a plea to declare it inconsistent with the constitutional scheme of democratic governance, political participation, equality and meaningful devolution of political, administrative and financial authority to elected local represe",
-      "image_url": "https://i.dawn.com/large/2026/05/050823079e84dc1.webp",
-      "published": "2026-12-29T14:50:45+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Eight shy of 1,000 goals, Ronaldo is feeling the pressure",
-      "link": "https://arynews.tv/eight-shy-of-1000-goals-ronaldo-is-feeling-the-pressure",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/11/1-20.jpg",
-      "published": "2026-12-29T14:32:23+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Punjab orders recall of two medicines",
-      "link": "https://arynews.tv/punjab-orders-recall-of-two-medicines",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/05/DO-NOT-buy-these-medicines.jpg.jpeg",
-      "published": "2026-12-29T14:24:53+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "تیز رفتار سلائیڈ پر شہری خطرناک حادثے سے بال بال بچ گیا",
-      "link": "https://www.express.pk/story/2851731/terrifying-moment-thrillseeker-2851731",
-      "summary": "برازیل کی مشہور سلائیڈ کا شمار دنیا کی بلند ترین سلائیڈز میں ہوتا ہے",
-      "image_url": "",
-      "published": "2026-12-29T14:24:04+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Kendra Scott, Zac Brown split just seven months after wedding",
-      "link": "https://arynews.tv/kendra-scott-zac-brown-split-just-seven-months-after-wedding",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-29-1.jpg",
-      "published": "2026-12-29T14:17:21+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "پاکستان اور ایشیائی ترقیاتی بینک کے درمیان 165 ملین ڈالر کے دو قرض معاہدوں پر دستخط",
-      "link": "https://jang.com.pk/news/1646124",
-      "summary": "کولاج فوٹو: فائلپاکستان اور ایشیائی ترقیاتی بینک کے درمیان 165 ملین ڈالر کے دو قرض معاہدوں پر دستخط ہوگئے۔ وزارت اقتصادی امور کے...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646124_070925_updates.jpg\"/",
-      "published": "2026-12-29T14:12:37+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "خیبر پختونخوا، 70 فیصد دہشت گردی 12 نامزد اضلاع میں ہے، محمود جان",
-      "link": "https://jang.com.pk/news/1646126",
-      "summary": "مشیر اطلاعات ایریا ڈویلپمنٹ سیکریٹریٹ محمود جان نے کہا کہ 70 فیصد دہشت گردی 12 نامزد اضلاع میں ہے۔ انہوں نے کہا کہ آج کے اجلاس میں 8...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646126_073402_updates.jpg\"/",
-      "published": "2026-12-29T14:12:24+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "کراچی: صدر میں غلط پارکنگ پر موقع پر ہی چالان دیدیا جائے گا، ٹریفک پولیس",
-      "link": "https://jang.com.pk/news/1646128",
-      "summary": "فائل فوٹو۔کراچی کے علاقے صدر میں غلط پارکنگ پر موقع پر ہی چالان دے دیا جائے گا۔ ٹریفک پولیس حکام کے مطابق پائلٹ پروجیکٹ کے تحت ایک...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646128_073328_updates.jpg\"/",
-      "published": "2026-12-29T14:12:04+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "اسلام آباد میں ’جسم کے نازک حصے میں ہائی پریشر ہوا داخل کرنے سے‘ نوجوان کی ہلاکت: ’میرے بیٹے کے منھ سے خون نکل رہا تھا‘",
-      "link": "https://www.bbc.com/urdu/articles/cqe9983234x4o?at_medium=RSS&at_campaign=rss",
-      "summary": "مدعی کے مطابق ملزمان نے مبینہ طور پر احمد رضا کو پیچھے سے پکڑا اور اس کے مقعد میں ہائی پریشر ایئر کمپریسر کی نوزل داخل کر کے ہوا کا دباؤ کھول دیا، جس سے اس کے جسم کے اندرونی اعضا کو شدید نقصان پہنچا اور اس کی حالت غیر ہو گئی۔",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20c3/live/60545890-0389-11f2-857b-116d6e26972c.jpg",
-      "published": "2026-12-29T14:04:33+00:00",
-      "source": "BBC Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
-      "summary": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc0/live/8d1ce5a0-038d-11f2-961e-b970dd85c568.jpg",
-      "published": "2026-12-29T13:57:24+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "استور میں برفباری سے نظام زندگی مفلوج، حکومت ہنگامی اقدامات کرے، رانا فرمان علی",
-      "link": "https://www.express.pk/story/2851729/astore-snowfall-life-paralyzed-government-urged-to-take-emergency-measures-says-rana-farman-ali-2851729",
-      "summary": "صورتحال کو ہنگامی بحران سمجھتے ہوئے فوری اور مؤثر اقدامات کیے جائیں، رکن اسمبلی کی وفاقی و صوبائی حکومتوں سے اپیل",
-      "image_url": "",
-      "published": "2026-12-29T13:53:00+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "US strike on Havana in maps and images",
-      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d27d/live/b94dfc60-038b-11f2-961e-b970dd85c568.jpg",
-      "published": "2026-12-29T13:34:52+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "پاکستان کا جی سی سی کے ساتھ آزاد تجارتی معاہدہ، سعودی عرب کا خیر مقدم",
-      "link": "https://www.express.pk/story/2851728/this-is-an-important-step-forward-for-pakistan-2851728",
-      "summary": "معاہدے سے پاکستان کو خلیجی منڈیوں تک زیادہ رسائی ملے گی، سرمایہ کاری آئے گی، ترجمان سعودی سفارت خانہ",
-      "image_url": "",
-      "published": "2026-12-29T13:33:26+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "PM Shehbaz announces cut in electricity tariff nationwide from January",
-      "link": "https://arynews.tv/pm-shehbaz-announces-cut-in-electricity-tariff-nationwide-from-january",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-2-11.jpg",
-      "published": "2026-12-29T13:32:47+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "اردو بولنے والے پیپلزپارٹی سے محبت نہیں کرتے، ترجمان سندھ حکومت سعدیہ جاوید",
-      "link": "https://www.express.pk/story/2851727/urdu-speaking-do-not-like-ppp-sadia-javed-2851727",
-      "summary": "آپ کہہ سکتے ہیں اردو بولنے پر پیپلزپارٹی سے نفرت کرتے ہیں، والدہ مسلم لیگ میں تھیں، پاور کاسٹ میں گفتگو",
-      "image_url": "",
-      "published": "2026-12-29T13:27:18+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Saudi cabinet authorises signing of draft Pakistan-GCC free trade agreement",
-      "link": "https://tribune.com.pk/story/2648022/saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
-      "summary": "SIFC says this marks a significant step towards strengthening trade ties, advancing regional economic integration",
-      "image_url": "",
-      "published": "2026-12-29T13:25:06+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Punjab public schools record 1.35m increase in enrolment",
-      "link": "https://arynews.tv/punjab-public-schools-record-1-35m-increase-in-enrolment",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-27-2.jpg",
-      "published": "2026-12-29T13:13:08+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "حالات اس نہج پر پہنچ چکے کہ وزیراعظم بھی بانی سے ملاقات نہیں کروا سکتے: ناصر عباس",
-      "link": "https://jang.com.pk/news/1646123",
-      "summary": "فوٹو: فائلسینیٹ میں اپوزیشن لیڈر علامہ راجہ ناصر عباس نے کہا ہے کہ حالات اس نہج پر پہنچ چکے ہیں کہ وزیراعظم بھی بانی پی ٹی آئی سے...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646123_070610_updates.jpg\"/",
-      "published": "2026-12-29T13:12:49+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "بانی و اہلیہ کے 13 وکالت ناموں پر جیل سے دستخط کراکے دینے کا حکم",
-      "link": "https://jang.com.pk/news/1646121",
-      "summary": "عدالت عالیہ اسلام آباد نے بانی پی ٹی آئی اور اُن کی اہلیہ کے 13وکالت ناموں پر جیل سے دستخط کراکر دینے کا حکم دے دیا۔اسلام آباد...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646121_072322_updates.jpg\"/",
-      "published": "2026-12-29T13:12:40+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "اوکاڑہ: بیٹے کا بیوی کے ساتھ مل کر باپ پر تشدد، پانی پھینکتے رہے",
-      "link": "https://jang.com.pk/news/1646122",
-      "summary": "اوکاڑہ کے تھانہ بی ڈویژن کے علاقہ شیخ بستی میں ملزم نے بیوی کے ساتھ مل کر باپ پر تشدد کیا۔ پولیس ترجمان کے مطابق ڈی پی او کے نوٹس پر...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646122_070108_updates.jpg\"/",
-      "published": "2026-12-29T13:12:39+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "قومی ایشوز پر سخت لہجوں کے بجائے بیٹھ کر بات کی جائے: وزیر قانون",
-      "link": "https://jang.com.pk/news/1646116",
-      "summary": "وفاقی وزیر قانون سینیٹر اعظم نذیر تارڑ نے صدر آصف زرداری اور پی پی چیئرمین بلاول بھٹو کی تقاریر پر گفتگو کی ہے۔ایک بیان میں اعظم...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646116_064527_updates.jpg\"/",
-      "published": "2026-12-29T13:12:25+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "راولپنڈی: ادھار سودا سلف نہ دینے پر تشدد سے دکاندار جاں بحق، مقدمہ درج، ملزمان گرفتار",
-      "link": "https://jang.com.pk/news/1646115",
-      "summary": "راولپنڈی کے علاقے چک جلال دین میں ادھار سودا سلف نہ دینے پر تشدد سے دکاندار جاں بحق ہو گیا، واقعہ کا مقدمہ درج کرلیا گیا۔ ایف آئی آر...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2026-12-29/b_1646115_062950_updates.jpg\"/",
-      "published": "2026-12-29T13:12:19+00:00",
       "source": "Jang",
       "category": "اردو",
       "language": "ur"
