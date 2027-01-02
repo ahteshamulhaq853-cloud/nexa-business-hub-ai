@@ -1,25 +1,845 @@
 {
-  "updated": "2027-01-02T04:29:10.551934+00:00",
+  "updated": "2027-01-02T11:41:45.741389+00:00",
   "items": [
     {
-      "title": "US, Israel launch airstrikes against Iran in major escalation of conflict",
-      "link": "https://arynews.tv/us-israel-launch-airstrikes-against-iran-in-major-escalation-of-conflict",
+      "title": "امریکی و اسرائیلی حملوں میں سعید جلیلی اور علی باقری کنی ہلاک: خامنہ ای کے یہ قریبی ساتھی کون تھے؟",
+      "link": "https://www.bbc.com/urdu/articles/cm8xxg9y52xpo?at_medium=RSS&at_campaign=rss",
+      "summary": "جمعے اور سنیچر کی درمیانی شب امریکہ اور اسرائیل نے ایران پر ایک بار پھر بڑے پیمانے پر حملے کیے ہیں، جن میں ایران کے سپریم لیڈر کے سینیئر مشیر سعید جلیلی اور ملک کے سابق عبوری وزیر خارجہ اور اعلیٰ جوہری مذاکرات کار علی باقری کنی ہلاک ہو گئے ہیں۔",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e6d/live/e0cacae0-069f-11f2-83aa-1be806eb3ef7.jpg",
+      "published": "2027-01-02T11:40:45+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Pakistan condemns fresh escalation in Middle East following US-Israeli strikes, urges all to resume diplomacy",
+      "link": "https://www.dawn.com/news/2055511/pakistan-condemns-fresh-escalation-in-middle-east-following-us-israeli-strikes-urges-all-to-resume-diplomacy",
+      "summary": "Pakistan on Saturday condemned the fresh US-Israeli strikes on Iran, as well as Tehran’s retaliatory attacks targeting Gulf countries, and urged all sides to resume diplomacy. The Middle East war roared back to life as the United States and Israel launched a wave of strikes across Iran that targeted top leaders and drew retaliatory barrages aimed at Gulf sta",
+      "image_url": "https://i.dawn.com/large/2027/01/02162147be931a5.webp",
+      "published": "2027-01-02T11:35:15+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
+      "link": "https://arynews.tv/un-watchdog-iaea-says-iran-confirms-attacks-on-fordow-nuclear-facility",
       "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/Ashkelon-sky.jpg",
-      "published": "2027-01-02T04:28:46+00:00",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/International-Atomic-Energy-Agency-IAEA.jpg",
+      "published": "2027-01-02T11:23:25+00:00",
       "source": "ARY News",
       "category": "Pakistan",
       "language": "en"
     },
     {
-      "title": "Anne Hathaway expresses interest in working with Taylor Swift on a film",
-      "link": "https://arynews.tv/anne-hathaway-expresses-interest-in-working-with-taylor-swift-on-a-film",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
+      "published": "2027-01-02T11:21:44+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "K-drama stars Park Bo Young and Gong Myung confirm romance",
+      "link": "https://arynews.tv/k-drama-stars-park-bo-young-and-gong-myung-confirm-romance",
       "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/nne.jpg",
-      "published": "2027-01-02T04:17:52+00:00",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/park.jpg",
+      "published": "2027-01-02T11:20:10+00:00",
       "source": "ARY News",
       "category": "Pakistan",
       "language": "en"
+    },
+    {
+      "title": "Watch: Why have the US and Israel launched fresh strikes on Iran?",
+      "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png",
+      "published": "2027-01-02T11:15:04+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+      "published": "2027-01-02T11:13:58+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Dangerous drivers who kill could face lifetime driving ban",
+      "link": "https://www.bbc.co.uk/news/articles/c9144kmm5emyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Transport Secretary Heidi Alexander says while causing death by dangerous driving can carry a heavy prison sentence, it is \"simply not right or fair\" those convicted can drive again under existing laws.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6dc/live/bbf40d50-0684-11f2-83aa-1be806eb3ef7.jpg",
+      "published": "2027-01-02T11:11:36+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "گاماں خاتون: وہ نڈر عورت جس کی قرآن کی تلاوت نے بہاول پور کے نواب کا دل جیت لیا",
+      "link": "https://www.bbc.com/urdu/articles/cwe99v094dn8o?at_medium=RSS&at_campaign=rss",
+      "summary": "احمد غزالی کے مطابق ساہوکار، سود خور اور دولت مند افراد ان کے نام سے کانپتے تھے۔ ان کے بقول گاماں خاتون کی گرفتاری کی اصل وجہ چوری نہیں بلکہ امیروں کی تجوریاں کھلوا کر دولت غریبوں میں بانٹنا تھا۔ اس وجہ سے وہ اتنی مقبول ہو گئی تھیں کہ انتظامیہ کو ان سے خوف آنے لگا تھا اور یوں انھیں گرفتار کر لیا گیا۔",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3acf/live/0eab9f60-069c-11f2-b95c-3b742ce37f43.jpg",
+      "published": "2027-01-02T11:05:04+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Govt decides to keep power tariff unchanged for another year after Nepra okays 11-paisa hike",
+      "link": "https://www.dawn.com/news/2055520/govt-decides-to-keep-power-tariff-unchanged-for-another-year-after-nepra-okays-11-paisa-hike",
+      "summary": "ISLAMABAD: The federal government has decided to keep the existing electricity tariff unchanged at Rs33.38 per unit for another year after the power regulator determined an insignificant increase of 11 paisa per unit in the national uniform base tariff to meet revenue requirements of the power utilities. “The uniform applicable tariff would remain unchanged ",
+      "image_url": "https://i.dawn.com/large/2026/02/270813331fa2ba8.webp",
+      "published": "2027-01-02T10:58:55+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Middle East conflict could tip world closer to recession, economist warns",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
+      "published": "2027-01-02T10:51:56+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Arrests after 52 dogs stolen from research site",
+      "link": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po?at_medium=RSS&at_campaign=rss",
+      "summary": "Police detain seven people after dogs are taken from a company that breeds beagles for testing.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4db1/live/5a919540-0699-11f2-b95c-3b742ce37f43.png",
+      "published": "2027-01-02T10:39:16+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "PIA temporarily suspends flight operations to UAE, Dammam and Riyadh amid renewed hostilities in Middle East",
+      "link": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
+      "summary": "Pakistan International Airlines (PIA) said on Saturday that it had decided to temporarily suspend all flight operations to the United Arab Emirates (UAE) and Saudi Arabia’s Dammam and Riyadh. In a statement, a spokesperson for the airline said that the decision was taken due to “airspace restrictions in the Middle East”, adding that the suspension would rema",
+      "image_url": "https://i.dawn.com/large/2025/01/1014323837fc869.jpg",
+      "published": "2027-01-02T10:36:08+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "شیخ حسینہ کی حوالگی، انڈیا پیچیدہ سفارتی صورتِ حال سے کیسے نکلے؟",
+      "link": "https://www.bbc.com/urdu/watch/cmqjj74z9w0wo?at_medium=RSS&at_campaign=rss",
+      "summary": "شیخ حسینہ کی وطن واپسی: اب بنگلہ دیش، انڈیا اور خود شیخ حسینہ کے پاس کیا آپشنز رہ گئے ہیں؟",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d39c/live/6ce26710-0694-11f2-83aa-1be806eb3ef7.jpg",
+      "published": "2027-01-02T10:05:37+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Six dead in Bangladesh clashes in ex-PM Hasina’s home district",
+      "link": "https://arynews.tv/six-dead-bangladesh-clashes-ex-pm-hasinas-home-district",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Shaikh-Hassina-Wajid.jpg",
+      "published": "2027-01-02T09:48:51+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Missile interception debris kills one in Dubai: authorities",
+      "link": "https://arynews.tv/missile-interception-debris-kills-one-dubai-authorities",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2025/09/Dubai-Digital-Nomad-Visa-2025.jpg.jpeg",
+      "published": "2027-01-02T09:37:08+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Greg Chappell calls for Sooryavanshi to make Test debut against Australia",
+      "link": "https://arynews.tv/greg-chappell-calls-for-sooryavanshi-to-make-test-debut-against-australia",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/11/1-123.jpg",
+      "published": "2027-01-02T09:33:08+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "30 terrorists killed in multiple engagements in KP: ISPR",
+      "link": "https://arynews.tv/30-terrorists-killed-in-multiple-engagements-in-kp-ispr",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/ispr.jpg",
+      "published": "2027-01-02T09:29:21+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Indian artist expresses love for ‘Dar-e-Nijaat’s Abubakar with amazing portrait",
+      "link": "https://arynews.tv/indian-artist-expresses-love-for-dar-e-nijaats-abubakar-with-amazing-portrait",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/ABUBAKAR.jpg",
+      "published": "2027-01-02T09:27:43+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "President Zardari approves 8 ordinances for reforms in KP, including strengthening law and order",
+      "link": "https://www.dawn.com/news/2055503/president-zardari-approves-8-ordinances-for-reforms-in-kp-including-strengthening-law-and-order",
+      "summary": "President Asif Ali Zardari on Saturday approved eight ordinances to reform various sectors of Khyber Pakhtunkhwa, including those aimed at improving on law and order in the province. The province has been under governor’s rule and emergency since Oct 11, with Governor Faisal Karim Kundi vowing reforms to strengthen security and anti-terrorism measures and im",
+      "image_url": "https://i.dawn.com/large/2025/08/3113080905f56f6.webp",
+      "published": "2027-01-02T09:23:40+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "30 terrorists killed in operations in Khyber Pakhtunkhwa: ISPR",
+      "link": "https://www.dawn.com/news/2055489/30-terrorists-killed-in-operations-in-khyber-pakhtunkhwa-ispr",
+      "summary": "The military’s media affairs wing said on Saturday that 30 terrorists belonging to India-sponsored proxy Fitna al Khawarij were killed in operations in Khyber Pakhtunkhwa. Fitna al Khawarij is a term the state uses for terrorists belonging to the banned Tehreek-i-Taliban Pakistan. In a statement, Inter-Services Public Relations (ISPR) said: “In continuation ",
+      "image_url": "https://i.dawn.com/large/2025/02/231939007504655.jpg",
+      "published": "2027-01-02T09:21:04+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "IRGC bars oil tankers from docking in Persian Gulf and Sea of Oman after strikes",
+      "link": "https://arynews.tv/irgc-bars-oil-tankers-from-docking-in-persian-gulf-and-sea-of-oman-after-strikes",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/09/Strait-of-Hormuz-1.jpg",
+      "published": "2027-01-02T09:20:32+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "US embassies in Riyadh and Baghdad hit by drones",
+      "link": "https://arynews.tv/us-embassies-in-riyadh-and-baghdad-hit-by-drones",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/US-embassy-in-the-Saudi-Arabian.jpg",
+      "published": "2027-01-02T09:07:53+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Nameer Khan shares his reaction to Zaryab slapping Zamil in ‘Dar-e-Nijaat’ finale",
+      "link": "https://arynews.tv/nameer-khan-shares-his-reaction-to-zaryab-slapping-zamil-in-dar-e-nijaat-finale",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/zamil.jpg",
+      "published": "2027-01-02T09:04:31+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "پی ایم اینڈ ڈی سی کا طلبہ و فیکلٹی کی ذہنی صحت کی اسکریننگ و کونسلنگ سروسز فعال بنانے کا حکم",
+      "link": "https://jang.com.pk/news/1647074",
+      "summary": "— فائل فوٹوپاکستان میڈیکل اینڈ ڈینٹل کونسل نے نئے تعلیمی سیشن کے آغاز سے قبل ملک بھر کے تمام میڈیکل و ڈینٹل کالجز میں طلبہ اور...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1647074_031904_updates.jpg\"/",
+      "published": "2027-01-02T09:01:43+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "اپوزیشن پارلیمنٹ میں بات کرے، وہیں راستے نکلیں گے: طارق فضل چوہدری",
+      "link": "https://jang.com.pk/news/1647063",
+      "summary": "طارق فضل چوہدری—فائل فوٹووفاقی وزیرِ پارلیمانی امور طارق فضل چوہدری نے کہا ہے کہ اپوزیشن پارلیمنٹ میں آ کر بات کرے، وہیں سے سارے...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1647063_021019_updates.jpg\"/",
+      "published": "2027-01-02T09:01:19+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "10 killed in strikes targeting Iraqi forces amid US-Israel attacks on Iran",
+      "link": "https://arynews.tv/10-killed-in-strikes-targeting-iraqi-forces-amid-us-israel-attacks-on-iran",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/iraq.jpg",
+      "published": "2027-01-02T08:56:59+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Chilas: Landslides block Karakoram Highway at Tatta Pani",
+      "link": "https://arynews.tv/chilas-landslides-block-karakoram-highway-tatta-pani",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/07/Landsliding.jpg",
+      "published": "2027-01-02T08:53:57+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Iran fires ballistic missiles at Israel, two wounded in Jerusalem",
+      "link": "https://arynews.tv/iran-fires-ballistic-missiles-at-israel",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/israel-iran-attack.jpg",
+      "published": "2027-01-02T08:49:20+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "امریکہ کے ایران پر تازہ حملوں میں ’مدر آف آل بومبز‘ کا استعمال",
+      "link": "https://www.bbc.com/urdu/watch/cxvggnvj9z2po?at_medium=RSS&at_campaign=rss",
+      "summary": "امریکہ کی ایران پر حملے میں ’مدر آف آل بومبز‘ گرانے کی تصدیق، پاسدارانِ انقلاب کا خطے میں امریکی اڈوں کو نشانہ بنانے کا دعویٰ",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6dfd/live/b0198c90-0688-11f2-a8b9-5b0bac4d155f.jpg",
+      "published": "2027-01-02T08:46:34+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "6 dead in Bangladesh clashes in ex-PM Sheikh Hasina's home district",
+      "link": "https://www.dawn.com/news/2055501/6-dead-in-bangladesh-clashes-in-ex-pm-sheikh-hasinas-home-district",
+      "summary": "Bangladesh’s interior minister defended the use of force against supporters of ousted prime minister Sheikh Hasina on Saturday, saying security personnel had come under attack, as clashes left six dead and dozens wounded. Authorities vowed to continue security operations following Friday’s violence in Gopalganj , Hasina’s home district, after tensions over t",
+      "image_url": "https://i.dawn.com/large/2027/01/0213440643f61b0.webp",
+      "published": "2027-01-02T08:44:34+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Pakistan ready to 'thwart any misadventure' threatening the country, says naval chief",
+      "link": "https://www.dawn.com/news/2055496/pakistan-ready-to-thwart-any-misadventure-threatening-the-country-says-naval-chief",
+      "summary": "Chief of Naval Staff Admiral Naveed Ashraf said on Saturday that Pakistan was ready to “thwart any misadventure” that threatened the country. The naval chief made the remarks at a commissioning parade for the 126th Midshipmen and 34th Short Service Commission Course at the Pakistan Naval Academy in Karachi. Addressing the ceremony, Admiral Ashraf said that t",
+      "image_url": "https://i.dawn.com/large/2026/11/19135133ccac4fd.webp",
+      "published": "2027-01-02T08:35:15+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull",
+      "link": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+      "summary": "The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing retaliatory barrages from Tehran and reigniting the nearly year-old Middle East war that had hit a stalemate. Iran reported the attack killed its former chief nuclear negotiator and targeted its Fordo atomic site, while US allies in the Gulf and Israel said th",
+      "image_url": "https://i.dawn.com/large/2027/01/02092109860cf0a.webp",
+      "published": "2027-01-02T08:30:12+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "ٹرمپ نے ایران کے خلاف جنگ دوبارہ بھڑکا دی، کانگریس سے محاذ آرائی کے لیے بھی تیار",
+      "link": "https://www.bbc.com/urdu/articles/cm1ddekz1124o?at_medium=RSS&at_campaign=rss",
+      "summary": "انتھونی زرچر لکھتے ہیں کہ صدر ٹرمپ نے کانگریس کا کنٹرول ڈیموکریٹس کے ہاتھ میں جانے سے چند روز قبل کیوبا اور ایران میں بڑی فوجی کارروائیاں شروع کی ہیں۔",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+      "published": "2027-01-02T08:29:33+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Saba Qamar makes Ken Doll’s birthday with warm hug and sweet wish",
+      "link": "https://arynews.tv/saba-qamar-makes-ken-dolls-birthday-with-warm-hug-and-sweet-wish",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/saba.jpg",
+      "published": "2027-01-02T08:19:56+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Iran requests emergency UN Security Council session over US-Israeli strikes",
+      "link": "https://arynews.tv/iran-requests-emergency-un-security-council-session-over-us-israeli-strikes",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/Iranian-Ambassador-and-Charge-dAffaires-to-the-UN-Gholamhossein-Darzi.jpg",
+      "published": "2027-01-02T08:16:40+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "امریکا کا ایران پر صدر ٹرمپ اور امریکی حکام کے قتل کی سازشوں کا الزام",
+      "link": "https://jang.com.pk/news/1647059",
+      "summary": "امریکی وائٹ ہاؤس نے انٹیلی جنس رپورٹ میں ایران پر امریکی صدر ٹرمپ اور حکام کے قتل کی سازشوں کا الزام عائد کر دیا۔وائٹ ہاؤس کا...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1647059_014001_updates.jpg\"/",
+      "published": "2027-01-02T08:01:25+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Sabalenka aims for ‘more control’ after employing Federer’s old coach",
+      "link": "https://arynews.tv/sabalenka-aims-for-more-control-after-employing-federers-old-coach",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/11/1-26.jpg",
+      "published": "2027-01-02T07:36:31+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Pakistan ready to host US-Iran talks again, says Naval Chief Admiral Naveed Ashraf",
+      "link": "https://arynews.tv/pakistan-ready-to-host-us-iran-talks-again-says-navy-chief-admiral-naveed-ashraf",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/Chief-of-the-Naval-Staff-CNS-Admiral-Naveed-Ashraf.jpg",
+      "published": "2027-01-02T07:26:07+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Five-year-old boy dies in parents' arms after developing sepsis",
+      "link": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss",
+      "summary": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3050/live/960754c0-02ac-11f2-842d-97e6dbca8917.jpg",
+      "published": "2027-01-02T07:14:38+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "With strikes on Cuba and Iran, Trump looks past risks to his legacy",
+      "link": "https://www.dawn.com/news/2055477/with-strikes-on-cuba-and-iran-trump-looks-past-risks-to-his-legacy",
+      "summary": "With military strikes this week on Iran and Cuba , US President Donald Trump has sent a clear signal to Congress and American voters: in foreign policy, he has no intention of being a lame duck. The gamble carries steep risks, including a wider Middle East war, a fresh disruption to global energy supplies, further depletion of US munitions and a clash with a",
+      "image_url": "https://i.dawn.com/large/2026/12/30104036a77d60b.webp",
+      "published": "2027-01-02T07:07:42+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "صدرِ مملکت کی خیبرپختونخوا سے متعلق 8 آرڈیننسز کی منظوری",
+      "link": "https://jang.com.pk/news/1647052",
+      "summary": "صدرِ مملکت آصف علی زرداری نے خیبر پختون خوا سے متعلق 8 آرڈیننسز کی منظوری دے دی۔ایوانِ صدر کی جانب سے جاری کی گئی تفصیلات کے...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1647052_121418_updates.jpg\"/",
+      "published": "2027-01-02T07:01:59+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "کراچی: سیکیورٹی خدشات، بوٹ بیسن تا ایم ٹی خان روڈ ٹریفک کیلئے بند",
+      "link": "https://jang.com.pk/news/1647056",
+      "summary": "—فائل فوٹوکراچی میں بوٹ بیسن سے ایم ٹی خان روڈ آنے والا روڈ ٹریفک کے لیے بند کر دیا گیا۔پولیس حکام کے مطابق مولوی تمیزالدین روڈ کو...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1647056_023146_updates.jpg\"/",
+      "published": "2027-01-02T07:01:47+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "خیبرپختونخوا: سیکیورٹی فورسز کے آپریشنز، 30 خوارج ہلاک",
+      "link": "https://jang.com.pk/news/1647055",
+      "summary": "— تصویر بشکریہ آئی ایس پی آرسیکیورٹی فورسز نے خیبر پختون خوا میں انٹیلی جنس بیسڈ آپریشنز کر کے بھارتی سرپرستی یافتہ فتنہ الخوارج کے...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1647055_124324_updates.jpg\"/",
+      "published": "2027-01-02T07:01:44+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Raducanu helps GB win on her return from injury",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c41/live/a444c110-06a0-11f2-857b-116d6e26972c.jpg",
+      "published": "2027-01-02T06:59:27+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "Cyberattacks: Expert advises citizens to keep cash amid banking disruptions",
+      "link": "https://arynews.tv/cyberattacks-expert-advises-citizens-to-keep-cash-amid-banking-disruptions",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/bank-attack.jpg",
+      "published": "2027-01-02T06:55:11+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Samsung Android laptops appear in Tips app ahead of expected 2027 launch",
+      "link": "https://arynews.tv/samsung-android-laptops-appear-in-tips-app-ahead-of-expected-2027-launch",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/07/Samsung.jpg",
+      "published": "2027-01-02T06:49:57+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Boreen: A cog in the rise of daily quizzing",
+      "link": "https://www.bbc.co.uk/news/articles/c674483yey3go?at_medium=RSS&at_campaign=rss",
+      "summary": "Game creator Oisín McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b28e/live/06dff020-06a0-11f2-83aa-1be806eb3ef7.jpg",
+      "published": "2027-01-02T06:47:21+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "China mulls AI rules to stop ‘escape’, other ‘extreme risks’",
+      "link": "https://arynews.tv/china-mulls-ai-rules-stop-escape-extreme-risks",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/AI-hacking.jpg",
+      "published": "2027-01-02T06:45:52+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Travis Head calls Multan Sultans’ offer ‘hugely exciting’ but prioritises family, Test cricket",
+      "link": "https://www.dawn.com/news/2055475/travis-head-calls-multan-sultans-offer-hugely-exciting-but-prioritises-family-test-cricket",
+      "summary": "Australian opener Travis Head has described a reported three-year, Aud$23.2 million offer from Pakistan Super League (PSL) franchise Multan Sultans as a “hugely exciting opportunity”, but insists his immediate priorities remain Test cricket and family commitments. Head, speaking to reporters at the Sydney Cricket Ground ahead of the fourth Test against New Z",
+      "image_url": "https://i.dawn.com/large/2027/01/02114445ab31e7f.webp",
+      "published": "2027-01-02T06:45:25+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Ghalibaf warns Iran’s response will go beyond regional US and Israeli bases",
+      "link": "https://arynews.tv/ghalibaf-warns-irans-response-will-go-beyond-regional-us-and-israeli-bases",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/07/Iran-Ghalibaf-Ayatollah-Ali-Khamenei.jpg",
+      "published": "2027-01-02T06:41:45+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Trump tells NYT new US attacks may have hit Iran’s supreme leader",
+      "link": "https://arynews.tv/trump-nyt-new-us-attacks-may-have-hit-irans-supreme-leader",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/03/Mojtaba-Khamenei-is-Irans-New-Supreme-Leader.jpg.jpeg",
+      "published": "2027-01-02T06:36:11+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "دبئی، ریاض اور قطر میں ایرانی میزائل اور ڈرون حملوں کی اطلاعات",
+      "link": "https://www.express.pk/story/2852300/iran-strikes-reported-in-dubai-riyadh-and-qatar-2852300",
+      "summary": "امارات کے حکام کے مطابق فضائی دفاعی نظام نے ایرانی میزائل خطرے کا مقابلہ کیا",
+      "image_url": "",
+      "published": "2027-01-02T06:27:22+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "‘Dar-e-Nijaat: The Movie’ opens to sold-out shows across Pakistan",
+      "link": "https://arynews.tv/dar-e-nijaat-the-movie-opens-to-sold-out-shows-across-pakistan",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/darenijaat.jpg",
+      "published": "2027-01-02T06:18:44+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "پاکستان کی ایران پر حملوں اور ایران کی جانب سے برادر خلیجی ممالک کو نشانہ بنانے کی شدید مذمت",
+      "link": "https://www.express.pk/story/2852299/pakistan-foreign-office-statement-on-current-middle-east-esclation-2852299",
+      "summary": "ترجان دفتر خارجہ کا مشرق وسطیٰ میں دوبارہ شروع ہونے والی کشیدگی پر گہری تشویش کا اظہار",
+      "image_url": "",
+      "published": "2027-01-02T06:14:24+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "New Auto Policy: Prices of EVs, hybrid vehicles likely to increase",
+      "link": "https://arynews.tv/new-auto-policy-prices-of-evs-hybrid-vehicles-likely-to-increase",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/01/Pakistan-amends-used-vehicles-import-policy.jpg.jpeg",
+      "published": "2027-01-02T06:13:50+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "لیور پول چھوڑنے کے بعد محمد صلاح کی مارکیٹ ویلیو میں ریکارڈ کمی",
+      "link": "https://www.express.pk/story/2852298/mohamed-salah-loses-144-million-in-valuation-after-leaving-liverpool-2852298",
+      "summary": "لیورپول کے ساتھ نو سالہ کامیاب سفر ختم کرنے کے بعد مصری اسٹار نے ترکی کے کلب ٹرابزون اسپور سے دو سالہ معاہدہ کیا ہے",
+      "image_url": "",
+      "published": "2027-01-02T06:12:47+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "پی آئی اے کی جانب سے متحدہ عرب امارات، دمام اور ریاض کے لیے پروازیں عارضی طور پر معطل",
+      "link": "https://www.express.pk/story/2852295/pia-temporarily-suspends-flights-to-uae-dammam-and-riyadh-2852295",
+      "summary": "ایئرپورٹ روانہ ہونے سے قبل پی آئی اے کال سینٹر 786-786-111 پر رابطہ کر کے اپنی پرواز کی تازہ ترین صورتحال معلوم کر لیں",
+      "image_url": "",
+      "published": "2027-01-02T06:10:52+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "ٹانک: گھر پر نامعلوم افراد کی فائرنگ، 4 افراد جاں بحق",
+      "link": "https://jang.com.pk/news/1647049",
+      "summary": "—فائل فوٹوخیبر پختون خوا کے ضلع ٹانک میں گھر پر نامعلوم افراد کی فائرنگ سے 4 افراد جاں بحق ہو گئے۔ڈسٹرکٹ پولیس آفیسر ٹانک عبد الصمد...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1647049_012405_updates.jpg\"/",
+      "published": "2027-01-02T06:01:44+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
+      "published": "2027-01-02T06:01:22+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "وی آئی پی پروٹوکول کے باعث شہریوں کی اموات کیخلاف سندھ ہائیکورٹ میں آئینی درخواست دائر",
+      "link": "https://www.express.pk/story/2852294/petition-filed-against-vip-protocol-in-sindh-highcourt-2852294",
+      "summary": "درخواست میں گزشتہ 16 برس کے دوران ملک بھر میں پیش آنے والے پروٹوکول سے متعلق 12 واقعات کی تفصیلات عدالت کے سامنے پیش",
+      "image_url": "",
+      "published": "2027-01-02T06:00:38+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "امریکی فوج کی ایران کے جزیرے پر ’مدر آف آل بومبز‘ استعمال کرنے کی تصدیق: یہ غیر جوہری بم آخر کتنا تباہ کن ہے؟",
+      "link": "https://www.bbc.com/urdu/articles/ckreyvgwxx0wo?at_medium=RSS&at_campaign=rss",
+      "summary": "امریکہ اور اسرائیل نے سنیچر دو جنوری کی علی الصبح ایران پر فضائی حملے اور ڈرونز کے ذریعے نئی کارروائی کا آغاز کر دیا۔ امریکی فوج نے تصدیق کی ہے کہ اس نے ایران کے ایک جزیرے پر حملے میں ’مدر آف آل بومبز‘ کے نام سے مشہور انتہائی طاقتور غیر جوہری بم استعمال کیا ہے۔",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3e36/live/695be8f0-cbbb-11f1-81ef-39e22b578b80.jpg",
+      "published": "2027-01-02T05:50:48+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Dur-e-Fishan Saleem reveals she came up with Abubakr’s balcony dialogue in ‘Dar-e-Nijaat’ finale",
+      "link": "https://arynews.tv/dur-e-fishan-saleem-says-came-up-with-abubakrs-balcony-dialogue-in-dar-e-nijaat-finale",
+      "summary": "",
+      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/zaryab-1.jpg",
+      "published": "2027-01-02T05:49:04+00:00",
+      "source": "ARY News",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "سری لنکا کا نیوزی لینڈ کیخلاف ٹی ٹوئنٹی سیریز کیلیے اسکواڈ کا اعلان، نئے کپتان کا تقرر",
+      "link": "https://www.express.pk/story/2852291/pathirana-named-in-sri-lankas-t20i-squad-for-the-first-time-since-february-2026-2852291",
+      "summary": "سری لنکن سلیکٹرز کا مقصد نئے کھلاڑیوں کو آزمانے اور مختصر فارمیٹ میں متبادل کھلاڑیوں کی مضبوط ٹیم تیار کرنا ہے",
+      "image_url": "",
+      "published": "2027-01-02T05:34:16+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "پاکستان کسٹمز نے مالی سال 2026-27 کی پہلی ششماہی میں 2548 ارب روپے ٹیکس جمع کرلیا",
+      "link": "https://www.express.pk/story/2852290/customs-tax-collection-2026-2027-2852290",
+      "summary": "گزشتہ مالی سال کی اسی مدت کی محصولات کی وصولی میں 9.9 فیصد اضافہ ریکارڈ کیا گیا، ذرائع کسٹمز",
+      "image_url": "",
+      "published": "2027-01-02T05:33:29+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+      "link": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The opener of the latest series has attracted positive reviews from critics.",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df0e/live/74773660-0665-11f2-857b-116d6e26972c.jpg",
+      "published": "2027-01-02T05:27:29+00:00",
+      "source": "BBC News",
+      "category": "World",
+      "language": "en"
+    },
+    {
+      "title": "قطر ایئرویز نے مشرقِ وسطیٰ کے 6 مقامات کے لیے پروازیں منسوخ کردیں",
+      "link": "https://www.express.pk/story/2852288/qatar-airways-cancels-flights-to-six-middle-eastern-destinations-amid-regional-tensions-2852288",
+      "summary": "متاثرہ مسافر 14 دن کے اندر بکنگ تبدیل یا غیر استعمال شدہ ٹکٹ کی رقم واپس لینے کی درخواست کرسکتے ہیں",
+      "image_url": "",
+      "published": "2027-01-02T05:21:01+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "پیپلز پارٹی کے وفد کی اے این پی سندھ کے صدر شاہی سید سے اہم ملاقات",
+      "link": "https://www.express.pk/story/2852287/ppp-anp-meeting-on-local-bodies-system-2852287",
+      "summary": "ملاقات میں لوکل گورنمنٹ نظام کو مستحکم کرنے کے حوالے سے تبادلہ خیال کیا گیا",
+      "image_url": "",
+      "published": "2027-01-02T05:20:24+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "ویرات کوہلی سے ملنے کی کوشش میں خاتون شائق نے پولیس اہلکار کو کاٹ لیا",
+      "link": "https://www.express.pk/story/2852286/fan-allegedly-bites-police-officer-for-not-letting-her-near-virat-kohli-2852286",
+      "summary": "اس واقعے نے کھلاڑیوں کی نجی زندگی اور سیکیورٹی سے متعلق خدشات کو دوبارہ اجاگر کردیا ہے",
+      "image_url": "",
+      "published": "2027-01-02T05:19:23+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "ایمریٹس نے دبئی سے روانہ ہونے والی تمام پروازوں کے لیے چیک اِن عارضی طور پر معطل کردیا",
+      "link": "https://www.express.pk/story/2852285/emirates-suspends-check-in-for-all-departing-flights-from-dubai-2852285",
+      "summary": "حالات بہتر ہونے پر پروازوں کی روانگی بتدریج بحال کی جائے گی",
+      "image_url": "",
+      "published": "2027-01-02T05:11:39+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "دسمبر 2026 میں سیمنٹ کی مجموعی فروخت میں 2.68 فیصد اضافہ، برآمدات 16.86 فیصد بڑھ گئیں",
+      "link": "https://www.express.pk/story/2852284/cement-sale-rise-in-december-2026-2852284",
+      "summary": "رواں مالی سال کی پہلی ششماہی میں مقامی فروخت 5.65 فیصد بڑھی، برآمدات میں 4.86 فیصد کمی ریکارڈ",
+      "image_url": "",
+      "published": "2027-01-02T05:09:20+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Rat attack not ruled out as probe into newborn’s death in Khairpur continues",
+      "link": "https://www.dawn.com/news/2055269/rat-attack-not-ruled-out-as-probe-into-newborns-death-in-khairpur-continues",
+      "summary": "SUKKUR: The Khairpur District Health Officer (DHO), quoting initial findings of an inquiry into the Dec 29, 2026 death of a newborn in the Lady Willingdon Hospital, verified the claim that there were marks of a large bleeding wound and stitches on the body’s left shoulder and arm, but did not endorse or reject the allegation that the injury was caused in a r",
+      "image_url": "https://i.dawn.com/large/2019/01/5c2b300a84b9b.jpg",
+      "published": "2027-01-02T05:04:58+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "ریاض میں امریکی سفارت خانے پر ڈرون حملے، عمارت میں آگ لگنے کی اطلاع",
+      "link": "https://www.express.pk/story/2852283/us-embassy-in-riyadh-hit-by-three-drone-strikes-diplomats-say-2852283",
+      "summary": "واقعے کے عینی شاہدین کے مطابق امریکی سفارت خانے کی عمارت کے اوپر دھوئیں کے بادل بھی دیکھے گئے",
+      "image_url": "",
+      "published": "2027-01-02T05:04:20+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Pakistan ready to host US, Iran talks again, says Naval Chief",
+      "link": "https://tribune.com.pk/story/2648563/pakistan-ready-to-host-us-iran-talks-again-says-naval-chief",
+      "summary": "Says Pakistan's restraint should not be mistaken for weakness, warns threats will be met with resolve",
+      "image_url": "",
+      "published": "2027-01-02T05:03:13+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Who needs an educated Pakistan?",
+      "link": "https://www.dawn.com/news/2055378/who-needs-an-educated-pakistan",
+      "summary": "IN Pakistan, 25.4 million children between the ages of five and 16 were out of school when we last counted our population. In Balochistan, a child of school-going age was more likely to have never att­ended school than to be attending one. Sindh, with less than half the school-age population of Punjab, had more children who had never been to school. And Punj",
+      "image_url": "https://i.dawn.com/large/2026/06/200857433329cfe.webp",
+      "published": "2027-01-02T05:02:26+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "قصور: بیوی کو قتل کر کے ڈکیتی کا ڈرامہ رچانے والا شوہر گرفتار",
+      "link": "https://jang.com.pk/news/1647039",
+      "summary": "—فائل فوٹوقصور میں بیوی کو قتل کر کے ڈکیتی کا ڈھونگ رچانے والے شوہر کو پولیس نے گرفتار کر لیا۔پولیس کے مطابق وقوعہ قصور کے نواحی...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1647039_104853_updates.jpg\"/",
+      "published": "2027-01-02T05:01:43+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Paradox of writ",
+      "link": "https://www.dawn.com/news/2055379/paradox-of-writ",
+      "summary": "THE parliamentary affairs minister recently said the writ of the state was more important than the political interest or continued rule of any party. He said this in connection with KP, which is under federal rule , with some of its districts being run under a unique dispensation. The latter draws its powers under the emergency provisions of the Constitution",
+      "image_url": "https://i.dawn.com/large/2025/03/67c91173f15c3.png",
+      "published": "2027-01-02T05:00:01+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "Rampant terrorism",
+      "link": "https://www.dawn.com/news/2055374/rampant-terrorism",
+      "summary": "THE new year has opened on a tragic note. On Thursday, the military announced the martyrdom of 23 soldiers — 18 in Noshki and the rest in South Waziristan. Both Balochistan and KP adjoin Afghanistan, and have borne the brunt of attacks carried out by terrorist groups, especially the BLA and TTP, which have found sanctuary across the border under the Taliban.",
+      "image_url": "",
+      "published": "2027-01-02T04:46:04+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "اگر بینک کسی سائبر اٹیک میں ہیک ہو جائے تو آپ کے ممکنہ مالی نقصان کا ذمہ دار کون ہو گا؟",
+      "link": "https://www.bbc.com/urdu/articles/crz663p2162yo?at_medium=RSS&at_campaign=rss",
+      "summary": "رواں ہفتے پاکستان بھر میں ڈیجیٹل بینکنگ ایپس کے ذریعے ٹرانزیکشنز میں ناکامی یا تعطل کے بعد صارفین کو یہ فکر لاحق ہو گئی ہے کہ اگر ان کا متعلقہ بینک کسی سائبر اٹیک سے ہیک ہو گیا تو ان کو ہونے والے مبینہ مالی نقصان کا ذمہ دار کون ہو گا؟",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/501d/live/76a909f0-05f6-11f2-857b-116d6e26972c.jpg",
+      "published": "2027-01-02T04:43:58+00:00",
+      "source": "BBC Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "پاکستانی نژاد 12 سالہ کرکٹر نے 24 گھنٹوں سے بھی کم وقت میں مسلسل تین سنچریز بنادیں",
+      "link": "https://www.express.pk/story/2852282/uae-based-pakistani-youngster-smashes-three-centuries-in-24-hours-2852282",
+      "summary": "الیان 2013 میں پانچ ماہ کی عمر میں اہل خانہ کے ہمراہ یو اے ای منتقل ہوئے تھے",
+      "image_url": "",
+      "published": "2027-01-02T04:42:57+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Power shutdown at Hub station to affect Karachi's water supply tomorrow",
+      "link": "https://www.dawn.com/news/2055271/power-shutdown-at-hub-station-to-affect-karachis-water-supply-tomorrow",
+      "summary": "KARACHI: Water supply to Orangi and Metroville will be partially affected on Sunday (tomorrow) due to a 10-hour power suspension at the Hub Pumping Station for K-Electric’s annual maintenance work. A spokesperson for the Karachi Water and Sewerage Corporation (KWSC) said electricity supply to the pumping station would remain suspended from 10am to 8pm, resul",
+      "image_url": "https://i.dawn.com/large/2026/05/300234041432348.webp",
+      "published": "2027-01-02T04:34:00+00:00",
+      "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "چین کی امریکا اور اسرائیل کے ایران پر حملوں کی مذمت، فوجی کارروائیاں فوری روکنے کا مطالبہ",
+      "link": "https://www.express.pk/story/2852281/china-condemns-us-israeli-strikes-on-iran-calls-for-immediate-halt-2852281",
+      "summary": "چینی وزارت خارجہ نے تمام متعلقہ فریقوں پر زور دیا ہے کہ وہ فوری طور پر فوجی کارروائیاں روکیں",
+      "image_url": "",
+      "published": "2027-01-02T04:32:24+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Israel says Iran assault will take time",
+      "link": "https://tribune.com.pk/story/2648558/israel-says-iran-assault-will-take-time",
+      "summary": "'Our goal is to remove a grave threat and open the door to positive strategic change', Israeli PM says",
+      "image_url": "",
+      "published": "2027-01-02T04:22:53+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "پنجاب: سال 2026 کے دوران آلودگی پھیلانے والے اینٹوں کے 1607 بھٹے مسمار",
+      "link": "https://www.express.pk/story/2852280/1607-bricks-manufacturing-points-sealed-in-punjab-2852280",
+      "summary": "ماحولیاتی قوانین کی خلاف ورزی پر بھاری جرمانے عائد، متعدد مقامات سیل اور مقدمات درج",
+      "image_url": "",
+      "published": "2027-01-02T04:15:34+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "Hamza Shehbaz's courtesy call on Chaudhry Shujaat spurs speculations",
@@ -32,22 +852,32 @@
       "language": "en"
     },
     {
-      "title": "Situationer: Why cybersecurity is critical for you",
-      "link": "https://www.dawn.com/news/2055355/situationer-why-cybersecurity-is-critical-for-you",
-      "summary": "NEARLY everyone with a smartphone and a bank account has received awareness messages, either from banks or telecom companies, warning consumers to be wary of possible digital fraud and cyber threats. Recent cyberattacks on the banking sector have brought the issue of cybersecurity — which was not taken very seriously until quite recently — to the forefront o",
-      "image_url": "https://i.dawn.com/large/2026/06/18150625ef502f3.webp",
-      "published": "2027-01-02T04:06:04+00:00",
-      "source": "Dawn",
+      "title": "مجتبیٰ خامنہ ای اور پاسداران انقلاب کے سربراہ کی ہلاکت کا 70 فیصد امکان ہے، ٹرمپ کا دعویٰ",
+      "link": "https://www.express.pk/story/2852279/trump-says-there-is-a-50-70-chance-mojtaba-khamenei-and-irgc-chief-were-killed-2852279",
+      "summary": "امریکی صدر کے مطابق آئندہ 24 یا 48 گھنٹوں میں واضح ہوجائے گا کہ اس حملے میں دونوں کی ہلاکت ہوئی ہے یا نہیں ہے",
+      "image_url": "",
+      "published": "2027-01-02T04:13:33+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+      "link": "https://tribune.com.pk/story/2648556/saudi-arabia-says-it-intercepts-seven-missiles-launched-from-iran-reserves-right-to-respond",
+      "summary": "Ministry's spokesperson said in a separate statement ​that the Iranian attack flagrant violation of international law",
+      "image_url": "",
+      "published": "2027-01-02T04:10:25+00:00",
+      "source": "Express Tribune",
       "category": "Pakistan",
       "language": "en"
     },
     {
-      "title": "Regional foreign ministers to meet Iranian leaders tomorrow",
-      "link": "https://www.dawn.com/news/2055357/regional-foreign-ministers-to-meet-iranian-leaders-tomorrow",
-      "summary": "• Talks to focus on diplomatic efforts to end Iran conflict • Pakistan, India exchange prisoner and nuclear facility lists ISLAMABAD: Foreign ministers of five regional countries will meet the Iranian leadership in Tehran on Sunday (tomorrow) to advance diplomatic efforts to end the conflict involving the US, Israel and Iran, as regional tensions mount amid ",
-      "image_url": "https://i.dawn.com/large/2027/01/020812082f90ce3.webp",
-      "published": "2027-01-02T04:00:55+00:00",
-      "source": "Dawn",
+      "title": "Air travel disrupted across Middle East after renewed US-Iran hostilities",
+      "link": "https://tribune.com.pk/story/2648555/air-travel-disrupted-across-middle-east-after-renewed-us-iran-hostilities",
+      "summary": "Iraq shuts its airspace for 24 hours, Saudia suspends Gulf flights and Dubai reports delays and cancellations",
+      "image_url": "",
+      "published": "2027-01-02T03:50:39+00:00",
+      "source": "Express Tribune",
       "category": "Pakistan",
       "language": "en"
     },
@@ -72,16 +902,6 @@
       "language": "en"
     },
     {
-      "title": "What we know about US and Israel's latest strikes on Iran",
-      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
-      "published": "2027-01-02T03:30:48+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
       "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
       "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
       "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
@@ -92,14 +912,24 @@
       "language": "en"
     },
     {
-      "title": "Storm Eric brings snow and ice for parts of the UK",
-      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
-      "published": "2027-01-02T03:28:08+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
+      "title": "پاکستان اور ایران کے وزرائے خارجہ کے درمیان ٹیلی فونک رابطہ، خطے کی تازہ صورتحال پر تبادلہ خیال",
+      "link": "https://www.express.pk/story/2852277/pakistan-iran-foreign-ministers-hold-telephone-conversation-discuss-latest-regional-situation-2852277",
+      "summary": "ایران کل تہران میں پاکستان، سعودی عرب، ترکیہ، مصر اور قطر کے وزرائے خارجہ اجلاس کی میزبانی کرنے والا تھا، عباس عراقچی",
+      "image_url": "",
+      "published": "2027-01-02T03:25:05+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "لیفٹیننٹ کرنل علی شوکت کی شہادت کاذمہ دار خارجی لعل محمدعرف جنگی ہلاک، ویڈیوشواہد منظرعام پر",
+      "link": "https://www.express.pk/story/2852275/khareshi-lal-muhammad-alias-jangi-the-foreigner-responsible-for-the-assassination-of-lieutenant-colonel-ali-shaukat-has-been-killed-video-evidence-has-surfaced-2852275",
+      "summary": "خارجی لعل محمد عرف جنگی نے 4 اکتوبر2024 کوساتھیوں سمیت حملہ کرکےلیفٹیننٹ کرنل علی شوکت کوشہید کیا تھا",
+      "image_url": "",
+      "published": "2027-01-02T03:25:02+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
     },
     {
       "title": "Tourists stuck, KKH blocked again as more snow forecast for GB, AJK",
@@ -108,6 +938,26 @@
       "image_url": "https://i.dawn.com/large/2027/01/020344589d88cb1.webp",
       "published": "2027-01-02T03:17:25+00:00",
       "source": "Dawn",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
+      "title": "ایران پر حملے میں 13 افراد ہلاک، اسرائیل کا حملوں کے نئے سلسلے کا اعلان",
+      "link": "https://www.express.pk/story/2852274/13-killed-in-attack-on-iran-israel-announces-a-new-series-of-attacks-2852274",
+      "summary": "اسرائیلی فوج نے ایران میں فوجی صنعتی تنصیبات اور جوہری مراکز کے قریب رہنے والے شہریوں کو انخلا کی ہدایت کی",
+      "image_url": "",
+      "published": "2027-01-02T03:10:16+00:00",
+      "source": "Express Urdu",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "Iran targets at least 7 countries in retaliation for renewed US-Israeli strikes",
+      "link": "https://tribune.com.pk/story/2648552/iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes",
+      "summary": "Saudi Arabia, UAE, Qatar, Bahrain, Kuwait, Jordan report aerial attacks as Iran launches successive waves of strikes",
+      "image_url": "",
+      "published": "2027-01-02T03:07:24+00:00",
+      "source": "Express Tribune",
       "category": "Pakistan",
       "language": "en"
     },
@@ -122,882 +972,32 @@
       "language": "en"
     },
     {
+      "title": "مستونگ میں سیکیورٹی فورسز کا آپریشن، 3 دہشت گرد ہلاک",
+      "link": "https://jang.com.pk/news/1647025",
+      "summary": "— فائل فوٹوسیکیورٹی فورسز کی بلوچستان میں فتنہ الہندوستان کے دہشت گردوں کے خلاف کارروائیاں جاری ہیں۔ نوشکی: سیکیورٹی فورسز کا...",
+      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1647025_090159_updates.jpg\"/",
+      "published": "2027-01-02T03:01:51+00:00",
+      "source": "Jang",
+      "category": "اردو",
+      "language": "ur"
+    },
+    {
+      "title": "President approves ordinances about reforms, administrative, legal, security affairs in K-P",
+      "link": "https://tribune.com.pk/story/2648550/president-approves-ordinances-about-reforms-administrative-legal-security-affairs-in-k-p",
+      "summary": "Ordinances restore executive magistracy, bring drones under anti-terrorism law and curb prosecutors' powers",
+      "image_url": "",
+      "published": "2027-01-02T03:00:12+00:00",
+      "source": "Express Tribune",
+      "category": "Pakistan",
+      "language": "en"
+    },
+    {
       "title": "Ex-LHC judge seeks public input on judges’ evaluation rules",
       "link": "https://www.dawn.com/news/2055336/ex-lhc-judge-seeks-public-input-on-judges-evaluation-rules",
       "summary": "• Wants 30-day public consultation on draft rules • Cautions against using disposal rates as the sole performance measure ISLAMABAD: As the Judicial Commission of Pakistan (JCP) prepares to reconvene on Jan 5 to finalise rules for evaluating high court judges, a former Lahore High Court (LHC) judge has urged the forum to make the draft public and seek feedba",
       "image_url": "https://i.dawn.com/large/2027/01/0208490584cb26b.webp",
       "published": "2027-01-02T02:59:27+00:00",
       "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
-      "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
-      "published": "2027-01-02T02:33:52+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
-      "link": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg",
-      "published": "2027-01-02T01:47:25+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
-      "link": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
-      "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e46/live/5c0a22c0-f7b7-11f1-be2c-e9bf5c9acdce.jpg",
-      "published": "2027-01-02T01:17:07+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "I kept my new year's resolution all year - here's how I did it",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_medium=RSS&at_campaign=rss",
-      "summary": "Four people who set goals at the start of this year and achieved them reveal how they did it.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9d6/live/8c262670-0536-11f2-83aa-1be806eb3ef7.jpg",
-      "published": "2027-01-02T01:12:28+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "How Pepsi lost its fizz in the soda wars",
-      "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
-      "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6be6/live/4f572b90-de0d-11f1-9280-b9d73c0698f5.jpg",
-      "published": "2027-01-02T01:07:52+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
-      "link": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f71/live/3c26c2f0-0645-11f2-b1a7-45fae369868f.jpg",
-      "published": "2027-01-02T00:42:46+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Littler to face Humphries in huge semi-final clash",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
-      "published": "2027-01-02T00:03:42+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
-      "published": "2027-01-01T23:42:46+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
-      "link": "https://www.bbc.co.uk/news/articles/cw4ggk8534dxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f86/live/4dbe5f40-0632-11f2-8d28-5bc5d2f98eb5.jpg",
-      "published": "2027-01-01T23:21:41+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "امریکا نے ایرانی جزیرے پر ’مدر آف آل بمز‘ گرا دیا، سینٹ کام کی تصدیق",
-      "link": "https://www.express.pk/story/2852227/us-confirms-dropping-mother-of-all-bombs-on-iranian-island-2852227",
-      "summary": "سینٹ کام کے مطابق یہ حملہ امریکا اور ایران کے درمیان دوبارہ شروع ہونے والی کشیدگی کے پہلے گھنٹے میں کیا گیا",
-      "image_url": "",
-      "published": "2027-01-01T22:54:28+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "سعودی عرب کا ایران کے پانچ بیلسٹک میزائل تباہ کرنے کا دعویٰ، جوابی کارروائی کی دھمکی",
-      "link": "https://www.express.pk/story/2852226/saudi-arabia-says-five-iranian-ballistic-missiles-targeting-al-kharj-destroyed-2852226",
-      "summary": "ترکی المالکی کے مطابق سعودی عرب نے مناسب وقت اور مناسب مقام پر جواب دینے کا حق بھی محفوظ رکھا ہے",
-      "image_url": "",
-      "published": "2027-01-01T22:40:06+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "ایران کے سعودی عرب، کویت اور اسرائیل پر میزائل حملے، یو اے ای میں ہنگامی الرٹس جاری",
-      "link": "https://www.express.pk/story/2852224/iran-launches-missile-attacks-on-saudi-arabia-kuwait-and-israel-2852224",
-      "summary": "سعودی وزارت دفاع کے مطابق دفاعی نظام نے الخرج کو نشانہ بنانے والے ایران کے پانچ بیلسٹک میزائلوں کو روک کر تباہ کردیا",
-      "image_url": "",
-      "published": "2027-01-01T22:30:41+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-      "published": "2027-01-01T22:20:53+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "نئے سال کے پہلے دن ملک بھر سے 511 پروازیں آپریٹ، 80 منسوخ",
-      "link": "https://jang.com.pk/news/1647000",
-      "summary": "نئے سال کے پہلے دن یکم جنوری کو ملک بھر سے 511 پروازیں آپریٹ کی گئیں۔فلائٹ شیڈول کے مطابق کراچی سے 165، لاہور 128، اسلام آباد 118، پشاور 26،...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1647000_035657_updates.jpg\"/",
-      "published": "2027-01-01T22:01:16+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Five-year-old boy dies in parents' arms after developing sepsis",
-      "link": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss",
-      "summary": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3050/live/960754c0-02ac-11f2-842d-97e6dbca8917.jpg",
-      "published": "2027-01-01T21:48:58+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "ایرانی سپریم لیڈر کے سینئر مشیر اور سابق جوہری مذاکرات کار سعید جلیلی اہلِخانہ سمیت شہید",
-      "link": "https://www.express.pk/story/2852223/saeed-jalili-senior-advisor-to-the-iranian-supreme-leader-and-former-nuclear-negotiator-was-martyred-along-with-his-family-2852223",
-      "summary": "ایران نے امریکی واسرائیلی حملوں کا جواب دینا شروع کر دیا ہے",
-      "image_url": "",
-      "published": "2027-01-01T21:48:32+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg",
-      "published": "2027-01-01T21:47:59+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "ایران پر تازہ حملوں میں’مدر آف آل بمز‘ استعمال کیا گیا",
-      "link": "https://www.express.pk/story/2852222/the-mother-of-all-bombs-was-used-in-recent-attacks-on-iran-2852222",
-      "summary": "اسرائیلی میڈیا کے مطابق امریکا نے تقریباً ایک دہائی بعد پہلی بار یہ بم استعمال کیا ہے",
-      "image_url": "",
-      "published": "2027-01-01T21:36:00+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "رات کو آسمان پر ستاروں کے بجائے اب مصنوعی سیّاروں کا راج",
-      "link": "https://www.express.pk/story/2852221/instead-of-stars-the-night-sky-is-now-dominated-by-artificial-planets-2852221",
-      "summary": "پوری رات کراچی یا لاہور جیسے شہروں کے آسمان سے 13 ہزار ایسے سیّارے گزرتے ہیں",
-      "image_url": "",
-      "published": "2027-01-01T21:07:37+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "ڈیموکریٹ ارکان کا ایران جنگ کے معاملے پر ٹرمپ کے مواخذے کی قرارداد 3 جنوری کو پیش کرنے کا اعلان",
-      "link": "https://www.express.pk/story/2852220/1-2852220",
-      "summary": "کانگریس کا کنٹرول سنبھالنے کے بعد جنگ ختم کرنے کے لیے فوری قانون سازی کریں گے، ڈیموکریٹ ارکان",
-      "image_url": "",
-      "published": "2027-01-01T21:02:16+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "100 ارکان قومی اسمبلی، 24 سینیٹرز نے گوشوارے جمع نہیں کرائے",
-      "link": "https://jang.com.pk/news/1646887",
-      "summary": "100 ارکان قومی اسمبلی اور 24 سینیٹرز نے سالانہ گوشوارے الیکشن کمیشن میں جمع نہیں کرائے۔ پنجاب اسمبلی کے 192، سندھ اسمبلی کے 50، خیبر...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1646887_022730_updates.jpg\"/",
-      "published": "2027-01-01T21:01:53+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Truck explosion in New York City injures eight people",
-      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
-      "published": "2027-01-01T20:38:39+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
-      "link": "https://arynews.tv/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/US-House-speaker-Jeffries.jpg",
-      "published": "2027-01-01T20:38:29+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "ایران میں فوجی کارروائی طویل ہوسکتی ہے، آنے والا وقت مشکل ہوگا؛ اسرائیلی وزیراعظم",
-      "link": "https://www.express.pk/story/2852219/military-action-in-iran-could-be-prolonged-the-coming-days-will-be-difficult-says-israeli-prime-minister-2852219",
-      "summary": "اپنے بیان میں اسرائیلی وزیراعظم نے کہا کہ حملوں کے حوالے سے امریکی صدر ٹرمپ سے کئی مرتبہ گفتگو کی ہے",
-      "image_url": "",
-      "published": "2027-01-01T20:38:26+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Sophie Cunningham questions WNBA workout intensity after grueling offseason session with Drew Hanlen",
-      "link": "https://arynews.tv/sophie-cunningham-questions-wnba-workout-intensity-after-grueling-offseason-session-with-drew-hanlen",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/Sophie-Cunningham-questions-WNBA.jpg",
-      "published": "2027-01-01T20:36:58+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "کراچی: ہچیسن پورٹس پاکستان میں نئے الیکٹرک ٹرکس کا افتتاح",
-      "link": "https://jang.com.pk/news/1646881",
-      "summary": "چیئرمین کے پی ٹی نے ہچیسن پورٹس پاکستان میں نئے الیکٹرک ٹرکس کا افتتاح کردیا۔ترجمان کے پی ٹی کے مطابق ہچیسن پورٹس پاکستان میں 20 نئے...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1646881_011221_updates.jpg\"/",
-      "published": "2027-01-01T20:01:09+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "اسلام آباد: F11 مرکز میں واقع پلازا میں لگی آگ بجھا دی گئی",
-      "link": "https://jang.com.pk/news/1646883",
-      "summary": "اسلام آباد کے ایف الیون مرکز میں واقع پلازا میں لگنے والی آگ پر قابو پالیا گیا۔ریسکیو حکام کے مطابق ایف الیون مرکز میں واقع...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-02/b_1646883_020548_updates.jpg\"/",
-      "published": "2027-01-01T20:01:00+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Avengers: Doomsday sparks surprise streaming surge for She-Hulk",
-      "link": "https://arynews.tv/avengers-doomsday-sparks-surprise-streaming-surge-for-she-hulk-attorney-at-law-on-rotten-tomatoes",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/AvengersDoomsday.jpg",
-      "published": "2027-01-01T19:41:26+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "جنگ آپ نے شروع کی اختتام کا فیصلہ ہم کریں گے، ایران کی امریکا، اسرائیل کو بڑی دھمکی",
-      "link": "https://www.express.pk/story/2852217/you-started-the-war-we-will-decide-how-it-endsiran-issues-a-major-threat-to-the-us-and-israel-2852217",
-      "summary": "ابراہیم عزیزی نے کہا کہ امریکا اور اسرائیل نے یہ آگ بھڑکائی ہے جس کے شعلے کسی سرحد کے پابند نہیں ہوں گے",
-      "image_url": "",
-      "published": "2027-01-01T19:41:00+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Kuwait Fund lends Bahrain $99.4 million loan",
-      "link": "https://arynews.tv/kuwait-fund-lends-bahrain-99-4-million-loan",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-2-9.jpg",
-      "published": "2027-01-01T19:37:59+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Minnesota Lottery sets single-day record with four New Year’s Day Millionaires",
-      "link": "https://arynews.tv/minnesota-lottery-sets-single-day-record-with-four-new-years-day-millionaires",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/Minnesota-Lottery.jpg",
-      "published": "2027-01-01T19:33:34+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Nigel Farage marries long-term partner Laure Ferrari",
-      "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
-      "summary": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72a4/live/aa5127d0-0612-11f2-9442-7bcd45367936.jpg",
-      "published": "2027-01-01T19:33:30+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Gandapur lashes out at KP governor, announces political movement against governor’s rule",
-      "link": "https://arynews.tv/gandapur-lashes-out-at-kp-governor-announces-political-movement-against-governors-rule",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/09/Ali-AMin-Gandapur-1.jpg",
-      "published": "2027-01-01T19:31:58+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Millie Bobby Brown celebrates 2027 with a rare photo of her family",
-      "link": "https://arynews.tv/millie-bobby-brown-celebrates-2027-with-a-rare-photo-of-her-family",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/Millie-Bobby-Brown.jpg",
-      "published": "2027-01-01T19:25:09+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "ایران نے توانائی تنصیبات پر حملہ کیا تو ایرانی انفرااسٹرکچر اور معیشت تباہ کر دیں گے، ٹرمپ",
-      "link": "https://www.express.pk/story/2852216/if-iran-attacks-energy-installations-we-will-destroy-iranian-infrastructure-and-its-economy-says-trump-2852216",
-      "summary": "صدر ٹرمپ نے کہا کہ امریکا نے آج شام میزائلوں، فضائی حملوں اور ڈرونز کے ذریعے ایران کو نشانہ بنایا ہے",
-      "image_url": "",
-      "published": "2027-01-01T19:15:54+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Kuwait rolls out new work permit cancellation system for workers",
-      "link": "https://arynews.tv/kuwait-rolls-out-new-work-permit-cancellation-system-for-workers",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-2-9.jpg",
-      "published": "2027-01-01T19:10:05+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Brazilian footballer dies after suffering head injury in training",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
-      "published": "2027-01-01T19:08:26+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "A family of 100 in Bhakkar, where half cannot see the world",
-      "link": "https://arynews.tv/a-family-of-100-in-bhakkar-where-half-cannot-see-the-world",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/Blind-Village.jpg",
-      "published": "2027-01-01T19:03:14+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Sweden offers ‘High Talent Visa’ to Pakistani professionals",
-      "link": "https://arynews.tv/sweden-offers-high-talent-visa-to-pakistani-professionals",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/FotoJet.jpg",
-      "published": "2027-01-01T18:54:50+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "ایران نے اسرائیل پر جوابی حملہ کر دیا، بیلسٹک میزائلوں کی بارش کر دی",
-      "link": "https://www.express.pk/story/2852215/iran-retaliates-against-israel-rains-down-ballistic-missiles-2852215",
-      "summary": "ٹرمپ نے ایران پر حملوں کی تصدیق کرتے ہوئے کہا تھا کہ امریکا اور اسرائیل نے ایران پر میزائل، فضائی اور ڈرون حملہ کیا ہے",
-      "image_url": "",
-      "published": "2027-01-01T18:46:14+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "US, Israel launch new large-scale strikes on Iran as Tehran retaliates with waves of missile attacks",
-      "link": "https://tribune.com.pk/story/2648538/us-israel-launch-fresh-strikes-on-iran",
-      "summary": "Iranian media reports blasts in several cities; Israeli military identifies missiles launched from Iran towards Israel",
-      "image_url": "",
-      "published": "2027-01-01T18:33:45+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "امریکا اور اسرائیل نے ایران پر ایک بار پھر حملہ کر دیا، مجتبیٰ خامنہ ای کو نشانہ بنانے کی کوشش",
-      "link": "https://www.express.pk/story/2852214/attacks-by-the-us-and-israel-on-iran-2852214",
-      "summary": "امریکی صدر ٹرمپ نے بھی حملوں کی تصدیق کرتے ہوئے بتایا کہ آج شام امریکا نے ایران پر فضائی ، میزائل اور ڈرون حملہ کیا",
-      "image_url": "",
-      "published": "2027-01-01T18:18:44+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "OGRA issues fresh decision on petrol and diesel prices",
-      "link": "https://arynews.tv/ogra-issues-fresh-decision-on-petrol-and-diesel-prices",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/04/Petrol-price-in-Pakistan.jpg.jpeg",
-      "published": "2027-01-01T17:58:08+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
-      "published": "2027-01-01T17:37:50+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "برطانیہ کا ایران سے سفارتی عملہ عارضی طور پر واپس بلانے کا فیصلہ",
-      "link": "https://www.express.pk/story/2852213/britains-decision-to-temporarily-recall-its-diplomatic-staff-from-iran-2852213",
-      "summary": "امریکی میڈیا نے دعویٰ کیا ہے کہ صدر ٹرمپ ایران پر نئے بڑے حملوں پر انتہائی سنجیدگی سے غور کررہے ہیں",
-      "image_url": "",
-      "published": "2027-01-01T17:32:12+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Inside the Havana shipyard targeted by US strikes",
-      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
-      "published": "2027-01-01T17:12:38+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "کیلیفورنیا میں شدید طوفان، 62 ہزار گھر بجلی سے محروم",
-      "link": "https://www.express.pk/story/2852212/severe-storm-in-california-62000-homes-left-without-power-2852212",
-      "summary": "امریکی ریاست کیلیفورنیا میں شدید بارشوں، برفباری اور تیز ہواؤں کے باعث نظامِ زندگی متاثر ہوگیا",
-      "image_url": "",
-      "published": "2027-01-01T17:02:03+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "پارٹی توڑ کر 28ویں ترمیم، ریفرنڈم پر ووٹ لینا جماعت پر حملہ ہوگا، سلمان اکرم راجا",
-      "link": "https://jang.com.pk/news/1646864",
-      "summary": "اپوزیشن جماعت تحریک انصاف کے مرکزی رہنما سلمان اکرم راجا نے کہا ہے کہ پارٹی کو توڑکر28ویں ترمیم اورریفرنڈم پر ووٹ لینا جماعت پر حملہ...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-01/b_1646864_104003_updates.jpg\"/",
-      "published": "2027-01-01T17:01:18+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "استور میں شدید برف باری، 2 لاکھ افراد متاثر، متاثرین تک پہنچنے میں مزید 15 سے 20 روز لگ سکتے ہیں",
-      "link": "https://jang.com.pk/news/1646861",
-      "summary": "استور میں شدید برف باری سے تقریباً 2 لاکھ افراد متاثر ہیں۔ وزیراعلیٰ گلگت بلتستان امجد حسین کا کہنا ہے کہ این ڈی ایم اے نے برف...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-01/b_1646861_103136_updates.jpg\"/",
-      "published": "2027-01-01T17:01:13+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "NEPRA proposes increase in basic electricity tariff for 2027",
-      "link": "https://arynews.tv/nepra-proposes-increase-in-basic-electricity-tariff-for-2027",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/08/NEPRA.jpg",
-      "published": "2027-01-01T16:58:56+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "کارپوریٹ سامراج",
-      "link": "https://www.express.pk/story/2852211/corporate-samraj-2852211",
-      "summary": "’’کارپوریٹ سامراج ،سماج، سیاست، معیشت، علم اور مزاحمت‘‘ ڈاکٹر اصغر دشتی کی تصنیف ہے، جوکہ بائیں بازو سے وابستہ سیاسی ایکٹیوسٹ ہیں",
-      "image_url": "",
-      "published": "2027-01-01T16:50:44+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Under Eisenkot: 20 killed in Gaza's deadliest day",
-      "link": "https://tribune.com.pk/story/2648528/under-eisenkot-20-killed-in-gazas-deadliest-day",
-      "summary": "Medic and family among those killed in attack",
-      "image_url": "",
-      "published": "2027-01-01T16:48:59+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Bad weather hampers IIOJK avalanche rescue",
-      "link": "https://tribune.com.pk/story/2648525/bad-weather-hampers-iiojk-avalanche-rescue",
-      "summary": ".",
-      "image_url": "",
-      "published": "2027-01-01T16:48:59+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Ethiopians flee border town after Sudan strikes",
-      "link": "https://tribune.com.pk/story/2648527/ethiopians-flee-border-town-after-sudan-strikes",
-      "summary": ".",
-      "image_url": "",
-      "published": "2027-01-01T16:48:59+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "ECP warns 437 lawmakers of possible suspension of membership",
-      "link": "https://arynews.tv/ecp-warns-437-lawmakers-of-possible-suspension-of-membership",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/04/ECP-announces-schedule-for-LG-elections-in-Punjab.jpg.jpeg",
-      "published": "2027-01-01T16:31:46+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Cuba says drones built at military site bombed by US were strictly for defence",
-      "link": "https://www.dawn.com/news/2055239/cuba-says-drones-built-at-military-site-bombed-by-us-were-strictly-for-defence",
-      "summary": "Cuba said on Friday that ​drones manufactured at a military-industrial complex struck by US ‌bombs were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed in the attack had ​housed a drone manufacturing facility. US President Donald Trump said ​ the strikes were meant to eliminate Cuba’s “offensive d",
-      "image_url": "https://i.dawn.com/large/2027/01/012123454667b56.webp",
-      "published": "2027-01-01T16:29:12+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Govt asked to protect Rs257tr digital payments",
-      "link": "https://tribune.com.pk/story/2648511/govt-asked-to-protect-rs257tr-digital-payments",
-      "summary": "Sudden shutdowns of banking apps disrupt supply chains, trigger social media rumours",
-      "image_url": "",
-      "published": "2027-01-01T16:24:38+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Inflation rises to 10% on flour shock",
-      "link": "https://tribune.com.pk/story/2648504/inflation-rises-to-10-on-flour-shock",
-      "summary": "Third straight monthly rise; wheat and flour prices up 55% year-on-year",
-      "image_url": "",
-      "published": "2027-01-01T16:24:37+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "SPI reading re-entersdouble digits",
-      "link": "https://tribune.com.pk/story/2648505/spi-reading-re-entersdouble-digits",
-      "summary": "Lower-income groups face heavier burden from costly food, energy",
-      "image_url": "",
-      "published": "2027-01-01T16:24:37+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "Oil industry awaits clearance of dues",
-      "link": "https://tribune.com.pk/story/2648509/oil-industry-awaits-clearance-of-dues",
-      "summary": "Complains about exchange rate discrepancy; outstanding payments reach Rs150b",
-      "image_url": "",
-      "published": "2027-01-01T16:24:37+00:00",
-      "source": "Express Tribune",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "گریز کے ایک اور گاؤں میں برفانی تودہ گرنے کی تصدیق، ہلاکتوں کی تعداد 67 ہو گئی",
-      "link": "https://www.bbc.com/urdu/articles/c3j4457wn17lo?at_medium=RSS&at_campaign=rss",
-      "summary": "ہمالیہ کی اس دور افتادہ وادی میں امدادی کارکنوں کو انتہائی دشوار حالات کا سامنا ہے، جہاں سڑکیں بند ہیں، مواصلاتی رابطے ناقص ہیں اور شدید برف باری کے باعث ہیلی کاپٹروں کا اترنا ممکن نہیں ہو پا رہا۔",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/353e/live/12263580-05ff-11f2-857b-116d6e26972c.jpg",
-      "published": "2027-01-01T16:21:52+00:00",
-      "source": "BBC Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Mitchell Marsh Chooses PSL Over IPL: The Case for a Shorter Season!",
-      "link": "https://arynews.tv/mitchell-marsh-chooses-psl-over-ipl-the-case-for-a-shorter-season",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/Mitch-Marsh.jpg",
-      "published": "2027-01-01T16:19:35+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "LHC authorizes SECP to investigate disputed share transfers",
-      "link": "https://arynews.tv/lhc-authorizes-secp-to-investigate-disputed-share-transfers",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-10-2.jpg",
-      "published": "2027-01-01T16:06:17+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "وزیراعظم شہباز شریف کو بنگلادیشی ہم منصب طارق رحمان کی نئے سال کی مبارکباد",
-      "link": "https://jang.com.pk/news/1646852",
-      "summary": "فوٹو: فائلبنگلادیشی وزیراعظم طارق رحمان نے وزیراعظم شہباز شریف کو نئے سال کی مبارکباد دی اور کہا کہ 2026 میں وزیر اعظم شہبازشریف سے...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-01/b_1646852_094340_updates.jpg\"/",
-      "published": "2027-01-01T16:01:37+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "سرگودھا میں ماں کے ہاتھوں 5 سالہ بیٹے کو قتل کرنے کے کیس میں نیا موڑ آگیا",
-      "link": "https://jang.com.pk/news/1646854",
-      "summary": "پنجاب کے شہر سرگودھا میں ماں کے ہاتھوں 5 سالہ بیٹے کو قتل کرنے کے کیس میں نیا موڑ آگیا۔تفتیش میں ملزم عامر سہیل کا ملزمہ سے شادی کا...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-01/b_1646854_101747_updates.jpg\"/",
-      "published": "2027-01-01T16:01:24+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "نیپرا کا بجلی کے اوسط بنیادی ٹیرف میں 11 پیسے فی یونٹ اضافے کا فیصلہ",
-      "link": "https://jang.com.pk/news/1646853",
-      "summary": "فوٹو: فائلنیشنل الیکٹرک پاور ریگولیٹری اتھارٹی نے بجلی کے اوسط بنیادی ٹیرف میں 11 پیسے فی یونٹ اضافہ کرنے کا فیصلہ کرلیا۔ نیپرا...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-01/b_1646853_091250_updates.jpg\"/",
-      "published": "2027-01-01T16:01:00+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "صنعتوں کے لیے سستی بجلی اور معاشی ترقی",
-      "link": "https://www.express.pk/story/2852208/sanaton-ke-liye-sasti-bijli-aur-maashi-taraqqi-2852208",
-      "summary": "حکومت نے صنعتکاروں کے دیرینہ مطالبے کو تسلیم کر لیا ہے، اب صنعت کار بھی اپنی صلاحیتوں کا مظاہرہ کریں",
-      "image_url": "",
-      "published": "2027-01-01T16:00:58+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "امریکا کو کیوبا کیوں چاہیے ؟",
-      "link": "https://www.express.pk/story/2852207/america-ko-cuba-kyun-chahiye-2852207",
-      "summary": "ٹرمپ ایران کے ساتھ جنگی ڈیڈلاک کی خفت مٹانے اور اپنے ووٹروں کا اعتماد جیتنے کے لیے کیوبا کے درپے ہے",
-      "image_url": "",
-      "published": "2027-01-01T16:00:58+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "تعلیم نسواں، آزادی نسواں",
-      "link": "https://www.express.pk/story/2852206/taleem-e-niswan-azadi-e-niswan-2852206",
-      "summary": "مشکل ہے کہ اب شہر میں نکلے کوئی گھر سے دستار پہ بات آگئی ہوتی ہوئی سر سے",
-      "image_url": "",
-      "published": "2027-01-01T16:00:57+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "ہیرو یا ولن",
-      "link": "https://www.express.pk/story/2852205/hero-ya-villain-2852205",
-      "summary": "فلم میں وقت کا پابند، انتہائی مہذب، تہذیب یافتہ اور امن و قانون پسند ہیرو عام طور پر حقیقی زندگی میں اس کے بالکل برعکس ہوتا ہے",
-      "image_url": "",
-      "published": "2027-01-01T16:00:53+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "امریکا کا کیوبا پر حملہ",
-      "link": "https://www.express.pk/story/2852204/america-ka-cuba-par-hamla-2852204",
-      "summary": "ٹرمپ انتظامیہ کی جانب سے کیوبا پرحملہ کیا گیا ہے اور اس حملے کو مغربی ذرائع ابلاغ نے امریکا کی حالیہ عسکری کارروائی قرار دیا ہے",
-      "image_url": "",
-      "published": "2027-01-01T15:58:49+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "انڈیا کا پاکستان سے ملحقہ سرحد پر زیرِ زمین پناہ گاہیں بنانے کا 3500 کروڑ روپے کا منصوبہ کیا ہے؟",
-      "link": "https://www.bbc.com/urdu/articles/c65yyq9jxe9qo?at_medium=RSS&at_campaign=rss",
-      "summary": "انڈیا نے پاکستان سے ملحقہ سرحد پر زیرِ زمین فوجی پناہ گاہوں کے لیے 3500 کروڑ روپے کی منظوری دی ہے۔ انڈین وزارتِ دفاع کی سالانہ رپورٹ میں اضافی فوجی تعیناتی، گولہ بارود کی زیرِ زمین تنصیبات، جدید ہتھیاروں کی خریداری اور میزائل تجربات کا ذکر ہے۔",
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c0a0/live/4fe255b0-05fb-11f2-83aa-1be806eb3ef7.jpg",
-      "published": "2027-01-01T15:55:26+00:00",
-      "source": "BBC Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "شہادتوں سے روشن قومی استقامت",
-      "link": "https://www.express.pk/story/2852203/shahadaton-se-roshan-qaumi-isteqamat-2852203",
-      "summary": "دہشت گردی کے خلاف پاکستان کی جدوجہد ایک طویل قومی عزم کا نام ہے",
-      "image_url": "",
-      "published": "2027-01-01T15:55:09+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Mahira Khan reveals why she turned down multiple Bollywood and Indian OTT offers",
-      "link": "https://arynews.tv/mahira-khan-reveals-why-she-turned-down-multiple-bollywood-and-indian-ott-offers",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/Mahira-offer-from-india.jpg",
-      "published": "2027-01-01T15:53:34+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "کراچی: آسٹریلیا سے 7 سال بعد آنے والے نوجوان پر فائرنگ کرنیوالے ڈاکوؤں کی فوٹیج منظر عام پر آگئی",
-      "link": "https://www.express.pk/story/2852202/karachi-footage-has-emerged-of-the-robbers-who-opened-fire-on-a-young-man-returning-from-australia-after-7-years-2852202",
-      "summary": "ڈاکوؤں کی فائرنگ سے 19 سالہ موسیٰ اور 17 سالہ شادان زخمی ہوا جس کے سر پر گولی لگی تھی",
-      "image_url": "",
-      "published": "2027-01-01T15:45:43+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Man arrested over attempted rape of girl, 14",
-      "link": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo?at_medium=RSS&at_campaign=rss",
-      "summary": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/184a/live/b0d59df0-05f6-11f2-9482-1fe8b740ebf2.jpg",
-      "published": "2027-01-01T15:33:11+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
-      "published": "2027-01-01T15:21:46+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "Aberdeen Town Plaza shooting leaves one dead, investigation underway",
-      "link": "https://arynews.tv/aberdeen-incident-new-year-2027",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/New-Years-Day-shooting.jpg",
-      "published": "2027-01-01T15:14:51+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "امریکی بمباری سے نشانہ بننے تنصیب میں تیار ڈرونز دفاعی نوعیت کے تھے، کیوبا",
-      "link": "https://www.express.pk/story/2852201/drones-manufactured-at-facility-targeted-by-us-bombing-were-defensive-in-nature-says-cuba-2852201",
-      "summary": "کیوبا کے حکام نے امریکی کارروائیوں کے بعد پہلی مرتبہ بین الاقوامی میڈیا کو مذکورہ تنصیبات کا دورہ کرایا",
-      "image_url": "",
-      "published": "2027-01-01T15:10:10+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "مصطفیٰ کمال کی رائے نہ مانیں کم از کم سن تو لیں، طارق فضل چوہدری",
-      "link": "https://jang.com.pk/news/1646851",
-      "summary": "وفاقی وزیر پارلیمانی امور طارق فضل چوہدری نے کہا ہے کہ مصطفیٰ کمال کی رائے نہ مانیں کم از کم سن تو لیں، کسی کی آواز بند نہیں...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-01/b_1646851_090420_updates.jpg\"/",
-      "published": "2027-01-01T15:01:43+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Saudi Arabia extends tax penalty exemption initiative",
-      "link": "https://arynews.tv/saudi-arabia-extends-tax-penalty-exemption-initiative",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Saudi-Arabia.jpg",
-      "published": "2027-01-01T15:01:41+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "بلتستان میں برفباری، 200 سے زائد گاؤں کے راستے 23 روز سے بند",
-      "link": "https://jang.com.pk/news/1646849",
-      "summary": "بلتستان ڈویژن میں برف باری کے باعث 200 سے زائد گاؤں کے راستے 23 روز سے بند ہیں۔ریسکیو ذرائع کے مطابق شاہراہ بلتستان ٹریفک کےلیے بند ہے...",
-      "image_url": "https://jang.com.pk/assets/uploads/updates/2027-01-01/b_1646849_084706_updates.jpg\"/",
-      "published": "2027-01-01T15:01:10+00:00",
-      "source": "Jang",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'",
-      "link": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
-      "summary": "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”. The PSL has shaken up franchise cricket with a spending spree that has lured leading overseas players away from the Indian Premier League (IPL), triggering a strong reactio",
-      "image_url": "https://i.dawn.com/large/2027/01/011930579789430.webp",
-      "published": "2027-01-01T14:52:15+00:00",
-      "source": "Dawn",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "واٹس ایپ سے متعلق تحقیق میں ہوشرُبا انکشاف، صارفین خبردار!",
-      "link": "https://www.express.pk/story/2852200/whatsapp-may-be-spying-2852200",
-      "summary": "پیرس کی آزاد کنسلٹنسی ادارے سمبولک سافٹ ویئر نے واٹس ایپ کے میک ورژنکا تکنیکی تجزیہ کیا",
-      "image_url": "",
-      "published": "2027-01-01T14:44:13+00:00",
-      "source": "Express Urdu",
-      "category": "اردو",
-      "language": "ur"
-    },
-    {
-      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-      "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg",
-      "published": "2027-01-01T14:39:55+00:00",
-      "source": "BBC News",
-      "category": "World",
-      "language": "en"
-    },
-    {
-      "title": "PlayStation Plus January 2027 free games revealed",
-      "link": "https://arynews.tv/playstation-plus-january-2027-games-revealed",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/PS-Plus-January-2027.jpg",
-      "published": "2027-01-01T14:32:13+00:00",
-      "source": "ARY News",
-      "category": "Pakistan",
-      "language": "en"
-    },
-    {
-      "title": "HEC introduces new admission rules for MPhil and PHD admissions",
-      "link": "https://arynews.tv/hec-introduces-new-admission-rules-for-mphil-and-phd-admissions",
-      "summary": "",
-      "image_url": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/05/HEC-announces-new-admission-policy.jpg.jpeg",
-      "published": "2027-01-01T14:22:28+00:00",
-      "source": "ARY News",
       "category": "Pakistan",
       "language": "en"
     }
